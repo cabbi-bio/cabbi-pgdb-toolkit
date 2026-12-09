@@ -1,0 +1,530 @@
+uniprot	paper_gene_id	jgi_protein_id_by_sequence	status	carries_measurements	why_it_needs_a_look	sequence_evidence	consequence	DECISION	RESEARCHER NOTES
+A0A0K3CCU2	12221	11924	disagree	yes	the paper's gene ID and our sequence pairing point at DIFFERENT JGI genes	SETTLED by sequence: JGI 11924 is the same protein (100.0% identity over the full length of both). The paper's ID 12221 is a different gene. Use 11924.	measurements would be attributed to the wrong gene		
+A0A061BH51	16726		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3C5N9	8382		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3C6B4	8653		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3C6D4	8678		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3C6G2	12233		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3C6Y7	8678		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3C736	8758		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3C805	8917		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3C807	12912		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3C808	8921		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3C835	8956		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3C8U2	12013		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3C8W3	9235		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3C9H0	12569		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3C9T4	12661		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3CAC4	12876		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3CAS6	12673		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3CB63	14200		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3CBT5	14465		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3CC11	8989		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3CC22	9009		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3CCN2	13474		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3CCS2	13516		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3CCV4	14898		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3CD13	13963		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3CDK2	14200		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3CDK4	12236		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3CDP5	15192		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3CDS1	13109		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3CE26	14020		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3CEF3	12598		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3CEI8	14613		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3CET5	14736		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3CEU9	15642		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3CFJ1	14601		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3CFM6	13111		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3CGA3	14868		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3CGG2	14952		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3CGR3	15543		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3CH32	15262		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3CH45	15201		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3CH93	12618		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3CI73	14117		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3CID0	15803		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3CJ98	9798		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3CJP3	16216		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3CJX6	16465		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3CKB2	16651		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3CKB7	16657		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3CL76	10540		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3CLA5	9792		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3CMF8	10274		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3CMG3	15771		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3CMJ4	9983		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3CNA7	10040		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3CP28	11634		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3CPF8	11797		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3CPN1	11145		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3CPZ5	10689		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3CQ01	16802		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3CQP6	10957		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3CRE5	11878		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3CRL3	10692		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3CRU2	11702		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3CRW7	9983		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3CS35	11834		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3CSZ7	10439		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3CT26	10499		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3CUJ9	11148		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3CV79	11450		paper_id_only	yes	the paper gives a gene ID we could not confirm by sequence		measurements are left off the gene page		
+A0A0K3C456	9231|8598|8624|8615		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3C4A0	8675|8674		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3C5I1	9259|9258|9257		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3C6J0	8752|14257|13099		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3C6K4	12259|12258|12256|12257		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3C6S8	8400|8402|8401		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3C762	8523|8524		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3C7C2	8863|8861|8865		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3C8F4	12100|12101		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3C8H1	12123|12122		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3C9K6	13584|13586		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3C9R3	12379|12378|12377		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CA50	12793|12794		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CAZ0	12867|12868		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CBA8	12885|12886		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CBE7	13057|13056		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CBJ3	12994|12993		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CBJ4	13394|13396|13395		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CBP0	14414|14415		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CCG3	13385|13384		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CCX8	13947|13946		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CCY1	14919|14918		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CD17	13600|13601		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CD57	14021|14022		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CDA8	12128|12129|12127		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CDB3	14084|14085		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CDC3	14096|14097		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CDK6	13804|13805		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CDL2	14213|14209		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CDU2	12312|12311		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CEB0	12548|12549		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CET4	14245|14244		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CF20	14866|14865		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CF28	12854|12853		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CF58	15745|15744|15747|15746		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CFC5	14984|14983|14985|14990		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CFL4	15096|15097		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CG20	16132|16134|16133		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CG57	13310|13311		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CG87	15310|15312|15313|15311		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CGH3	15025|15024		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CGJ1	15000|14999		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CGT4	16408|16406		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CGU0	15127|15126		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CGU2	15132|15133		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CGU4	13541|13542		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CGX7	15197|15196		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CH53	15288|15287		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CHU4	15965|15966		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CHW6	15993|15994		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CHY7	16022|16020|16021		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CI28	15554|15553		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CI66	14104|14106|14105		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CIF8	14218|14217		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CIG6	16233|16232		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CIP5	15764|15765		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CIZ2	15889|15890		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CJ36	9732|9731		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CJJ1	14606|14605|14604		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CJN9	9968|9970|9969		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CJV1	14768|14766		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CK29	16827|10491		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CKC2	10217|10218		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CKJ7	10306|10305		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CKN4	16511|16510		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CKP7	16804|16806|16805		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CKX2	9333|9335|9332|9331|9330		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CL68	16735|16732		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CLI4	10683|10682|10681		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CLM5	15490|15489		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CLR0	9380|9378		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CLR6	9959|9958|9960		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CLX6	10832|10833		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CM15	10083|10085|10084		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CMB0	9652|9654|9653		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CMX0	15974|15975		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CNF1	16179|16180		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CNI9	10129|10130		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CNM1	10174|10173		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CNW3	10514|10513		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CNZ9	10899|10898		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CP36	10939|10938|10940		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CPU6	10628|10629		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CQ20	11329|11330|11328		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CQ40	10967|10965|10966|10970		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CQV9	11039|11038		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CR65	9750|9751		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CRB6	11239|11240		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CS43	11847|11846		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CS77	11635|11636		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CSL1	10287|10288		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CTW3	10851|10852		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CVH3	11552|11553		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CVX1	11752|11751		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A0K3CVZ5	11788|11789		unresolved	yes	neither the paper's ID nor sequence pairing gave a JGI gene		measurements are left off the gene page		
+A0A061AEC3			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A061ARY5			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A061AW40			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A061B1J7			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A061BAN5			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A0K3C4S4			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A0K3C6L5			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A0K3CA54			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A0K3CAF8			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A0K3CCV0			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A0K3CEC7			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A0K3CFQ5			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A0K3CFS0			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A0K3CFU9			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A0K3CG22			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A0K3CHF0			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A0K3CKD2			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A0K3CLC8			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A0K3CLP5			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A0K3CN90			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A0K3CNG0			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A0K3CS42			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A0K3CUG7			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A0K3CVF5			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A0K3CVP8			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A2S9ZW91			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A2S9ZWG9			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A2S9ZWV1			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A2S9ZX48			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A2S9ZX58			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A2S9ZXY9			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A2S9ZZ51			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A2S9ZZM3			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A2T0A002			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A2T0A0D2			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A2T0A0F1			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A2T0A142			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A2T0A192			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A2T0A1F5			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A2T0A1R8			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A2T0A2M1			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A2T0A2W7			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A2T0A3K4			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A2T0A3R6			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A2T0A3X6			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A2T0A405			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A2T0A4F3			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A2T0A4H2			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A2T0A5A4			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A2T0A762			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A2T0A764			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A2T0A7E1			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A2T0A7K6			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A2T0A7P1			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A2T0A7U0			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A2T0A8B7			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A2T0A9B8			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A2T0A9S7			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A2T0AAR1			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A2T0ABF4			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A2T0ACH6			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A2T0ADX7			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A2T0AE40			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A2T0AE66			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A2T0AEN3			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A2T0AEN7			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A2T0AES0			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A2T0AF01			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A2T0AF08			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A2T0AFA1			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A2T0AFB1			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A2T0AFB4			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A2T0AFC5			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A2T0AG19			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A2T0AGF3			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A2T0AGK6			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A2T0AH67			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A2T0AHR5			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A2T0AHU8			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A2T0AHZ3			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511K7T6			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511K7Y8			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511K845			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511K871			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511K887			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511K8B3			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511K8S9			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511K8W0			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511K8Y7			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511K8Z4			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511K9G0			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511K9I0			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511K9I9			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511K9L0			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511K9U2			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KA12			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KA39			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KA76			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KA78			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KA95			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KAI7			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KAJ2			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KAJ4			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KAM8			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KAP6			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KAW0			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KB54			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KB98			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KBI4			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KBM3			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KBS9			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KBT6			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KBV7			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KC09			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KC12			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KC29			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KC80			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KC84			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KCF6			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KD00			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KDF0			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KDF3			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KDI1			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KDQ9			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KDU7			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KDW2			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KDY9			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KE78			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KEG5			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KEH1			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KEL2			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KF91			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KFC3			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KFF8			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KFG9			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KFK8			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KFN5			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KGF3			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KGK4			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KGV4			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KH31			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KH51			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KHN1			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KHW3			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KIF2			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KIL1			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KJX9			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KK08			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KK34			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KKK5			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KKN4			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KL06			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KL98			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KLG7			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KLZ5			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KM18			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KME6			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KMJ6			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KMK1			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KMN0			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KMX1			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KN58			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KNE0			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KNF7			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KNH2			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KNK5			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KNR1			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KNS6			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KNU5			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KNX7			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KNZ1			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KP58			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KPE0			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KPG3			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KPZ5			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KQ36			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KQ94			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KQA4			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KQA7			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KQK0			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KQL0			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KQM1			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KQU9			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KQV6			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KQY4			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KR52			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KR95			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A511KRT7			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+G1APK3			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+M7WDK0			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+M7WLK8			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+M7WNR0			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+M7WPY7			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+M7WQ70			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+M7WS22			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+M7WSM4			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+M7WUP7			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+M7WXV1			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+M7X528			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+M7X9H5			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+M7XG73			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+M7XI29			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+M7XIG2			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+M7XMJ5			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+M7XR20			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+M7XXD2			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+M7XYI4			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+P15636			unresolved	no	neither the paper's ID nor sequence pairing gave a JGI gene		nothing is lost: this accession has no measurements		
+A0A0K3C3Q0	8433|8432	8433	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3C3V7	8505|8506	8505	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3C4L5	8860|8855|8864	8855	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3C4L9	8867|8863|8859	8867	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3C4N4	8889|8887	8889	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3C4U4	8966|8965	8966	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3C5H0	9240|9239	9240	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3C5S7	12016|12017	12017	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3C663	8580|8579	8580	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3C6G6	8483|8482|8481	8483	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3C730	8743|8744	8744	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3C752	8953|8954	8954	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3C7E2	8623|8622	8623	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3C7E4	12651|12650	12651	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3C7L3	9103|9115	9115	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3C7P3	8779|8778	8779	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3C7Q6	12802|12803	12803	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3C7R5	9189|9190	9190	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3C7T7	9227|9226	9227	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3C875	13009|13012	13009	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3C8A0	12038|12037	12038	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3C8D1	9176|9177	9176	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3C8L8	9128|9127	9128	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3C8T0	13269|13271	13269	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3C913	12092|12093	12093	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3C9A2	12193|12192	12193	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3C9R7	13667|13855	13667	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3C9W7	12450|12451	12450	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CA19	13766|13767	13766	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CA95	12828|12827	12827	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CAG8	12553|12540	12553	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CBL3	14376|14377	14377	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CBL6	13032|13031|13030	13031	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CBQ7	8857|8862|8866	8857	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CBT0	14459|8745	14459	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CBT8	13479|13478	13479	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CC35	14540|14541	14541	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CC46	13249|13250	13249	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CD47	14011|14010	14010	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CD65	12080|12081	12080	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CD98	15050|15051	15051	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CDC5	12144|12145	12144	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CDE0	12160|12159	12160	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CDM0	15155|15142	15155	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CEB3	14080|14081	14080	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CEH4	14597|14591	14597	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CEU2	14255|14256	14256	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CF81	15775|15774	15775	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CF94	14501|14500	14500	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CFA6	14961|14962	14961	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CFX0	15192|15186	15192	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CG62	14875|11948	14875	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CGB1	13365|13364	13365	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CGG8	14964|14965	14965	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CGH0	15019|15018	15019	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CGN1	13451|13452	13451	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CGY1	13596|13595	13596	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CHK1	15496|15497	15497	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CHX8	16010|16009	16010	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CI55	14095|14093	14093	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CIB4	14162|14161	14161	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CIE2	16201|16202	16201	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CIX2	16381|16380	16380	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CIZ4	9688|9687	9688	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CJ11	14423|14424|14441	14423	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CJ23	16446|16445	16445	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CJG3	16266|16267	16267	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CJV9	16760|16759	16760	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CJX3	14803|10460	14803	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CJY3	16787|16792	16787	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CJZ8	14845|11988	14845	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CK19	10139|10140	10139	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CK49	16573|16574	16574	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CKI8	15064|15063	15064	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CKP6	16526|11707	16526	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CKR0	10375|10376	10375	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CL50	15286|15285	15285	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CLV3	10812|10811	10812	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CLW1	9746|9745	9746	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CMC6	10982|10981	10982	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CMC8	15715|15716	15715	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CMN7	10037|10036	10037	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CMU5	15939|15933	15939	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CMW8	9865|9866	9865	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CN27	16035|16036	16036	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CN74	10007|10008	10007	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CNY1	16385|16384	16384	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CNY6	16391|16392	16391	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CP13	11618|11619	11619	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CP19	10580|10598	10580	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CP27	10928|10927	10928	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CP55	10619|10623	10619	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CPK3	10519|10518	10519	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CPN8	10836|10837	10837	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CPS8	11205|11204	11204	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CPW4	16763|16764	16763	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CPY6	10676|10675	10676	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CQ54	16857|16856	16857	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CQ95	11051|11052|9338|9337	11051	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CQA6	9374|9373	9374	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CQJ5	11177|11178	11177	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CR41	11141|11138	11141	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CRK2	11595|11593	11595	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CSM1	10302|10300	10302	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CSP6	11844|11851	11844	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CT09	10468|10467	10468	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CUJ6	11143|11142	11142	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CVA6	11488|11489	11488	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A0K3CVX5	11760|11758|11759	11758	rescued_by_pairing	yes	the paper's ID was unusable; sequence pairing supplied one		measurements are left off the gene page		
+A0A061APP8		16586	rescued_by_pairing	no	the paper's ID was unusable; sequence pairing supplied one		nothing is lost: this accession has no measurements		
+A0A061ATK7		10318	rescued_by_pairing	no	the paper's ID was unusable; sequence pairing supplied one		nothing is lost: this accession has no measurements		
+A0A061BI63		12091	rescued_by_pairing	no	the paper's ID was unusable; sequence pairing supplied one		nothing is lost: this accession has no measurements		
+A0A0K3C4H0		8788	rescued_by_pairing	no	the paper's ID was unusable; sequence pairing supplied one		nothing is lost: this accession has no measurements		
+A0A0K3C5Z9		12077	rescued_by_pairing	no	the paper's ID was unusable; sequence pairing supplied one		nothing is lost: this accession has no measurements		
+A0A0K3C6E6		8457	rescued_by_pairing	no	the paper's ID was unusable; sequence pairing supplied one		nothing is lost: this accession has no measurements		
+A0A0K3C8F6		13109	rescued_by_pairing	no	the paper's ID was unusable; sequence pairing supplied one		nothing is lost: this accession has no measurements		
+A0A0K3C8N3		9153	rescued_by_pairing	no	the paper's ID was unusable; sequence pairing supplied one		nothing is lost: this accession has no measurements		
+A0A0K3C932		12385	rescued_by_pairing	no	the paper's ID was unusable; sequence pairing supplied one		nothing is lost: this accession has no measurements		
+A0A0K3C994		13423	rescued_by_pairing	no	the paper's ID was unusable; sequence pairing supplied one		nothing is lost: this accession has no measurements		
+A0A0K3CAG4		12664	rescued_by_pairing	no	the paper's ID was unusable; sequence pairing supplied one		nothing is lost: this accession has no measurements		
+A0A0K3CCW8		11952	rescued_by_pairing	no	the paper's ID was unusable; sequence pairing supplied one		nothing is lost: this accession has no measurements		
+A0A0K3CDA9		14078	rescued_by_pairing	no	the paper's ID was unusable; sequence pairing supplied one		nothing is lost: this accession has no measurements		
+A0A0K3CE91		14055	rescued_by_pairing	no	the paper's ID was unusable; sequence pairing supplied one		nothing is lost: this accession has no measurements		
+A0A0K3CEH9		12626	rescued_by_pairing	no	the paper's ID was unusable; sequence pairing supplied one		nothing is lost: this accession has no measurements		
+A0A0K3CF84		12929	rescued_by_pairing	no	the paper's ID was unusable; sequence pairing supplied one		nothing is lost: this accession has no measurements		
+A0A0K3CFI3		13068	rescued_by_pairing	no	the paper's ID was unusable; sequence pairing supplied one		nothing is lost: this accession has no measurements		
+A0A0K3CFW3		13210	rescued_by_pairing	no	the paper's ID was unusable; sequence pairing supplied one		nothing is lost: this accession has no measurements		
+A0A0K3CG64		13316	rescued_by_pairing	no	the paper's ID was unusable; sequence pairing supplied one		nothing is lost: this accession has no measurements		
+A0A0K3CGE7		14920	rescued_by_pairing	no	the paper's ID was unusable; sequence pairing supplied one		nothing is lost: this accession has no measurements		
+A0A0K3CGL8		15498	rescued_by_pairing	no	the paper's ID was unusable; sequence pairing supplied one		nothing is lost: this accession has no measurements		
+A0A0K3CH75		16581	rescued_by_pairing	no	the paper's ID was unusable; sequence pairing supplied one		nothing is lost: this accession has no measurements		
+A0A0K3CHS8		15585	rescued_by_pairing	no	the paper's ID was unusable; sequence pairing supplied one		nothing is lost: this accession has no measurements		
+A0A0K3CIF0		14202	rescued_by_pairing	no	the paper's ID was unusable; sequence pairing supplied one		nothing is lost: this accession has no measurements		
+A0A0K3CJ50		9748	rescued_by_pairing	no	the paper's ID was unusable; sequence pairing supplied one		nothing is lost: this accession has no measurements		
+A0A0K3CKC8		15006	rescued_by_pairing	no	the paper's ID was unusable; sequence pairing supplied one		nothing is lost: this accession has no measurements		
+A0A0K3CKV8		16610	rescued_by_pairing	no	the paper's ID was unusable; sequence pairing supplied one		nothing is lost: this accession has no measurements		
+A0A0K3CL00		15241	rescued_by_pairing	no	the paper's ID was unusable; sequence pairing supplied one		nothing is lost: this accession has no measurements		
+A0A0K3CL45		15280	rescued_by_pairing	no	the paper's ID was unusable; sequence pairing supplied one		nothing is lost: this accession has no measurements		
+A0A0K3CLJ8		9621	rescued_by_pairing	no	the paper's ID was unusable; sequence pairing supplied one		nothing is lost: this accession has no measurements		
+A0A0K3CLK4		9881	rescued_by_pairing	no	the paper's ID was unusable; sequence pairing supplied one		nothing is lost: this accession has no measurements		
+A0A0K3CLK8		15469	rescued_by_pairing	no	the paper's ID was unusable; sequence pairing supplied one		nothing is lost: this accession has no measurements		
+A0A0K3CM00		9498	rescued_by_pairing	no	the paper's ID was unusable; sequence pairing supplied one		nothing is lost: this accession has no measurements		
+A0A0K3CM86		9875	rescued_by_pairing	no	the paper's ID was unusable; sequence pairing supplied one		nothing is lost: this accession has no measurements		
+A0A0K3CMK5		15807	rescued_by_pairing	no	the paper's ID was unusable; sequence pairing supplied one		nothing is lost: this accession has no measurements		
+A0A0K3CMN6		9789	rescued_by_pairing	no	the paper's ID was unusable; sequence pairing supplied one		nothing is lost: this accession has no measurements		
+A0A0K3CMT6		10391	rescued_by_pairing	no	the paper's ID was unusable; sequence pairing supplied one		nothing is lost: this accession has no measurements		
+A0A0K3CNA0		10596	rescued_by_pairing	no	the paper's ID was unusable; sequence pairing supplied one		nothing is lost: this accession has no measurements		
+A0A0K3CP37		10360	rescued_by_pairing	no	the paper's ID was unusable; sequence pairing supplied one		nothing is lost: this accession has no measurements		
+A0A0K3CPG4		11804	rescued_by_pairing	no	the paper's ID was unusable; sequence pairing supplied one		nothing is lost: this accession has no measurements		
+A0A0K3CPW8		10921	rescued_by_pairing	no	the paper's ID was unusable; sequence pairing supplied one		nothing is lost: this accession has no measurements		
+A0A0K3CQ10		10713	rescued_by_pairing	no	the paper's ID was unusable; sequence pairing supplied one		nothing is lost: this accession has no measurements		
+A0A0K3CQN3		11235	rescued_by_pairing	no	the paper's ID was unusable; sequence pairing supplied one		nothing is lost: this accession has no measurements		
+A0A0K3CR55		11430	rescued_by_pairing	no	the paper's ID was unusable; sequence pairing supplied one		nothing is lost: this accession has no measurements		
+A0A0K3CTK2		10715	rescued_by_pairing	no	the paper's ID was unusable; sequence pairing supplied one		nothing is lost: this accession has no measurements		
+A0A0K3CTK7		10727	rescued_by_pairing	no	the paper's ID was unusable; sequence pairing supplied one		nothing is lost: this accession has no measurements		

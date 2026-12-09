@@ -1,0 +1,2 @@
+strain_id	pgdb_id	display_name	species	parent_strain	product	method	publication_pmid	status	source	notes
+rt-ifo0880_tal_cao2022_UNASSIGNED	RTTAL0	R. toruloides IFO 0880 TAL engineering (strain not yet assigned)	Rhodotorula toruloides	IFO0880	triacetic acid lactone	CRISPR-Cas9	35701887	placeholder	Cao et al. 2022 Tables S1a/S1b	PLACEHOLDER, do not build. The supplementary tables list 16 engineering targets but never say which strain carries which edit. Split this row into one row per real strain, then reassign the edits in strain_edits.tsv.

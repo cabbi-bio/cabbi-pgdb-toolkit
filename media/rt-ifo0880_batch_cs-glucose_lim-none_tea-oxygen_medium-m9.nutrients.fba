@@ -1,0 +1,27 @@
+# condition: rt-ifo0880_batch_cs-glucose_lim-none_tea-oxygen_medium-m9
+# label: GEM in-silico M9 + glucose
+# formerly: ifo0880-gem-medium-m9-glc.nutrients.fba
+# nutrients block for medium 'm9_glc'
+# generated from m9_glc.csv; 17 of 17 components resolved to MetaCyc
+# unresolved entries are commented out and need a compound frame
+
+pgdb: ifo0880
+
+nutrients:
+CA+2[CCO-EXTRACELLULAR]                               ## Calcium ion
+CL-[CCO-EXTRACELLULAR]                                ## Cl-
+CU+2[CCO-EXTRACELLULAR]                               ## Copper(II) ion
+FE+2[CCO-EXTRACELLULAR]                               ## iron
+K+[CCO-EXTRACELLULAR]                                 ## Potassium ion
+MG+2[CCO-EXTRACELLULAR]                               ## Magnesium ion
+MN+2[CCO-EXTRACELLULAR]                               ## Manganese(II) ion
+NA+[CCO-EXTRACELLULAR]                                ## sodium
+AMMONIUM[CCO-EXTRACELLULAR]                           ## ammonium
+NI+2[CCO-EXTRACELLULAR]                               ## Nickel(II) ion
+SULFATE[CCO-EXTRACELLULAR]                            ## sulphate
+ZN+2[CCO-EXTRACELLULAR]                               ## Zinc(II) ion
+Pi[CCO-EXTRACELLULAR]                                 ## phosphate
+PROTON[CCO-EXTRACELLULAR]                             ## H+
+OXYGEN-MOLECULE[CCO-EXTRACELLULAR]                    ## oxygen
+D-Glucose[CCO-EXTRACELLULAR]                         :upper-bound 5  ## D-glucose
+BIOTIN[CCO-CYTOSOL]                                  :upper-bound 0.01  ## biotin

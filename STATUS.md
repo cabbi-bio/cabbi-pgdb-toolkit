@@ -1,0 +1,179 @@
+# CABBI BioCyc — status and next actions
+
+*Updated 9 Dec 2026. Supersedes `ClaudeScienceBioCyc2026-12-09-artifacts/CABBI-BioCyc-status-2026-11-24.md`
+(8 Dec version), which still holds the background, the 12 built-in Rt corrections and the
+trial-build instructions.* Working folder from now on: `cabbi_biocyc/`.
+
+## Meeting, 10 Dec 2026
+
+Agenda, notes and the decisions needed from researchers: **`MEETING-2026-12-10.md`**. It carries the
+four review queues (63 Rt name conflicts, 10 real transporter decisions, 151 Io pair rows, 275
+consequential Li 2026 rows), the condition-convention ratification, the missing DOIs, and the
+engineered-strain blocker. It also contains an addendum on what it would take for the researchers to
+do this work themselves with Claude: access, conventions, and a suggested one-hour pilot.
+
+## 0. Researcher answers (from an earlier meeting; relayed by Jessie 9 Dec)
+
+**Priority: Rt first.** Then the SD108 database.
+
+| Question | Answer | What it means for the work |
+|---|---|---|
+| TAL paper (Cao 2022): notes on target genes? | **Yes** | Cited notes on the Table S1a/S1b target genes in the wild-type `IFO0880` database. This doesn't settle whether separate engineered-strain databases are wanted (8 Dec side-chat idea). The generator stays parked until someone asks for it. |
+| Maranas iRhto models | **Both versions**, carbon- and nitrogen-limited, **in one database** (confirmed 9 Dec) | Gene annotations are loaded once (take gene data from iRhtoC) and cite both. The two versions appear on the organism page as condition-labelled models. |
+| Links beyond SGD? | **Yes:** UniProt, KEGG, Rhea "if we can get them" | Checked 9 Dec: **UniProt.** The UniProt entries for the JGI/NCBI gene models (e.g. A0A2T0AH04) were deleted ("not part of a reference proteome"). The live R. toruloides reference proteome is UP000199069 (7,496 proteins, accessions A0A0K3…). **It is also IFO0880**: a separate UC Berkeley assembly, GCA_001255795.1, with its own gene models. **Final package built 9 Dec with 6,522 UniProt links; see FINAL-BUILD-IFO0880.md.** So links must go to the paired protein in that proteome, found by sequence matching as for Yarrowia, and be labelled as such. The same pairing fixes the 204 unmatched Li 2026 Rt IDs. **Rhea.** It is reaction-level: MetaCyc reactions already carry Rhea links, so predicted reactions get them automatically. Gene-level Rhea links come through the UniProt pairing. **KEGG.** Not yet checked (KEGG's API didn't answer from here). JGI's KEGG file gives EC numbers and pathway names, not KEGG gene IDs. |
+| Gene names that disagree | **Overwrite with the newest published name** | Newest published name becomes the main name. We'll keep the old name as a synonym so searches for it still work, and cite the DOI. |
+| SD108 database for Io | **Yes** | Build from NCBI GCA_000764455.1, which has no functions of its own. Functions come from (1) the 850 iIsor850 model genes and (2) transfer from JGI Isori2 across the 3,886 confident sequence-matched pairs (`out/io_sd108_isori2_rbh.tsv`). Starts after Rt. |
+
+## 1. What changed on 9 Dec
+
+| Task (from the 8 Dec list) | Result |
+|---|---|
+| 4. Integration-site coordinates | **Settled.** All 30 sequences of NCBI GCA_000988875.2 are base-for-base identical to the 30 JGI `Rhoto_IFO0880_4` scaffolds (same strand). Zhao-lab coordinates need only the accession→`scaffold_N` lookup in `out/rt_ncbi_jgi_scaffolds.tsv`. Next: load the sites themselves. |
+| 5. Rt gene IDs in other datasets | **Settled, differently than expected.** NCBI's locus tags for this assembly are `AAT19DRAFT_N`, and N = JGI protein ID for all 8,490 genes (32 apparent misses are identical-sequence paralogues). The `RTO4_` IDs are not at NCBI; but the Jagtap/Rao repo (`raogroupuiuc/rt88_growth`) keys its RNA-seq on JGI `mRNA_N`, which maps 1:1 to all 8,490 JGI proteins (`out/rt_jgi_mrna_to_protein.tsv`). So the Jagtap data joins directly. |
+| 8. Yarrowia strain (Li et al. 2026) | **Different strain.** The paper used **W29** and reports proteins as UniProt accessions (CLIB122 reference proteome UP000001300 + iYali4 `YALI0` IDs). Our PGDB is JGI **NRRL Y-64008** (= NCBI GCA_029531965.1; `LXG23DRAFT_N` = JGI ID). **Paired by sequence:** 2,297 of the 2,314 quantified Yl proteins have a confident reciprocal best hit; 2,295 land on a `YARLIY64008` gene frame. `out/yl_li2026_to_yarliy64008cyc.tsv`. |
+| Li 2026, Rt side | Its Rt "Gene ID" column is the JGI protein ID for 2,275 of 2,479 proteins; the other 204 need a look. |
+| 3. SD108↔Isori2 pairing | **Done (first pass).** SD108 proteome from NCBI GCA_000764455.1 (7,107 proteins; model genes are its `JL09_g####` locus tags). Of the 850 iIsor850 model genes: **699 confident pairs** (698 with an `ISORI2BASE` frame), 65 low-coverage (partial SD108 gene models), 72 paralogue cases, 14 with no Isori2 counterpart. Median identity 100%. `out/io_iisor850_to_isori2cyc.tsv` (per model gene, with a suggested action) and `out/io_sd108_isori2_rbh.tsv` (whole proteome). |
+| 6. Condition registry + media renames | **Done (proposed).** `registry/conditions.tsv`, 20 conditions: the 6 GEM media, Jagtap ×5, Li 2026 Rt ×3 and Yl ×3, and 3 relayed examples (Mishra, Shen, Dubinkina) still to check against the papers. `scripts/conditions.py check` validates the IDs; the six `.fba` files are renamed into `media/`. |
+
+### Convention changes to raise at the meeting
+- Added a **`medium-<base>`** modifier (ypd, ynb, m9, yp). Without it, e.g. Jagtap's YP+glucose and the
+  GEM's YPD+glucose and Li's YNB+glucose would all be `rt-ifo0880_batch_cs-glucose_lim-none_tea-oxygen`.
+  So the 8 Dec Jagtap example becomes `rt-ifo0880_batch_cs-acetate_lim-none_tea-oxygen_medium-yp`.
+- Added **`cs-none`** (base medium with no carbon, used by the carbon-source screens) and **`nsrc-none`**
+  (no nitrogen source, for the nitrogen screen base).
+- IDs run to ~70 characters. Fine as file names; check they display acceptably as Omics Viewer column headers.
+
+## 1a. FINAL BUILD `IFO0880`: DONE and saved on the server (9 Dec)
+
+At `pgdbs/user/ifo0880cyc/29.5/`, built from `out/ifo0880_final_pathologic_input_2026-12-09.tar.gz`.
+8,490 genes, 30 replicons, 316 pathways, 1,714 enzymatic and 9 transport reactions, 861 enzymes,
+134 transporters, 1,613 compounds, 0 complexes, 0 tRNAs. ATH1 and ATP1 checked, UniProt links present.
+Cellular Overview generated. The Pathway Hole Filler fails with a Pathway Tools 29.5 error (`"US-ASCII"`
+external-format); SRI support email drafted. 85 TIP transporter proposals are left unreviewed.
+Old live database: `~/ifo0880cyc-live-2026-12-09` plus a tarball. Registry metadata renamed to `*.stale-2026-12-09`.
+Details and rollback: `FINAL-BUILD-IFO0880.md`. **LIVE on the public site** (IT restart 9 Dec; public-site checks passed).
+
+## 1a-bis. Omics Viewer files for IFO0880 (9 Dec)
+
+`omics/`: 8 files from `scripts/make_omics_files.py`.
+- **Jagtap 2021 RNA-seq**, 8,072 genes: log2FC vs glucose and vs YP, log2 CPM means and samples,
+  plus full limma stats.
+- **Li 2026 Rt proteomics**, 2,383 genes: log2FC N/P vs replete, plus absolute means and samples.
+
+Keyed on `PID_N`, with condition-ID headers.
+- **Li 2026 Yl proteomics**, 2,295 genes for YARLIY64008Cyc, keyed on frame IDs `G2OZE-N` (W29 data on the Y-64008 database, through confident RBH pairs). Verified against the authors' numbers, and the biology
+checks out (glyoxylate shunt on acetate; flat XKS1 on xylose). `omics/README.md` explains loading.
+**Not yet tested in the actual Omics Viewer.** Hosting (linking them from the site) is still to decide.
+
+## 1a-ter. Scripted gene edits, first batch ready (9 Dec)
+
+`GENE-EDITS-IFO0880.md` has the full procedure. `scripts/gene_edits.py` turns
+`registry/gene_edits_ifo0880.tsv` into a Lisp file, which is run once in `pathway-tools -lisp` on the
+server. The first batch has 8,904 edits:
+- cited notes on 16 Cao 2022 TAL targets and 177 Jagtap 2021 key genes;
+- 79 name changes;
+- old-database synonyms restored;
+- `mRNA_N` synonyms for all genes.
+
+63 name conflicts are in `out/ifo0880_gene_names_review.tsv` for researchers. The Lisp is tested
+against a mock database in SBCL. **Applied and saved on the server 9 Dec** (ACC1 verified in `pathway-tools -lisp`; gene frame IDs are `PID_N`). Backup: `~/ifo0880cyc-before-edits-2026-12-09.tgz`. Gene page verified: |CITS: [PMID]| renders as numbered references [1], [2]. The References tab is EMPTY (no Publication records for the PMIDs). The probe ran; the fix is `out/ifo0880_gene_edits_2026-12-09-v2.lisp`, which creates PUB-35701887 and PUB-34491401 (mock-tested; **not yet run on the server**).
+
+## 1c. NEW PGDB `SD108` (Io): package ready (9 Dec)
+
+`out/sd108_pathologic_input_2026-12-09.tar.gz` (md5 ecd93d994c8f4ca03219574ea92e845c), from
+`scripts/build_sd108_input.py`. Genome GCA_000764455.1; 7,107 genes over 2,324 scaffolds.
+Annotation: iIsor850 model (850 names), P. kudriavzevii UP000249293 RBH (2,763 functions),
+S. cerevisiae UP000002311 RBH (932 names, 1,494 SGD links). 3,378 genes stay hypothetical.
+Validator clean; 7,044/7,107 translate exactly (63 partial genes at contig edges differ by one
+terminal residue). **Key finding: ISORI2 has no names or links at all, so the planned
+ISORI2-to-SD108 annotation transfer is dead; SD108's own UniProt proteome is withdrawn.**
+**BUILT AND VERIFIED on the server 9 Dec** (batch mode, PGDB at version 29.5): 7,107 genes,
+2,324 replicons, 333 pathways, 2,724 enzymatic reactions, 1,783 named genes, organism resolved as
+Pichia kudriavzevii. Cellular Overview generated and saved. **Needs an IT web-server restart to appear on the public site.** Gene frame IDs are UPPERCASED (`JL09_G50`).
+Name fixes ready and mock-tested: `out/sd108_name_fixes_2026-12-09.lisp` (259 edits) resolves the
+46 comma-joined and 70 contested names the IFO0880 way, leaving 1,697 named genes and no duplicates.
+**Not yet applied.** Run it before asking IT for the restart, so one restart brings everything live.
+Instructions and results: `BUILD-SD108.md`. **Was not built via the GUI.** Builds via PathoLogic **batch
+mode** (`-patho`), not the GUI: with 2,324 replicons the wizard dialogs run off the bottom of the
+screen. Package carries `organism-params.dat` so no dialogs are needed. Package renamed
+`out/sd108_pathologic_batch_2026-12-09.tar.gz` (md5 0d1c2a736323fd12319fd486f2df4aec).
+
+## 1b. Trial build `RTIFO0880`: PASSED (9 Dec)
+
+Built on the server by jesspb. Trial Parse was clean apart from EC warnings. All five checks pass:
+30 replicons (18 listed + 12 small "undisplayed"), `scaffold_4` present with 253 genes,
+**8,490 genes**, 20,683,845 bp, **316 pathways** (live DB: 1), 1,745 enzymatic and 62 transport reactions,
+860 enzymes. `ATH1` = SGD:YPR026W, EC 3.2.1.28, 939 aa, matching JGI, so the exon structure was read correctly.
+The summary line also carries the iRhto1108 ID (`rt0008`) and the Dinh 2019 DOI.
+
+The build ran **without BLAST** (not installed on the server), so the Pathway Hole Filler was skipped.
+
+**Fixes for the final package**, from the Trial Parse warnings:
+- drop `1.1.1.n12` (2 genes)
+- resolve ambiguous transferred ECs: 1.11.1.15 (8 genes), 2.1.1.43 (7), 5.4.2.1 (2)
+- replace deleted 1.5.3.11 (FMS1)
+- optionally update the unambiguous pre-2018 ECs (PathoLogic converts these itself)
+- add UniProt links (6,522 genes)
+
+**Before the final build:** get BLAST+ installed on the server (ask IT), so the hole filler runs.
+
+## 2. Still needs you
+
+1. ~~Trial build of `RTIFO0880`~~ done; move the trial DB out of `pgdbs/user/` before any web-server restart.
+   Original instructions: in the Pathway Tools app (steps in the 8 Dec doc §3; package
+   `out/rtifo0880_pathologic_input.tar.gz`, unchanged). I can't reach the server from here.
+   Paste back the Trial Parse messages and the after-build checks (30 replicons, 8,490 genes,
+   `ATH1` = 939 aa starting `MPASRRSRLLLAAAASIPLA`). Remove the trial DB before any web-server restart.
+2. **Meeting confirmations:** TAL/engineered-strain scope; the condition convention incl. the
+   additions above; DOIs/details for Shen 2024, Dubinkina 2024, Mishra.
+
+## 3. Next work I can do without the server
+
+**UniProt pairing for Rt: done 9 Dec** (`out/rt_jgi_uniprot_rbh.tsv`). UniProt's R. toruloides reference proteome UP000199069
+has 7,496 proteins: 865 carry Rhea links and **none carries a KEGG link**. **6,522 of our 8,490 genes** pair confidently
+(median identity 100%), and 788 of those gain gene-level Rhea links. KEGG has no gene-level route for
+this species from UniProt; KEGG only via pathway names/EC (already in PathoLogic's output).
+Li 2026 Rt proteomics (`out/rt_li2026_to_jgi.tsv`): 2,212 IDs agree with the pairing, 155 more are
+rescued by it, 1 disagrees, 70 are paper-ID-only, 303 unresolved (most are the 254 unquantified rows).
+
+Rt first, in this order:
+- ~~**Final Rt package (`IFO0880`)**~~ done 9 Dec: built with UniProt links and **LIVE on the server** (8,490 genes, 316 pathways). See FINAL-BUILD-IFO0880.md.
+- ~~**Rt gene notes**~~ done 9 Dec: Cao 2022 TAL targets + Jagtap Key Genes, cited, newest-name rule; applied in edit batch v1. 63 name conflicts await researcher review (`out/ifo0880_gene_names_review.tsv`).
+- ~~**Both Maranas versions**~~ ready 9 Dec in edit file v3 (organism note and 6 gene notes; see GENE-EDITS-IFO0880.md). Model differences beyond biomass = the 2023 update missing from iRhtoN (tell the Maranas group).
+- ~~**Omics Viewer files**~~ built 9 Dec: `scripts/make_omics_files.py` -> 11 files in `omics/` (8 Rt, 3 Yl), verified against the papers' own numbers. **Not yet test-loaded in the viewer, and no decided route for researchers to get them.**
+- ~~**Integration-site loader**~~ done 9 Dec: `scripts/integration_sites.py` -> `out/rt_integration_sites.{tsv,gff3}` (1,937 sites, 21 characterized) + 34 gene notes in edit file v4. Data came from Illinois Data Bank IDB-4854964, not the GitHub repo (which holds only code).
+- ~~**Growth-observation and essentiality loader**~~ done 9 Dec: `scripts/growth_essentiality.py` -> `out/rt_gene_essentiality.tsv` + 1,080 notes in edit file v5 (1,079 gene essentiality + 1 organism growth note). All experimental observations, clearly labelled; model predictions deliberately not loaded.
+- ~~**TIP transporter review table**~~ done 9 Dec: `out/ifo0880_transport_review.tsv` (85 proposals).
+  The proposals were **never in the database** -- only 9 transport reactions exist there. They survive only in PathoLogic's own report, `<pgdb>/29.5/reports/transport-summary_2026-12-09.txt`, now copied to `out/`. `scripts/transport_review.py` parses it; `out/ifo0880_probe_transporters.lisp` (read-only) separately dumped the 9 real reactions to `out/ifo0880_transport_dump.tsv`.
+  **85 proposals reduce to 10 real decisions.** 75 are mechanically rejectable: 67 use `periplasm` or `chloroplast stroma` (neither exists in yeast), 8 have no equation, 6 no substrate, 3 a substrate misparsed out of a protein name. The 10 left are 8 hexose transporters, ATG22 (L-isoleucine) and OAC1 (oxaloacetate).
+  **Two need domain judgement the flags cannot give:** ATG22 is a vacuolar amino-acid effluxer in yeast, so `extracellular space -> cytosol` is probably the wrong membrane; and OAC1 imports oxaloacetate *into* mitochondria, so the proposed direction may be reversed.
+- ~~**Review queue**~~ done 9 Dec: `scripts/review_queue.py` -> two TSVs, same shape as the transporter table (evidence, then empty DECISION / NOTES).
+  - `out/io_iisor850_pair_review.tsv` **151 rows**, all of them real decisions: 14 model genes with no SD108 counterpart, 72 non-reciprocal matches where a paralogue may have been picked, 65 reciprocal hits whose alignment covers too little.
+  - `out/rt_li2026_id_review.tsv` **529 rows**, of which **275 change anything**: 70 paper-only IDs and 95 unresolved accessions that carry measurements, plus 109 rescued by our pairing that deserve a spot check. The remaining 254 carry no measurements, so leaving them unresolved costs nothing. Rows are sorted by consequence, not by uncertainty.
+  - **Applied to the omics files 9 Dec**: `make_omics_files.py` now prefers a full-length identical sequence match over the paper's Gene ID. It fires on 12 Li Rt rows and changes one: A0A0K3CCU2's measurements moved from TNA1 to STL4_rt. The other 11 are `9176|9177`-style double IDs where the outcome was already right.
+  - **The one outright disagreement is settled**: Li's A0A0K3CCU2 is JGI **11924** (STL4_rt), a 100% identity reciprocal best hit over the full length of both proteins; the paper's ID 12221 is TNA1, a different gene that pairs cleanly with A0A0K3C9C4. No researcher needed.
+- ~~Reload the ~38 old-database curation items~~ **complete (checked 9 Dec).**
+  - **Names and SGD links:** every curated name and SGD link is in the rebuild, or is a synonym from edit batch v1. The 16 old records with no protein ID all match rebuilt genes by position.
+  - **Old SGD values not reloaded:** the 17 that differ are typos the rebuild fixed (e.g. PR026W, YDR483W for VMA3).
+  - **History notes not reloaded:** the old 'Please Edit This' placeholder history notes were deliberately left out.
+- **Engineered-strain generator** -- scope answered 9 Dec: (1) a **separate PGDB per strain**, decided at an earlier meeting; (2) **every engineered CABBI strain**, not just Cao's TAL producers; (3) **full detail** (plasmids, promoters, copy number, integration site); (4) **jesspb maintains it**.
+  **Blocker: the genotypes do not exist in the repo.** `ref/cao2022_tal/` has target genes, protein IDs, primers and N20 sgRNA sequences, but not which strain carries which edits. Someone must supply a strain list before any strain database can be generated.
+  Given (4), the generator must make adding a strain **one manifest row**, not hand curation.
+  **Manifest designed 9 Dec: see STRAINS.md** -- `registry/strains.tsv` + `registry/strain_edits.tsv`, validated by `scripts/strains.py` (cross-checks gene IDs against the build and integration sites against the Xu 2025 data). Seeded with 18 edits from Cao 2022: 6 confirmed knockouts, 10 inferred overexpressions, 2 cassettes. **0 strains buildable** until someone says which strain carries which edit.
+
+## 4. Files
+
+```
+cabbi_biocyc/
+  STATUS.md                     this file
+  README.md                     toolkit README (from 8 Dec)
+  scripts/                      8 Dec toolkit + new:
+    map_ncbi_to_jgi.py          NCBI scaffolds/proteins -> JGI scaffolds/protein IDs, by sequence
+    rbh_pair.py                 reciprocal-best-hit pairing of two proteomes (needs DIAMOND: brew install diamond)
+    conditions.py               validate registry; rename media .fba files to condition IDs
+  registry/conditions.tsv       condition registry (source of truth)
+  media/                        six .fba nutrient blocks, renamed to condition IDs
+  out/                          all tables (8 Dec + new mappings above)
+  ref/                          downloaded references: NCBI Rt/Io/Yl assemblies+proteomes,
+                                rt88_growth data, Li 2026 supplement + Yl UniProt sequences
+```

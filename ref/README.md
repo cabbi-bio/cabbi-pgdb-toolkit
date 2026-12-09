@@ -1,0 +1,30 @@
+# Reference data — not in git
+
+This folder holds ~171 MB of downloaded source data. It is **deliberately not tracked**: every file
+is re-downloadable from a public source, and git is the wrong place for assembly FASTAs. This file
+is the record of what belongs here and where each piece came from, so a fresh clone can be refilled.
+
+| Folder | What it is | Source |
+|---|---|---|
+| `ncbi_rt/` | *R. toruloides* IFO 0880 assembly GCA_000988875.2 (genome, GFF, proteins) | NCBI Datasets |
+| `ncbi_io/` | *I. orientalis* SD108 assembly GCA_000764455.1 (genome, GFF, proteins) | NCBI Datasets |
+| `ncbi_yl/` | *Y. lipolytica* NRRL Y-64008 assembly GCA_029531965.1 | NCBI Datasets |
+| `uniprot_rt/` | *R. toruloides* reference proteome UP000199069 (7,496 proteins) + cross-references | UniProt REST |
+| `uniprot_io/` | *P. kudriavzevii* UP000249293 and *S. cerevisiae* UP000002311 proteomes | UniProt REST |
+| `iisor850/` | iIsor850 genome-scale metabolic model (SBML) | `github.com/maranasgroup/iIsor_memote` |
+| `li2026/` | Li et al. 2026 proteomics supplement (Rt and Yl) | journal supplementary files |
+| `rt88_growth/` | Jagtap/Rao RNA-seq counts and growth data | `github.com/raogroupuiuc/rt88_growth` |
+| `zhao_sites/` | Xu et al. 2025 integration sites, Tables S2–S4 | Illinois Data Bank IDB-4854964 |
+| `jagtap2021_idb/` | Jagtap 2021 supporting data | Illinois Data Bank |
+| `cao2022_tal/` | Cao 2022 TAL target genes, primers, sgRNA sequences | journal supplementary files |
+
+Two things worth knowing before re-downloading:
+
+- **SD108's own UniProt proteome (UP000029867) has been withdrawn** and returns no entries. That is
+  why annotation comes from a related *P. kudriavzevii* strain instead.
+- **The UniProt entries for the JGI/NCBI Rt gene models were deleted** ("not part of a reference
+  proteome"). The live proteome UP000199069 is a *different assembly* of the same strain, which is
+  why Rt UniProt links are made by sequence matching rather than by looking up an accession.
+
+`scripts/rbh_pair.py` needs DIAMOND (`brew install diamond`). The Pathway Tools build steps need
+the server; see `BUILD-SD108.md` and `FINAL-BUILD-IFO0880.md`.

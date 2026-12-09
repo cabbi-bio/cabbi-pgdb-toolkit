@@ -1,0 +1,34 @@
+# condition: rt-ifo0880_batch_cs-none_lim-none_tea-oxygen_medium-ynb
+# label: GEM in-silico YNB base, no carbon
+# formerly: ifo0880-gem-medium-ynb.nutrients.fba
+# nutrients block for medium 'ynb'
+# generated from ynb.csv; 24 of 24 components resolved to MetaCyc
+# unresolved entries are commented out and need a compound frame
+
+pgdb: ifo0880
+
+nutrients:
+CA+2[CCO-EXTRACELLULAR]                               ## Calcium ion
+CL-[CCO-EXTRACELLULAR]                                ## Cl-
+CU+2[CCO-EXTRACELLULAR]                               ## Copper(II) ion
+FE+2[CCO-EXTRACELLULAR]                               ## iron
+K+[CCO-EXTRACELLULAR]                                 ## Potassium ion
+MG+2[CCO-EXTRACELLULAR]                               ## Magnesium ion
+MN+2[CCO-EXTRACELLULAR]                               ## Manganese(II) ion
+NA+[CCO-EXTRACELLULAR]                                ## sodium
+AMMONIUM[CCO-EXTRACELLULAR]                           ## ammonium
+NI+2[CCO-EXTRACELLULAR]                               ## Nickel(II) ion
+SULFATE[CCO-EXTRACELLULAR]                            ## sulphate
+ZN+2[CCO-EXTRACELLULAR]                               ## Zinc(II) ion
+Pi[CCO-EXTRACELLULAR]                                 ## phosphate
+PROTON[CCO-EXTRACELLULAR]                             ## H+
+THIAMINE[CCO-EXTRACELLULAR]                          :upper-bound 0.25  ## thiamine
+RIBOFLAVIN[CCO-EXTRACELLULAR]                        :upper-bound 0.25  ## riboflavin
+NIACINE[CCO-EXTRACELLULAR]                           :upper-bound 0.25  ## nicotinate
+PYRIDOXINE[CCO-EXTRACELLULAR]                        :upper-bound 0.25  ## pyridoxine
+CPD-12826[CCO-EXTRACELLULAR]                         :upper-bound 0.25  ## folate
+PANTOTHENATE[CCO-EXTRACELLULAR]                      :upper-bound 0.25  ## (R)-pantothenate
+P-AMINO-BENZOATE[CCO-EXTRACELLULAR]                  :upper-bound 0.25  ## 4-aminobenzoate
+MYO-INOSITOL[CCO-EXTRACELLULAR]                      :upper-bound 0.25  ## myo-inositol
+OXYGEN-MOLECULE[CCO-EXTRACELLULAR]                    ## oxygen
+BIOTIN[CCO-CYTOSOL]                                  :upper-bound 0.01  ## biotin

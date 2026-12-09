@@ -1,0 +1,152 @@
+model_gene	uniprot	sd108_protein_id	isori2cyc_frame	pair_class	percent_identity	coverage_sd108	coverage_isori2	suggested_action	why_it_needs_a_look	DECISION	RESEARCHER NOTES
+JL09_g1218	A0A099P6L6			no_hit				no counterpart in Isori2	no SD108 protein matched this model gene at all		
+JL09_g1613	A0A099P2B8			no_hit				no counterpart in Isori2	no SD108 protein matched this model gene at all		
+JL09_g2023	A0A099P1R9			no_hit				no counterpart in Isori2	no SD108 protein matched this model gene at all		
+JL09_g2555	A0A099NZY3			no_hit				no counterpart in Isori2	no SD108 protein matched this model gene at all		
+JL09_g3071	A0A099P0G6			no_hit				no counterpart in Isori2	no SD108 protein matched this model gene at all		
+JL09_g3134	A0A099P0S1			no_hit				no counterpart in Isori2	no SD108 protein matched this model gene at all		
+JL09_g3376	A0A099P007			no_hit				no counterpart in Isori2	no SD108 protein matched this model gene at all		
+JL09_g3704	A0A099NZ45			no_hit				no counterpart in Isori2	no SD108 protein matched this model gene at all		
+JL09_g4149	A0A099NVP6			no_hit				no counterpart in Isori2	no SD108 protein matched this model gene at all		
+JL09_g4151	A0A099NV28			no_hit				no counterpart in Isori2	no SD108 protein matched this model gene at all		
+JL09_g4152	A0A099NXT2			no_hit				no counterpart in Isori2	no SD108 protein matched this model gene at all		
+JL09_g4153	A0A099NVQ3			no_hit				no counterpart in Isori2	no SD108 protein matched this model gene at all		
+JL09_g4155	A0A099NXS7			no_hit				no counterpart in Isori2	no SD108 protein matched this model gene at all		
+JL09_g5001	A0A099NTD5			no_hit				no counterpart in Isori2	no SD108 protein matched this model gene at all		
+JL09_g2577	A0A099P2H0	355054	G2OZF-13426	best_only	22.1	0.66	0.66	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g1391	A0A099P619	3136	G2OZF-18271	best_only	22.9	0.42	0.45	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g1661	A0A099P2N9	355152	G2OZF-13416	best_only	70.4	0.91	0.92	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g173	A0A099P708	302087	G2OZF-16928	best_only	76.2	0.94	0.94	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g3344	A0A099P0A2	323966	G2OZF-13748	best_only	88.1	1.00	0.90	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g5182	A0A099NS69	250572	G2OZF-11550	best_only	90.1	1.00	0.52	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g5501	A0A099NTM7	291464	G2OZF-12627	best_only	93.2	1.00	1.00	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g2953	A0A099P0X8	281985	G2OZF-15825	best_only	94.5	0.48	0.30	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g4506	A0A099NWQ2	156646	G2OZF-13011	best_only	96.5	1.00	1.00	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g4510	A0A099NWQ2	156646	G2OZF-13011	best_only	96.5	1.00	1.00	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g4088	A0A099NV99	208261	G2OZF-9784	best_only	96.7	0.88	0.67	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g4623	A0A099NW98	327200	G2OZF-12210	best_only	98.0	0.82	0.97	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g5141	A0A099NUP6	180281	G2OZF-10881	best_only	98.1	0.51	0.37	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g3912	A0A099NWI3	241766	G2OZF-17297	best_only	98.2	0.81	0.21	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g6627	A0A099NMA6	94858	G2OZF-15169	best_only	98.2	1.00	0.20	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g1785	A0A099P237	314200	G2OZF-13842	best_only	98.4	1.00	1.00	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g6358	A0A099NPP8	184611	G2OZF-10655	best_only	98.4	1.00	0.81	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g4625	A0A099NUA8	306605	G2OZF-12362	best_only	98.6	1.00	1.00	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g3090	A0A099P0N3	200489	G2OZF-10062	best_only	98.7	1.00	1.00	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g2910	A0A099NZB2	70982	G2OZF-15955	best_only	98.9	1.00	1.00	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g6457	A0A099NRA1	203055	G2OZF-10022	best_only	98.9	1.00	0.37	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g860	A0A099P7C4	21091	G2OZF-17569	best_only	99.0	1.00	1.00	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g4995	A0A099NTE1	152416	G2OZF-13263	best_only	99.1	1.00	1.00	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g5105	A0A099NT13	356726	G2OZF-11007	best_only	99.1	1.00	0.98	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g5291	A0A099NU66	360296	G2OZF-16005	best_only	99.1	1.00	0.65	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g936	A0A099P7D6	243330	G2OZF-17105	best_only	99.1	1.00	1.00	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g2450	A0A099P305	205637	G2OZF-9918	best_only	99.2	0.94	0.92	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g4890	A0A099NTP2	311344	G2OZF-15766	best_only	99.2	1.00	0.61	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g995	A0A099P499	314339	G2OZF-13824	best_only	99.2	1.00	0.30	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g5026	A0A099NSM0	176798	G2OZF-11618	best_only	99.4	1.00	1.00	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g4392	A0A099NV50	277935	G2OZF-9626	best_only	99.5	0.42	0.30	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g4696	A0A099NW10	209542	G2OZF-9736	best_only	99.5	1.00	1.00	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g5066	A0A099NUX9	312888	G2OZF-16486	best_only	99.5	1.00	0.82	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g5140	A0A099NSX5	180281	G2OZF-10881	best_only	99.5	0.51	0.37	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g5691	A0A099NSY9	10335	G2OZF-17949	best_only	99.5	1.00	1.00	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g2111	A0A099P3A8	17644	G2OZF-17757	best_only	99.6	0.55	0.71	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g2542	A0A099P0G7	353790	G2OZF-9227	best_only	99.6	1.00	1.00	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g4719	A0A099NU08	208410	G2OZF-9768	best_only	99.6	0.51	0.83	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g5170	A0A099NUU9	303105	G2OZF-16570	best_only	99.6	1.00	0.83	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g657	A0A099P5V7	153029	G2OZF-13217	best_only	99.6	0.30	0.98	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g4031	A0A099NVG7	277901	G2OZF-9628	best_only	99.7	0.46	0.44	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g4686	A0A099NW22	81922	G2OZF-15491	best_only	99.8	0.87	1.00	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g5009	A0A099NVA9	323336	G2OZF-16302	best_only	99.8	1.00	1.00	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g1013	A0A099P492	245138	G2OZF-14537	best_only	100.0	0.71	1.00	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g1156	A0A099P6M8	306583	G2OZF-12374	best_only	100.0	1.00	0.17	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g2078	A0A099P3E9	16987	G2OZF-17787	best_only	100.0	0.99	0.16	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g2241	A0A099P0R6	151596	G2OZF-13273	best_only	100.0	1.00	0.41	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g2650	A0A099P288	245328	G2OZF-14515	best_only	100.0	1.00	1.00	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g3243	A0A099NXN8	176690	G2OZF-11638	best_only	100.0	0.76	1.00	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g3400	A0A099P049	356384	G2OZF-12092	best_only	100.0	0.93	0.44	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g4461	A0A099NWS5	302624	G2OZF-16759	best_only	100.0	0.82	1.00	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g4707	A0A099NTG3	9808	G2OZF-17995	best_only	100.0	1.00	1.00	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g4745	A0A099NVV6	169803	G2OZF-11880	best_only	100.0	1.00	1.00	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g4804	A0A099NVV0	242008	G2OZF-17273	best_only	100.0	1.00	1.00	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g5116	A0A099NUS5	71714	G2OZF-15923	best_only	100.0	1.00	0.56	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g5227	A0A099NUM9	207796	G2OZF-9810	best_only	100.0	1.00	0.15	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g5303	A0A099NUG3	303115	G2OZF-16560	best_only	100.0	1.00	0.08	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g5326	A0A099NU43	241766	G2OZF-17297	best_only	100.0	0.81	0.11	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g5355	A0A099NSE7	306583	G2OZF-12374	best_only	100.0	1.00	0.23	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g5356	A0A099NU24	306583	G2OZF-12374	best_only	100.0	1.00	0.23	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g5609	A0A099NTN0	341831	G2OZF-16159	best_only	100.0	1.00	0.41	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g5716	A0A099NSW1	250572	G2OZF-11550	best_only	100.0	0.99	0.37	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g5836	A0A099NR43	258060	G2OZF-15872	best_only	100.0	1.00	0.35	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g5874	A0A099NSU0	327554	G2OZF-11133	best_only	100.0	0.94	0.98	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g6078	A0A099NPP5	364239	G2OZF-10100	best_only	100.0	1.00	0.23	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g6131	A0A099NQA6	345029	G2OZF-9259	best_only	100.0	1.00	0.51	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g6134	A0A099NS02	258330	G2OZF-15830	best_only	100.0	0.92	0.14	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g6147	A0A099NS16	251600	G2OZF-10563	best_only	100.0	0.93	0.34	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g6155	A0A099NS16	251600	G2OZF-10563	best_only	100.0	0.93	0.34	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g6330	A0A099NRF5	156355	G2OZF-13043	best_only	100.0	1.00	0.53	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g6629	A0A099NL08	94858	G2OZF-15169	best_only	100.0	1.00	0.20	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g982	A0A099NSZ0	303121	G2OZF-16554	best_only	100.0	1.00	1.00	review: paralogue	the best match is not reciprocal, so a paralogue may have been picked		
+JL09_g2829	A0A099NZ17	303492	G2OZF-14204	RBH	82.0	0.59	1.00	review: partial/short model	reciprocal best hit, but the alignment covers too little of one or both proteins		
+JL09_g5367	A0A099NRT8	356371	G2OZF-12094	RBH	83.6	1.00	0.42	review: partial/short model	reciprocal best hit, but the alignment covers too little of one or both proteins		
+JL09_g1820	A0A099P4Q7	342839	G2OZF-13511	RBH	87.5	0.98	0.52	review: partial/short model	reciprocal best hit, but the alignment covers too little of one or both proteins		
+JL09_g2239	A0A099P2Z5	291600	G2OZF-12617	RBH	88.4	0.37	0.99	review: partial/short model	reciprocal best hit, but the alignment covers too little of one or both proteins		
+JL09_g5185	A0A099NUI9	250572	G2OZF-11550	RBH	91.3	1.00	0.52	review: partial/short model	reciprocal best hit, but the alignment covers too little of one or both proteins		
+JL09_g2354	A0A099P358	245087	G2OZF-14547	RBH	91.5	0.60	0.97	review: partial/short model	reciprocal best hit, but the alignment covers too little of one or both proteins		
+JL09_g399	A0A099P868	344567	G2OZF-10147	RBH	93.0	0.48	0.90	review: partial/short model	reciprocal best hit, but the alignment covers too little of one or both proteins		
+JL09_g960	A0A099P7B0	243613	G2OZF-17065	RBH	94.3	1.00	0.45	review: partial/short model	reciprocal best hit, but the alignment covers too little of one or both proteins		
+JL09_g3514	A0A099NWU2	266840	G2OZF-17031	RBH	95.5	0.55	1.00	review: partial/short model	reciprocal best hit, but the alignment covers too little of one or both proteins		
+JL09_g3880	A0A099NYJ9	243630	G2OZF-17061	RBH	96.3	0.54	0.91	review: partial/short model	reciprocal best hit, but the alignment covers too little of one or both proteins		
+JL09_g1479	A0A099P5I9	288158	G2OZF-14342	RBH	96.4	0.98	0.52	review: partial/short model	reciprocal best hit, but the alignment covers too little of one or both proteins		
+JL09_g405	A0A099P643	352796	G2OZF-10124	RBH	96.4	0.40	1.00	review: partial/short model	reciprocal best hit, but the alignment covers too little of one or both proteins		
+JL09_g1765	A0A099P4F0	83965	G2OZF-15369	RBH	96.7	0.67	0.47	review: partial/short model	reciprocal best hit, but the alignment covers too little of one or both proteins		
+JL09_g133	A0A099P6S6	266457	G2OZF-17033	RBH	96.9	0.43	0.87	review: partial/short model	reciprocal best hit, but the alignment covers too little of one or both proteins		
+JL09_g678	A0A099P7S4	306169	G2OZF-12535	RBH	97.2	0.51	0.99	review: partial/short model	reciprocal best hit, but the alignment covers too little of one or both proteins		
+JL09_g4723	A0A099NVZ4	208410	G2OZF-9768	RBH	97.5	0.52	0.84	review: partial/short model	reciprocal best hit, but the alignment covers too little of one or both proteins		
+JL09_g849	A0A099P738	168385	G2OZF-11910	RBH	97.6	1.00	0.59	review: partial/short model	reciprocal best hit, but the alignment covers too little of one or both proteins		
+JL09_g684	A0A099P7N5	306162	G2OZF-12541	RBH	97.7	0.54	0.99	review: partial/short model	reciprocal best hit, but the alignment covers too little of one or both proteins		
+JL09_g1157	A0A099P626	306583	G2OZF-12374	RBH	98.0	0.99	0.50	review: partial/short model	reciprocal best hit, but the alignment covers too little of one or both proteins		
+JL09_g2920	A0A099P1J4	70900	G2OZF-15957	RBH	98.1	0.55	1.00	review: partial/short model	reciprocal best hit, but the alignment covers too little of one or both proteins		
+JL09_g1420	A0A099P588	98972	G2OZF-15017	RBH	98.3	0.41	0.90	review: partial/short model	reciprocal best hit, but the alignment covers too little of one or both proteins		
+JL09_g2777	A0A099NZ58	244464	G2OZF-14623	RBH	98.4	0.83	0.60	review: partial/short model	reciprocal best hit, but the alignment covers too little of one or both proteins		
+JL09_g3779	A0A099NYY9	313918	G2OZF-13881	RBH	98.7	0.27	0.90	review: partial/short model	reciprocal best hit, but the alignment covers too little of one or both proteins		
+JL09_g1692	A0A099P4K5	20195	G2OZF-17651	RBH	99.1	0.48	0.95	review: partial/short model	reciprocal best hit, but the alignment covers too little of one or both proteins		
+JL09_g2086	A0A099P142	17020	G2OZF-17783	RBH	99.2	0.21	1.00	review: partial/short model	reciprocal best hit, but the alignment covers too little of one or both proteins		
+JL09_g5855	A0A099NT00	356852	G2OZF-10122	RBH	99.2	0.85	0.41	review: partial/short model	reciprocal best hit, but the alignment covers too little of one or both proteins		
+JL09_g994	A0A099P6I2	314339	G2OZF-13824	RBH	99.3	1.00	0.31	review: partial/short model	reciprocal best hit, but the alignment covers too little of one or both proteins		
+JL09_g1979	A0A099P3T3	303250	G2OZF-14300	RBH	99.4	0.47	1.00	review: partial/short model	reciprocal best hit, but the alignment covers too little of one or both proteins		
+JL09_g3546	A0A099NZI4	7874	G2OZF-18065	RBH	99.5	0.40	0.97	review: partial/short model	reciprocal best hit, but the alignment covers too little of one or both proteins		
+JL09_g5758	A0A099NT51	223243	G2OZF-17392	RBH	99.5	0.96	0.51	review: partial/short model	reciprocal best hit, but the alignment covers too little of one or both proteins		
+JL09_g174	A0A099P8T4	302087	G2OZF-16928	RBH	99.6	0.30	1.00	review: partial/short model	reciprocal best hit, but the alignment covers too little of one or both proteins		
+JL09_g2411	A0A099P2F9	253571	G2OZF-9669	RBH	99.6	0.46	0.89	review: partial/short model	reciprocal best hit, but the alignment covers too little of one or both proteins		
+JL09_g2935	A0A099NYS9	69819	G2OZF-15969	RBH	99.6	0.52	0.94	review: partial/short model	reciprocal best hit, but the alignment covers too little of one or both proteins		
+JL09_g940	A0A099P6T0	303092	G2OZF-16576	RBH	99.6	1.00	0.46	review: partial/short model	reciprocal best hit, but the alignment covers too little of one or both proteins		
+JL09_g1714	A0A099P2D6	83128	G2OZF-15405	RBH	99.7	0.51	0.93	review: partial/short model	reciprocal best hit, but the alignment covers too little of one or both proteins		
+JL09_g2049	A0A099P1N6	245916	G2OZF-14418	RBH	99.7	0.51	0.94	review: partial/short model	reciprocal best hit, but the alignment covers too little of one or both proteins		
+JL09_g3024	A0A099NYY4	341909	G2OZF-16149	RBH	99.7	0.96	0.51	review: partial/short model	reciprocal best hit, but the alignment covers too little of one or both proteins		
+JL09_g3124	A0A099NY54	344963	G2OZF-9280	RBH	99.7	0.53	0.98	review: partial/short model	reciprocal best hit, but the alignment covers too little of one or both proteins		
+JL09_g780	A0A099P715	224845	G2OZF-11606	RBH	99.7	0.51	1.00	review: partial/short model	reciprocal best hit, but the alignment covers too little of one or both proteins		
+JL09_g117	A0A099P991	3136	G2OZF-18271	RBH	99.8	0.50	1.00	review: partial/short model	reciprocal best hit, but the alignment covers too little of one or both proteins		
+JL09_g4354	A0A099NWY4	165641	G2OZF-12825	RBH	99.8	0.58	0.97	review: partial/short model	reciprocal best hit, but the alignment covers too little of one or both proteins		
+JL09_g4539	A0A099NWM0	208399	G2OZF-9776	RBH	99.8	0.56	0.62	review: partial/short model	reciprocal best hit, but the alignment covers too little of one or both proteins		
+JL09_g2275	A0A099P106	98098	G2OZF-15065	RBH	99.9	0.41	1.00	review: partial/short model	reciprocal best hit, but the alignment covers too little of one or both proteins		
+JL09_g1640	A0A099P4H3	20539	G2OZF-17607	RBH	100.0	0.51	0.99	review: partial/short model	reciprocal best hit, but the alignment covers too little of one or both proteins		
+JL09_g1831	A0A099P436	304354	G2OZF-13928	RBH	100.0	0.57	0.93	review: partial/short model	reciprocal best hit, but the alignment covers too little of one or both proteins		
+JL09_g2226	A0A099P2W1	151092	G2OZF-13305	RBH	100.0	0.50	1.00	review: partial/short model	reciprocal best hit, but the alignment covers too little of one or both proteins		
+JL09_g2297	A0A099P3G6	314549	G2OZF-13800	RBH	100.0	0.99	0.49	review: partial/short model	reciprocal best hit, but the alignment covers too little of one or both proteins		
+JL09_g2484	A0A099NZR3	308664	G2OZF-9529	RBH	100.0	0.53	0.98	review: partial/short model	reciprocal best hit, but the alignment covers too little of one or both proteins		
+JL09_g2643	A0A099P1T0	80509	G2OZF-15569	RBH	100.0	0.54	0.73	review: partial/short model	reciprocal best hit, but the alignment covers too little of one or both proteins		
+JL09_g2924	A0A099NZ93	311263	G2OZF-15798	RBH	100.0	0.50	1.00	review: partial/short model	reciprocal best hit, but the alignment covers too little of one or both proteins		
+JL09_g3238	A0A099NZY9	176732	G2OZF-11626	RBH	100.0	0.47	1.00	review: partial/short model	reciprocal best hit, but the alignment covers too little of one or both proteins		
+JL09_g335	A0A099P617	183395	G2OZF-10735	RBH	100.0	0.20	0.91	review: partial/short model	reciprocal best hit, but the alignment covers too little of one or both proteins		
+JL09_g3504	A0A099NZC9	20017	G2OZF-17669	RBH	100.0	0.55	0.98	review: partial/short model	reciprocal best hit, but the alignment covers too little of one or both proteins		
+JL09_g3561	A0A099NZK0	14983	G2OZF-17885	RBH	100.0	1.00	0.58	review: partial/short model	reciprocal best hit, but the alignment covers too little of one or both proteins		
+JL09_g3668	A0A099NZ52	250824	G2OZF-11528	RBH	100.0	0.60	0.96	review: partial/short model	reciprocal best hit, but the alignment covers too little of one or both proteins		
+JL09_g3764	A0A099NWV4	286787	G2OZF-14376	RBH	100.0	0.98	0.50	review: partial/short model	reciprocal best hit, but the alignment covers too little of one or both proteins		
+JL09_g3782	A0A099NW81	306840	G2OZF-11386	RBH	100.0	1.00	0.49	review: partial/short model	reciprocal best hit, but the alignment covers too little of one or both proteins		
+JL09_g4121	A0A099NXY1	311347	G2OZF-15762	RBH	100.0	0.48	1.00	review: partial/short model	reciprocal best hit, but the alignment covers too little of one or both proteins		
+JL09_g4275	A0A099NVD0	12773	G2OZF-17899	RBH	100.0	0.58	0.90	review: partial/short model	reciprocal best hit, but the alignment covers too little of one or both proteins		
+JL09_g4505	A0A099NWK1	249693	G2OZF-12710	RBH	100.0	0.46	1.00	review: partial/short model	reciprocal best hit, but the alignment covers too little of one or both proteins		
+JL09_g513	A0A099P8L4	180343	G2OZF-10869	RBH	100.0	0.51	1.00	review: partial/short model	reciprocal best hit, but the alignment covers too little of one or both proteins		
+JL09_g5899	A0A099NSS1	180281	G2OZF-10881	RBH	100.0	1.00	0.44	review: partial/short model	reciprocal best hit, but the alignment covers too little of one or both proteins		
+JL09_g624	A0A099P572	249553	G2OZF-12729	RBH	100.0	0.64	0.34	review: partial/short model	reciprocal best hit, but the alignment covers too little of one or both proteins		
+JL09_g818	A0A099P5C2	251221	G2OZF-11483	RBH	100.0	0.59	1.00	review: partial/short model	reciprocal best hit, but the alignment covers too little of one or both proteins		
+JL09_g944	A0A099P7B6	22878	G2OZF-17495	RBH	100.0	0.52	0.97	review: partial/short model	reciprocal best hit, but the alignment covers too little of one or both proteins		

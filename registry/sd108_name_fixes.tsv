@@ -1,0 +1,203 @@
+issue	locus_tag	name_before	name_after	why
+comma_joined	JL09_g2712	GRX3,GRX4	GRX3	kept GRX3, GRX4 now a synonym
+comma_joined	JL09_g2772	ITR2,ITR1	ITR2	kept ITR2, ITR1 now a synonym
+comma_joined	JL09_g3936	CHS1,CHS2	CHS1	kept CHS1, CHS2 now a synonym
+comma_joined	JL09_g3946	GAP1,HIP1	GAP1	kept GAP1, HIP1 now a synonym
+comma_joined	JL09_g1274	PLB1,PLB2	PLB1	kept PLB1, PLB2 now a synonym
+comma_joined	JL09_g1708	MEP3,MEP1	MEP3	kept MEP3, MEP1 now a synonym
+comma_joined	JL09_g1766	ADE3,MIS1	ADE3	kept ADE3, MIS1 now a synonym
+comma_joined	JL09_g3785	PMT1,PMT5	PMT1	kept PMT1, PMT5 now a synonym
+comma_joined	JL09_g746	CPA2,URA2	CPA2	kept CPA2, URA2 now a synonym
+comma_joined	JL09_g929	FET3,FET5	FET3	kept FET3, FET5 now a synonym
+comma_joined	JL09_g935	CIT1,CIT2	CIT1	kept CIT1, CIT2 now a synonym
+comma_joined	JL09_g1413	THI22,THI20	THI22	kept THI22, THI20 now a synonym
+comma_joined	JL09_g1414	HXT2,HXT7	HXT2	kept HXT2, HXT7 now a synonym
+comma_joined	JL09_g1479	NMA1,NMA2	NMA1	kept NMA1, NMA2 now a synonym
+comma_joined	JL09_g2792	YBT1,YCF1	YBT1	kept YBT1, YCF1 now a synonym
+comma_joined	JL09_g5785	ADH6,ADH7	ADH6	kept ADH6, ADH7 now a synonym
+comma_joined	JL09_g1943	VPH1,STV1	VPH1	kept VPH1, STV1 now a synonym
+comma_joined	JL09_g1955	ADE17,ADE16	ADE17	kept ADE17, ADE16 now a synonym
+comma_joined	JL09_g1956	FKS1,GSC2	FKS1	kept FKS1, GSC2 now a synonym
+comma_joined	JL09_g3726	SER33,SER3	SER33	kept SER33, SER3 now a synonym
+comma_joined	JL09_g405	GSY2,GSY1	GSY2	kept GSY2, GSY1 now a synonym
+comma_joined	JL09_g495	IDP2,IDP1	IDP2	kept IDP2, IDP1 now a synonym
+comma_joined	JL09_g513	FUR4,FUI1	FUR4	kept FUR4, FUI1 now a synonym
+comma_joined	JL09_g514	FUR4,FUI1	FUR4	kept FUR4, FUI1 now a synonym
+comma_joined	JL09_g4461	GAL2,HXT7	GAL2	kept GAL2, HXT7 now a synonym
+comma_joined	JL09_g3297	VPH1,STV1	VPH1	kept VPH1, STV1 now a synonym
+comma_joined	JL09_g3308	TKL1,TKL2	TKL1	kept TKL1, TKL2 now a synonym
+comma_joined	JL09_g3346	ADH6,ADH7	ADH6	kept ADH6, ADH7 now a synonym
+comma_joined	JL09_g2638	HIS4,RAD16	HIS4	kept HIS4, RAD16 now a synonym
+comma_joined	JL09_g589	ACC1,HFA1	ACC1	kept ACC1, HFA1 now a synonym
+comma_joined	JL09_g2045	KRE6,SKN1	KRE6	kept KRE6, SKN1 now a synonym
+comma_joined	JL09_g4155	ATP6,COX1	ATP6	kept ATP6, COX1 now a synonym
+comma_joined	JL09_g2086	TEA1,CHA4	TEA1	kept TEA1, CHA4 now a synonym
+comma_joined	JL09_g2139	IMD4,IMD2	IMD4	kept IMD4, IMD2 now a synonym
+comma_joined	JL09_g4595	PFK2,PFK1	PFK2	kept PFK2, PFK1 now a synonym
+comma_joined	JL09_g3381	ACO1,ACO2	ACO1	kept ACO1, ACO2 now a synonym
+comma_joined	JL09_g3452	ACS2,ACS1	ACS2	kept ACS2, ACS1 now a synonym
+comma_joined	JL09_g3455	LAG1,LAC1	LAG1	kept LAG1, LAC1 now a synonym
+comma_joined	JL09_g20	ARO10,PDC6	ARO10	kept ARO10, PDC6 now a synonym
+comma_joined	JL09_g177	SUL2,SUL1	SUL2	kept SUL2, SUL1 now a synonym
+comma_joined	JL09_g4590	SNF3,RGT2	SNF3	kept SNF3, RGT2 now a synonym
+comma_joined	JL09_g1663	FAA1,FAA3	FAA1	kept FAA1, FAA3 now a synonym
+comma_joined	JL09_g1685	ALT1,ALT2	ALT1	kept ALT1, ALT2 now a synonym
+comma_joined	JL09_g1692	ATO2,ADY2	ATO2	kept ATO2, ADY2 now a synonym
+comma_joined	JL09_g1233	SHM2,SHM1	SHM2	kept SHM2, SHM1 now a synonym
+comma_joined	JL09_g1253	ASN1,ASN2	ASN1	kept ASN1, ASN2 now a synonym
+duplicate_keeper	JL09_g2364	AAT2	AAT2	best support (model 100.0%) of 2 genes
+duplicate_demoted	JL09_g963	AAT2	JL09_g963	AAT2 kept by JL09_g2364; AAT2 stays a synonym here
+duplicate_keeper	JL09_g4686	ADE12	ADE12	best support (model 100.0%) of 2 genes
+duplicate_demoted	JL09_g4689	ADE12	JL09_g4689	ADE12 kept by JL09_g4686; ADE12 stays a synonym here
+duplicate_keeper	JL09_g1841	ADH6	ADH6	best support (model 100.0%) of 5 genes
+duplicate_demoted	JL09_g3217	ADH6	JL09_g3217	ADH6 kept by JL09_g1841; ADH6 stays a synonym here
+duplicate_demoted	JL09_g3346	ADH6	JL09_g3346	ADH6 kept by JL09_g1841; ADH6 stays a synonym here
+duplicate_demoted	JL09_g5227	ADH6	JL09_g5227	ADH6 kept by JL09_g1841; ADH6 stays a synonym here
+duplicate_demoted	JL09_g5785	ADH6	JL09_g5785	ADH6 kept by JL09_g1841; ADH6 stays a synonym here
+duplicate_keeper	JL09_g936	ADK2	ADK2	best support (model 100.0%) of 2 genes
+duplicate_demoted	JL09_g937	ADK2	JL09_g937	ADK2 kept by JL09_g936; ADK2 stays a synonym here
+duplicate_keeper	JL09_g5182	AIM22	AIM22	best support (model 100.0%) of 3 genes
+duplicate_demoted	JL09_g5185	AIM22	JL09_g5185	AIM22 kept by JL09_g5182; AIM22 stays a synonym here
+duplicate_demoted	JL09_g5716	AIM22	JL09_g5716	AIM22 kept by JL09_g5182; AIM22 stays a synonym here
+duplicate_keeper	JL09_g3633	ALD2	ALD2	best support (model 100.0%) of 2 genes
+duplicate_demoted	JL09_g600	ALD2	JL09_g600	ALD2 kept by JL09_g3633; ALD2 stays a synonym here
+duplicate_keeper	JL09_g1785	ALG13	ALG13	best support (model 100.0%) of 2 genes
+duplicate_demoted	JL09_g5771	ALG13	JL09_g5771	ALG13 kept by JL09_g1785; ALG13 stays a synonym here
+duplicate_keeper	JL09_g1173	AMD2	AMD2	best support (model 100.0%) of 5 genes
+duplicate_demoted	JL09_g3073	AMD2	JL09_g3073	AMD2 kept by JL09_g1173; AMD2 stays a synonym here
+duplicate_demoted	JL09_g4994	AMD2	JL09_g4994	AMD2 kept by JL09_g1173; AMD2 stays a synonym here
+duplicate_demoted	JL09_g4995	AMD2	JL09_g4995	AMD2 kept by JL09_g1173; AMD2 stays a synonym here
+duplicate_demoted	JL09_g603	AMD2	JL09_g603	AMD2 kept by JL09_g1173; AMD2 stays a synonym here
+duplicate_keeper	JL09_g4707	ARD1	ARD1	best support (model 100.0%) of 2 genes
+duplicate_demoted	JL09_g4712	ARD1	JL09_g4712	ARD1 kept by JL09_g4707; ARD1 stays a synonym here
+duplicate_keeper	JL09_g20	ARO10	ARO10	best support (model 100.0%) of 2 genes
+duplicate_demoted	JL09_g2171	ARO10	JL09_g2171	ARO10 kept by JL09_g20; ARO10 stays a synonym here
+duplicate_keeper	JL09_g5019	ARO9	ARO9	best support (model 100.0%) of 2 genes
+duplicate_demoted	JL09_g5026	ARO9	JL09_g5026	ARO9 kept by JL09_g5019; ARO9 stays a synonym here
+duplicate_keeper	JL09_g6147	ATP4	ATP4	best support (model 100.0%) of 2 genes
+duplicate_demoted	JL09_g6155	ATP4	JL09_g6155	ATP4 kept by JL09_g6147; ATP4 stays a synonym here
+duplicate_keeper	JL09_g994	BNA4	BNA4	best support (model 100.0%) of 2 genes
+duplicate_demoted	JL09_g995	BNA4	JL09_g995	BNA4 kept by JL09_g994; BNA4 stays a synonym here
+duplicate_keeper	JL09_g3342	CAR1	CAR1	best support (model 100.0%) of 2 genes
+duplicate_demoted	JL09_g4002	CAR1	JL09_g4002	CAR1 kept by JL09_g3342; CAR1 stays a synonym here
+duplicate_keeper	JL09_g4804	CEM1	CEM1	best support (model 100.0%) of 2 genes
+duplicate_demoted	JL09_g4809	CEM1	JL09_g4809	CEM1 kept by JL09_g4804; CEM1 stays a synonym here
+duplicate_keeper	JL09_g5170	CHO1	CHO1	best support (model 100.0%) of 2 genes
+duplicate_demoted	JL09_g964	CHO1	JL09_g964	CHO1 kept by JL09_g5170; CHO1 stays a synonym here
+duplicate_keeper	JL09_g4506	COQ3	COQ3	best support (model 100.0%) of 3 genes
+duplicate_demoted	JL09_g4508	COQ3	JL09_g4508	COQ3 kept by JL09_g4506; COQ3 stays a synonym here
+duplicate_demoted	JL09_g4510	COQ3	JL09_g4510	COQ3 kept by JL09_g4506; COQ3 stays a synonym here
+duplicate_keeper	JL09_g4693	CPA1	CPA1	best support (model 100.0%) of 2 genes
+duplicate_demoted	JL09_g4696	CPA1	JL09_g4696	CPA1 kept by JL09_g4693; CPA1 stays a synonym here
+duplicate_keeper	JL09_g6026	CPLXILYR_io	CPLXILYR_io	best support (model 100.0%) of 2 genes
+duplicate_demoted	JL09_g800	CPLXILYR_io	JL09_g800	CPLXILYR_io kept by JL09_g6026; CPLXILYR_io stays a synonym here
+duplicate_keeper	JL09_g1013	CRD1	CRD1	best support (model 100.0%) of 2 genes
+duplicate_demoted	JL09_g5038	CRD1	JL09_g5038	CRD1 kept by JL09_g1013; CRD1 stays a synonym here
+duplicate_keeper	JL09_g2077	DAK2	DAK2	best support (model 100.0%) of 2 genes
+duplicate_demoted	JL09_g2078	DAK2	JL09_g2078	DAK2 kept by JL09_g2077; DAK2 stays a synonym here
+duplicate_keeper	JL09_g171	DCW1	DCW1	best support (model 100.0%) of 2 genes
+duplicate_demoted	JL09_g2281	DCW1	JL09_g2281	DCW1 kept by JL09_g171; DCW1 stays a synonym here
+duplicate_keeper	JL09_g2968	DIE2	DIE2	best support (model 100.0%) of 2 genes
+duplicate_demoted	JL09_g5836	DIE2	JL09_g5836	DIE2 kept by JL09_g2968; DIE2 stays a synonym here
+duplicate_keeper	JL09_g1182	DIP5	DIP5	best support (model 100.0%) of 2 genes
+duplicate_demoted	JL09_g2924	DIP5	JL09_g2924	DIP5 kept by JL09_g1182; DIP5 stays a synonym here
+duplicate_keeper	JL09_g1804	DLD1	DLD1	best support (model 100.0%) of 2 genes
+duplicate_demoted	JL09_g4589	DLD1	JL09_g4589	DLD1 kept by JL09_g1804; DLD1 stays a synonym here
+duplicate_keeper	JL09_g2119	ECM38	ECM38	best support (model 100.0%) of 2 genes
+duplicate_demoted	JL09_g3491	ECM38	JL09_g3491	ECM38 kept by JL09_g2119; ECM38 stays a synonym here
+duplicate_keeper	JL09_g2508	ERG11	ERG11	best support (model 100.0%) of 2 genes
+duplicate_demoted	JL09_g753	ERG11	JL09_g753	ERG11 kept by JL09_g2508; ERG11 stays a synonym here
+duplicate_keeper	JL09_g100	ERG25	ERG25	best support (model 100.0%) of 2 genes
+duplicate_demoted	JL09_g3402	ERG25	JL09_g3402	ERG25 kept by JL09_g100; ERG25 stays a synonym here
+duplicate_keeper	JL09_g1860	ERG5	ERG5	best support (model 100.0%) of 2 genes
+duplicate_demoted	JL09_g72	ERG5	JL09_g72	ERG5 kept by JL09_g1860; ERG5 stays a synonym here
+duplicate_keeper	JL09_g4719	FAU1	FAU1	best support (model 100.0%) of 2 genes
+duplicate_demoted	JL09_g4723	FAU1	JL09_g4723	FAU1 kept by JL09_g4719; FAU1 stays a synonym here
+duplicate_keeper	JL09_g4618	FBP1	FBP1	best support (model 100.0%) of 2 genes
+duplicate_demoted	JL09_g4623	FBP1	JL09_g4623	FBP1 kept by JL09_g4618; FBP1 stays a synonym here
+duplicate_keeper	JL09_g513	FUR4	FUR4	best support (model 100.0%) of 2 genes
+duplicate_demoted	JL09_g514	FUR4	JL09_g514	FUR4 kept by JL09_g513; FUR4 stays a synonym here
+duplicate_keeper	JL09_g3945	GAP1	GAP1	best support (model 100.0%) of 2 genes
+duplicate_demoted	JL09_g3946	GAP1	JL09_g3946	GAP1 kept by JL09_g3945; GAP1 stays a synonym here
+duplicate_keeper	JL09_g3912	GCV1	GCV1	best support (model 100.0%) of 2 genes
+duplicate_demoted	JL09_g5326	GCV1	JL09_g5326	GCV1 kept by JL09_g3912; GCV1 stays a synonym here
+duplicate_keeper	JL09_g1156	GCV2	GCV2	best support (model 100.0%) of 4 genes
+duplicate_demoted	JL09_g1157	GCV2	JL09_g1157	GCV2 kept by JL09_g1156; GCV2 stays a synonym here
+duplicate_demoted	JL09_g5355	GCV2	JL09_g5355	GCV2 kept by JL09_g1156; GCV2 stays a synonym here
+duplicate_demoted	JL09_g5356	GCV2	JL09_g5356	GCV2 kept by JL09_g1156; GCV2 stays a synonym here
+duplicate_keeper	JL09_g4345	GCV3	GCV3	best support (model 100.0%) of 2 genes
+duplicate_demoted	JL09_g5609	GCV3	JL09_g5609	GCV3 kept by JL09_g4345; GCV3 stays a synonym here
+duplicate_keeper	JL09_g967	GLO1	GLO1	best support (model 100.0%) of 2 genes
+duplicate_demoted	JL09_g968	GLO1	JL09_g968	GLO1 kept by JL09_g967; GLO1 stays a synonym here
+duplicate_keeper	JL09_g5003	GUD1	GUD1	best support (model 100.0%) of 2 genes
+duplicate_demoted	JL09_g860	GUD1	JL09_g860	GUD1 kept by JL09_g5003; GUD1 stays a synonym here
+duplicate_keeper	JL09_g173	ILV1	ILV1	best support (model 100.0%) of 2 genes
+duplicate_demoted	JL09_g174	ILV1	JL09_g174	ILV1 kept by JL09_g173; ILV1 stays a synonym here
+duplicate_keeper	JL09_g3344	JLP1	JLP1	best support (model 100.0%) of 3 genes
+duplicate_demoted	JL09_g3345	JLP1	JL09_g3345	JLP1 kept by JL09_g3344; JLP1 stays a synonym here
+duplicate_demoted	JL09_g4586	JLP1	JL09_g4586	JLP1 kept by JL09_g3344; JLP1 stays a synonym here
+duplicate_keeper	JL09_g5105	LYS9	LYS9	best support (model 100.0%) of 2 genes
+duplicate_demoted	JL09_g5138	LYS9	JL09_g5138	LYS9 kept by JL09_g5105; LYS9 stays a synonym here
+duplicate_keeper	JL09_g2008	MCY1	MCY1	best support (model 100.0%) of 2 genes
+duplicate_demoted	JL09_g2064	MCY1	JL09_g2064	MCY1 kept by JL09_g2008; MCY1 stays a synonym here
+duplicate_keeper	JL09_g1975	MDH1	MDH1	best support (model 100.0%) of 3 genes
+duplicate_demoted	JL09_g238	MDH1	JL09_g238	MDH1 kept by JL09_g1975; MDH1 stays a synonym here
+duplicate_demoted	JL09_g4199	MDH1	JL09_g4199	MDH1 kept by JL09_g1975; MDH1 stays a synonym here
+duplicate_keeper	JL09_g2650	MET14	MET14	best support (model 100.0%) of 2 genes
+duplicate_demoted	JL09_g5079	MET14	JL09_g5079	MET14 kept by JL09_g2650; MET14 stays a synonym here
+duplicate_keeper	JL09_g3676	MET2	MET2	best support (model 100.0%) of 2 genes
+duplicate_demoted	JL09_g940	MET2	JL09_g940	MET2 kept by JL09_g3676; MET2 stays a synonym here
+duplicate_keeper	JL09_g223	NDUFA12_io	NDUFA12_io	best support (model 100.0%) of 2 genes
+duplicate_demoted	JL09_g755	NDUFA12_io	JL09_g755	NDUFA12_io kept by JL09_g223; NDUFA12_io stays a synonym here
+duplicate_keeper	JL09_g3484	NIAM_io	NIAM_io	best support (model 100.0%) of 2 genes
+duplicate_demoted	JL09_g3947	NIAM_io	JL09_g3947	NIAM_io kept by JL09_g3484; NIAM_io stays a synonym here
+duplicate_keeper	JL09_g1290	NIDM_io	NIDM_io	best support (model 100.0%) of 2 genes
+duplicate_demoted	JL09_g5874	NIDM_io	JL09_g5874	NIDM_io kept by JL09_g1290; NIDM_io stays a synonym here
+duplicate_keeper	JL09_g2996	NUAM_io	NUAM_io	best support (model 100.0%) of 2 genes
+duplicate_demoted	JL09_g5116	NUAM_io	JL09_g5116	NUAM_io kept by JL09_g2996; NUAM_io stays a synonym here
+duplicate_keeper	JL09_g5291	PCM1	PCM1	best support (model 100.0%) of 2 genes
+duplicate_demoted	JL09_g933	PCM1	JL09_g933	PCM1 kept by JL09_g5291; PCM1 stays a synonym here
+duplicate_keeper	JL09_g2365	PGM2	PGM2	best support (model 100.0%) of 3 genes
+duplicate_demoted	JL09_g6627	PGM2	JL09_g6627	PGM2 kept by JL09_g2365; PGM2 stays a synonym here
+duplicate_demoted	JL09_g6629	PGM2	JL09_g6629	PGM2 kept by JL09_g2365; PGM2 stays a synonym here
+duplicate_keeper	JL09_g5140	PRM15	PRM15	best support (model 100.0%) of 3 genes
+duplicate_demoted	JL09_g5141	PRM15	JL09_g5141	PRM15 kept by JL09_g5140; PRM15 stays a synonym here
+duplicate_demoted	JL09_g5899	PRM15	JL09_g5899	PRM15 kept by JL09_g5140; PRM15 stays a synonym here
+duplicate_demoted	JL09_g741	PRX1	JL09_g741	PRX1 kept by JL09_g757; PRX1 stays a synonym here
+duplicate_keeper	JL09_g757	PRX1	PRX1	best support (model 100.0%) of 2 genes
+duplicate_keeper	JL09_g4087	RDL1	RDL1	best support (model 100.0%) of 2 genes
+duplicate_demoted	JL09_g4088	RDL1	JL09_g4088	RDL1 kept by JL09_g4087; RDL1 stays a synonym here
+duplicate_keeper	JL09_g227	RNR1	RNR1	best support (model 100.0%) of 2 genes
+duplicate_demoted	JL09_g2411	RNR1	JL09_g2411	RNR1 kept by JL09_g227; RNR1 stays a synonym here
+duplicate_keeper	JL09_g4745	RPE1	RPE1	best support (model 100.0%) of 2 genes
+duplicate_demoted	JL09_g4748	RPE1	JL09_g4748	RPE1 kept by JL09_g4745; RPE1 stays a synonym here
+duplicate_keeper	JL09_g3545	SCT1	SCT1	best support (model 100.0%) of 3 genes
+duplicate_demoted	JL09_g4358	SCT1	JL09_g4358	SCT1 kept by JL09_g3545; SCT1 stays a synonym here
+duplicate_demoted	JL09_g4359	SCT1	JL09_g4359	SCT1 kept by JL09_g3545; SCT1 stays a synonym here
+duplicate_keeper	JL09_g2541	SOL1	SOL1	best support (model 100.0%) of 2 genes
+duplicate_demoted	JL09_g2542	SOL1	JL09_g2542	SOL1 kept by JL09_g2541; SOL1 stays a synonym here
+duplicate_keeper	JL09_g1185	SPE3	SPE3	best support (model 100.0%) of 2 genes
+duplicate_demoted	JL09_g2257	SPE3	JL09_g2257	SPE3 kept by JL09_g1185; SPE3 stays a synonym here
+duplicate_keeper	JL09_g4889	STT4	STT4	best support (model 100.0%) of 2 genes
+duplicate_demoted	JL09_g4890	STT4	JL09_g4890	STT4 kept by JL09_g4889; STT4 stays a synonym here
+duplicate_keeper	JL09_g5125	TPI1	TPI1	best support (model 100.0%) of 2 genes
+duplicate_demoted	JL09_g982	TPI1	JL09_g982	TPI1 kept by JL09_g5125; TPI1 stays a synonym here
+duplicate_keeper	JL09_g1205	UGA1	UGA1	best support (model 100.0%) of 2 genes
+duplicate_demoted	JL09_g1354	UGA1	JL09_g1354	UGA1 kept by JL09_g1205; UGA1 stays a synonym here
+duplicate_keeper	JL09_g1979	UGA4	UGA4	best support (model 100.0%) of 2 genes
+duplicate_demoted	JL09_g2117	UGA4	JL09_g2117	UGA4 kept by JL09_g1979; UGA4 stays a synonym here
+duplicate_keeper	JL09_g2983	VMA10	VMA10	best support (model 100.0%) of 2 genes
+duplicate_demoted	JL09_g6134	VMA10	JL09_g6134	VMA10 kept by JL09_g2983; VMA10 stays a synonym here
+duplicate_keeper	JL09_g4488	VMA13	VMA13	best support (model 100.0%) of 2 genes
+duplicate_demoted	JL09_g5009	VMA13	JL09_g5009	VMA13 kept by JL09_g4488; VMA13 stays a synonym here
+duplicate_keeper	JL09_g2525	VMA8	VMA8	best support (model 100.0%) of 2 genes
+duplicate_demoted	JL09_g6131	VMA8	JL09_g6131	VMA8 kept by JL09_g2525; VMA8 stays a synonym here
+duplicate_keeper	JL09_g1943	VPH1	VPH1	best support (model 100.0%) of 3 genes
+duplicate_demoted	JL09_g3297	VPH1	JL09_g3297	VPH1 kept by JL09_g1943; VPH1 stays a synonym here
+duplicate_demoted	JL09_g6078	VPH1	JL09_g6078	VPH1 kept by JL09_g1943; VPH1 stays a synonym here
+duplicate_keeper	JL09_g4620	YJL068C	YJL068C	best support (model 100.0%) of 2 genes
+duplicate_demoted	JL09_g4625	YJL068C	JL09_g4625	YJL068C kept by JL09_g4620; YJL068C stays a synonym here
+duplicate_keeper	JL09_g3243	YMR099C	YMR099C	best support (model 100.0%) of 2 genes
+duplicate_demoted	JL09_g5007	YMR099C	JL09_g5007	YMR099C kept by JL09_g3243; YMR099C stays a synonym here
+duplicate_keeper	JL09_g429	YND1	YND1	best support (model 100.0%) of 2 genes
+duplicate_demoted	JL09_g4547	YND1	JL09_g4547	YND1 kept by JL09_g429; YND1 stays a synonym here

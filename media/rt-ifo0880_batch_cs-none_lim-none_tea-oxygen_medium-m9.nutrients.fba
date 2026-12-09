@@ -1,0 +1,26 @@
+# condition: rt-ifo0880_batch_cs-none_lim-none_tea-oxygen_medium-m9
+# label: GEM in-silico M9 base, no carbon (carbon-source viability screen)
+# formerly: ifo0880-gem-medium-m9.nutrients.fba
+# nutrients block for medium 'm9'
+# generated from m9.csv; 16 of 16 components resolved to MetaCyc
+# unresolved entries are commented out and need a compound frame
+
+pgdb: ifo0880
+
+nutrients:
+CA+2[CCO-EXTRACELLULAR]                               ## Calcium ion
+CL-[CCO-EXTRACELLULAR]                                ## Cl-
+CU+2[CCO-EXTRACELLULAR]                               ## Copper(II) ion
+FE+2[CCO-EXTRACELLULAR]                               ## iron
+K+[CCO-EXTRACELLULAR]                                 ## Potassium ion
+MG+2[CCO-EXTRACELLULAR]                               ## Magnesium ion
+MN+2[CCO-EXTRACELLULAR]                               ## Manganese(II) ion
+NA+[CCO-EXTRACELLULAR]                                ## sodium
+AMMONIUM[CCO-EXTRACELLULAR]                           ## ammonium
+NI+2[CCO-EXTRACELLULAR]                               ## Nickel(II) ion
+SULFATE[CCO-EXTRACELLULAR]                            ## sulphate
+ZN+2[CCO-EXTRACELLULAR]                               ## Zinc(II) ion
+Pi[CCO-EXTRACELLULAR]                                 ## phosphate
+PROTON[CCO-EXTRACELLULAR]                             ## H+
+OXYGEN-MOLECULE[CCO-EXTRACELLULAR]                    ## oxygen
+BIOTIN[CCO-CYTOSOL]                                  :upper-bound 0.01  ## biotin

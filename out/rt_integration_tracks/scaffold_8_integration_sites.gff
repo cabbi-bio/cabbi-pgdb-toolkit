@@ -1,0 +1,4 @@
+##color blue
+scaffold_8	Xu_et_al_2025	integration_site	873219	873241	100	-	.	Name=Site6; Note="Neutral criteria, integration efficiency 100% (12 of 12 correct colonies), between PID_16067 and PID_16068"
+scaffold_8	Xu_et_al_2025	integration_site	1123267	1123289	8	-	.	Name=Site12; Note="Expression criteria, integration efficiency 8% (1 of 12 correct colonies), between PID_16177 and PID_16178"
+scaffold_8	Xu_et_al_2025	integration_site	1199203	1199225	90	-	.	Name=Site16; Note="Expression criteria, integration efficiency 90% (9 of 10 correct colonies), between PID_16212 and PID_16213"

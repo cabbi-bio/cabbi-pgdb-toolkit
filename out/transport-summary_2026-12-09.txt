@@ -1,0 +1,245 @@
+Unreviewed PID_15845-MONOMER    Fe3+                     UNKNOWN   
+           fe3+ transport
+           Fe3+[periplasm] = Fe3+[cytosol]
+Unreviewed PID_10317-MONOMER    L-histidine              UNKNOWN   
+           l-histidine transport
+           L-histidine[periplasm] = L-histidine[cytosol]
+Unreviewed PID_12032-MONOMER    S-adenosyl-L-methionine  UNKNOWN   
+           s-adenosyl-l-methionine transport
+           S-adenosyl-L-methionine[periplasm] = S-adenosyl-L-methionine[cytosol]
+Unreviewed PID_13824-MONOMER    acetate                  UNKNOWN   
+           acetate transport
+           acetate[periplasm] = acetate[cytosol]
+Unreviewed PID_12926-MONOMER    ammonia                  UNKNOWN   
+           ammonia transport
+           ammonia[periplasm]  <-->  ammonia[cytosol]
+Unreviewed PID_13731-MONOMER    L-quinate                UNKNOWN   
+           quinate transport
+           L-quinate[periplasm] = L-quinate[cytosol]
+Unreviewed PID_11493-MONOMER    L-quinate                UNKNOWN   
+           quinate transport
+           L-quinate[periplasm] = L-quinate[cytosol]
+Unreviewed PID_8889-MONOMER    phosphate                UNKNOWN   
+           phosphate transport
+           phosphate[periplasm] = phosphate[cytosol]
+Unreviewed PID_14957-MONOMER    L-cystine                UNKNOWN   
+           l-cystine transport
+           L-cystine[periplasm] = L-cystine[cytosol]
+Unreviewed PID_11893-MONOMER    D-glucose                SECONDARY 
+           glucose:h+ symporter
+           D-glucose[out] + H+[out]  ->  D-glucose[in] + H+[in]
+Unreviewed PID_11534-MONOMER    phosphate                UNKNOWN   
+           phosphate transport
+           phosphate[periplasm] = phosphate[cytosol]
+Unreviewed PID_12704-MONOMER    ATP                      UNKNOWN   
+           adp/atp transporter
+           ATP[cytosol]  ->  ATP[chloroplast stroma]
+Unreviewed PID_12704-MONOMER    ADP                      UNKNOWN   
+           adp/atp transporter
+           ADP[periplasm] = ADP[cytosol]
+Unreviewed PID_10946-MONOMER    Er                       UNKNOWN   
+           acetyl-coa transport, er
+           Er[periplasm] = Er[cytosol]
+Unreviewed PID_10946-MONOMER    acetyl-CoA               UNKNOWN   
+           acetyl-coa transport, er
+           acetyl-CoA[periplasm] = acetyl-CoA[cytosol]
+Unreviewed PID_11075-MONOMER    D-glucose                UNKNOWN   
+           glucose transport
+           D-glucose[in]  <-  D-glucose[out]
+Unreviewed PID_15773-MONOMER    pyruvate                 UNKNOWN   
+           pyruvate transport
+           pyruvate[periplasm] = pyruvate[cytosol]
+Unreviewed PID_16145-MONOMER    ATP                      UNKNOWN   
+           adp/atp transporter
+           ATP[cytosol]  ->  ATP[chloroplast stroma]
+Unreviewed PID_16145-MONOMER    ADP                      UNKNOWN   
+           adp/atp transporter
+           ADP[periplasm] = ADP[cytosol]
+Unreviewed PID_11344-MONOMER    L-serine                 UNKNOWN   
+           l-serine transport
+           L-serine[periplasm] = L-serine[cytosol]
+Unreviewed PID_15499-MONOMER    K+                       UNKNOWN   
+           potassium transport
+           Several possible reactions available for import
+Unreviewed PID_10864-MONOMER    D-glucose                UNKNOWN   
+           glucose transport
+           D-glucose[in]  <-  D-glucose[out]
+Unreviewed PID_10812-MONOMER    Na+                      SECONDARY 
+           sodium proton antiporter
+           Na+[periplasm] + H+[cytosol] = Na+[cytosol] + H+[periplasm]
+Unreviewed PID_9743-MONOMER    D-glucose                UNKNOWN   
+           glucose transport
+           D-glucose[in]  <-  D-glucose[out]
+Unreviewed PID_11686-MONOMER    phosphate                UNKNOWN   
+           phosphate transport
+           phosphate[periplasm] = phosphate[cytosol]
+Unreviewed PID_8766-MONOMER    L-aspartate              UNKNOWN   
+           l-aspartate transport
+           L-aspartate[periplasm] = L-aspartate[cytosol]
+Unreviewed PID_11418-MONOMER    phosphate                UNKNOWN   
+           phosphate transport
+           phosphate[periplasm] = phosphate[cytosol]
+Unreviewed PID_15874-MONOMER    phosphate                UNKNOWN   
+           phosphate transport
+           phosphate[periplasm] = phosphate[cytosol]
+Unreviewed PID_14558-MONOMER    adenine                  UNKNOWN   
+           adenine transport
+           adenine[periplasm]  ->  adenine[cytosol]
+Unreviewed PID_15762-MONOMER    D-glucose                UNKNOWN   
+           glucose transport
+           D-glucose[in]  <-  D-glucose[out]
+Unreviewed PID_14159-MONOMER    FADH2                    UNKNOWN   
+           fadh2 transport
+           FADH2[periplasm] = FADH2[cytosol]
+Unreviewed PID_12646-MONOMER    sulfite                  UNKNOWN   
+           sulfite transport
+           sulfite[periplasm] = sulfite[cytosol]
+Unreviewed PID_13042-MONOMER    D-glucose                UNKNOWN   
+           glucose transport
+           D-glucose[in]  <-  D-glucose[out]
+Unreviewed PID_15991-MONOMER    choline                  UNKNOWN   
+           choline transport
+           choline[periplasm] = choline[cytosol]
+Unreviewed PID_14911-MONOMER    lanosterol               UNKNOWN   
+           lanosterol transport
+           lanosterol[periplasm] = lanosterol[cytosol]
+Unreviewed PID_8886-MONOMER    D-gluconate              SECONDARY 
+           gluconate:proton symport
+           D-gluconate[periplasm] + H+[periplasm]  <-->  D-gluconate[cytosol] + H+[cytosol]
+Unreviewed PID_15807-MONOMER    spermidine               UNKNOWN   
+           spermidine transport
+           spermidine[periplasm] = spermidine[cytosol]
+Unreviewed PID_8434-MONOMER    glycine                  UNKNOWN   
+           glycine transport
+           glycine[periplasm]  <-->  glycine[cytosol]
+Unreviewed PID_10635-MONOMER    2-oxoglutarate           UNKNOWN   
+           2-oxoadipate and 2-oxoglutarate transport
+           2-oxoglutarate[periplasm] = 2-oxoglutarate[cytosol]
+Unreviewed PID_10635-MONOMER    2-oxoadipate             UNKNOWN   
+           2-oxoadipate and 2-oxoglutarate transport
+           2-oxoadipate[periplasm] = 2-oxoadipate[cytosol]
+Unreviewed PID_13969-MONOMER    adenosine                UNKNOWN   
+           adenosine transport
+           adenosine[periplasm] = adenosine[cytosol]
+Unreviewed PID_9841-MONOMER    D-glucose                UNKNOWN   
+           glucose transport
+           D-glucose[in]  <-  D-glucose[out]
+Unreviewed PID_9011-MONOMER    oxaloacetate             UNKNOWN   
+           oxaloacetate transport
+           oxaloacetate[mitochondrial lumen]  ->  oxaloacetate[cytosol]
+Unreviewed PID_13319-MONOMER    ornithine                UNKNOWN   
+           ornithine transport
+           ornithine[periplasm] = ornithine[cytosol]
+Unreviewed PID_10934-MONOMER    N                        UNKNOWN   
+           n,n'-diformyldityrosine transport
+           N[periplasm] = N[cytosol]
+Unreviewed PID_10514-MONOMER    citrate                  UNKNOWN   
+           citrate transport
+           citrate[periplasm] = citrate[cytosol]
+Unreviewed PID_9137-MONOMER    maltose                  UNKNOWN   
+           maltose transport
+           Several possible reactions available for import
+Unreviewed PID_10455-MONOMER    Fe3+                     UNKNOWN   
+           iron (ii) transport
+           Fe3+[periplasm] = Fe3+[cytosol]
+Unreviewed PID_10469-MONOMER    Na+                      SECONDARY 
+           sodium proton antiporter
+           Na+[periplasm] + H+[cytosol] = Na+[cytosol] + H+[periplasm]
+Unreviewed PID_11269-MONOMER    4-aminobutanoate         UNKNOWN   
+           4-aminobutyrate transport
+           4-aminobutanoate[periplasm] = 4-aminobutanoate[cytosol]
+Unreviewed PID_15012-MONOMER    cytosine                 SECONDARY 
+           cytosine-purine antiport
+           cytosine[periplasm] + H+[cytosol] = cytosine[cytosol] + H+[periplasm]
+Unreviewed PID_8916-MONOMER    coenzyme A               UNKNOWN   
+           coenzyme a transport
+           coenzyme A[periplasm] = coenzyme A[cytosol]
+Unreviewed PID_13727-MONOMER    L-quinate                UNKNOWN   
+           quinate transport
+           L-quinate[periplasm] = L-quinate[cytosol]
+Unreviewed PID_10704-MONOMER    D-galactose              UNKNOWN   
+           d-galactose transport
+           D-galactose[periplasm] = D-galactose[cytosol]
+Unreviewed PID_14869-MONOMER    L-isoleucine             UNKNOWN   
+           l-isoleucine transport
+           L-isoleucine[extracellular space]  ->  L-isoleucine[cytosol]
+Unreviewed PID_16799-MONOMER    D-or-L-glutamate         UNKNOWN   
+           aspartate-glutamate transporter
+           D-or-L-glutamate[periplasm] = D-or-L-glutamate[cytosol]
+Unreviewed PID_16799-MONOMER    L-aspartate              UNKNOWN   
+           aspartate-glutamate transporter
+           L-aspartate[periplasm] = L-aspartate[cytosol]
+Unreviewed PID_12221-MONOMER    nicotinate               UNKNOWN   
+           nicotinate transport
+           nicotinate[periplasm] = nicotinate[cytosol]
+Unreviewed PID_14774-MONOMER    spermine                 UNKNOWN   
+           spermine transport
+           spermine[periplasm] = spermine[cytosol]
+Unreviewed PID_12436-MONOMER    nitrate                  UNKNOWN   
+           nitrate transport
+           nitrate[periplasm] = nitrate[cytosol]
+Unreviewed PID_12353-MONOMER    (R)-pantothenate         UNKNOWN   
+           pantothenate transport
+           (R)-pantothenate[periplasm] = (R)-pantothenate[cytosol]
+Unreviewed PID_12909-MONOMER    uracil                   UNKNOWN   
+           uracil transport
+           uracil[periplasm] = uracil[cytosol]
+Unreviewed PID_10316-MONOMER    phosphate                UNKNOWN   
+           phosphate transport
+           phosphate[periplasm] = phosphate[cytosol]
+Unreviewed PID_9848-MONOMER    D-glucose                UNKNOWN   
+           glucose transport
+           D-glucose[in]  <-  D-glucose[out]
+Unreviewed PID_15942-MONOMER    UDP-alpha-D-galactose    UNKNOWN   
+           udpgalactose transport
+           UDP-alpha-D-galactose[periplasm] = UDP-alpha-D-galactose[cytosol]
+Unreviewed PID_14836-MONOMER    Cl                       UNKNOWN   
+           chlorine transport
+           Cl[periplasm] = Cl[cytosol]
+Unreviewed PID_10359-MONOMER    uridine                  UNKNOWN   
+           uridine transport
+           uridine[periplasm] = uridine[cytosol]
+Unreviewed PID_12518-MONOMER    L-glutamate              UNKNOWN   
+           l-glutamate transport
+           L-glutamate[periplasm] = L-glutamate[cytosol]
+Unreviewed PID_16278-MONOMER    L-serine                 UNKNOWN   
+           l-serine transport
+           L-serine[periplasm] = L-serine[cytosol]
+Unreviewed PID_14302-MONOMER    NAD+                     UNKNOWN   
+           nad transport
+           NAD+[extracellular space]  ->  NAD+[periplasm]
+Unreviewed PID_16581-MONOMER    pyruvate                 UNKNOWN   
+           pyruvate transport
+           pyruvate[periplasm] = pyruvate[cytosol]
+Unreviewed PID_11649-MONOMER    spermine                 UNKNOWN   
+           spermine transport
+           spermine[periplasm] = spermine[cytosol]
+Unreviewed PID_15653-MONOMER    acetate                  UNKNOWN   
+           acetate transport
+           acetate[periplasm] = acetate[cytosol]
+Unreviewed PID_12545-MONOMER    GDP-alpha-D-mannose      SECONDARY 
+           gdp-mannose antiport
+           GDP-alpha-D-mannose[periplasm] + H+[cytosol] = GDP-alpha-D-mannose[cytosol] + H+[periplasm]
+Unreviewed PID_9364-MONOMER    Fe3+                     UNKNOWN   
+           iron (ii) transport
+           Fe3+[periplasm] = Fe3+[cytosol]
+Unreviewed PID_13539-MONOMER    glutathione              UNKNOWN   
+           glutathione transport
+           glutathione[periplasm] = glutathione[cytosol]
+Unreviewed PID_13264-MONOMER    glutathione              UNKNOWN   
+           glutathione transport
+           glutathione[periplasm] = glutathione[cytosol]
+Unreviewed PID_12605-MONOMER    fumarate                 UNKNOWN   
+           succinate-fumarate transport
+           fumarate[periplasm] = fumarate[cytosol]
+Unreviewed PID_12605-MONOMER    succinate                UNKNOWN   
+           succinate-fumarate transport
+           succinate[periplasm] = succinate[cytosol]
+
+
+Unreviewed PID_9102-MONOMER  (no substrate identified)
+Unreviewed PID_10057-MONOMER  (no substrate identified)
+Unreviewed PID_12781-MONOMER  (no substrate identified)
+Unreviewed PID_13510-MONOMER  (no substrate identified)
+Unreviewed PID_16746-MONOMER  (no substrate identified)
+Unreviewed PID_16761-MONOMER  (no substrate identified)

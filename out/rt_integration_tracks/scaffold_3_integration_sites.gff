@@ -1,0 +1,3 @@
+##color blue
+scaffold_3	Xu_et_al_2025	integration_site	1683300	1683322	50	+	.	Name=Site3-gRNA2; Note="Neutral criteria, integration efficiency 50% (5 of 10 correct colonies), between PID_13440 and PID_13441"
+scaffold_3	Xu_et_al_2025	integration_site	1683549	1683571	0	-	.	Name=Site3-gRNA1; Note="Neutral criteria, integration efficiency 0% (0 of 11 correct colonies), between PID_13440 and PID_13441"

@@ -1,0 +1,5 @@
+##color blue
+scaffold_5	Xu_et_al_2025	integration_site	1180612	1180634	90	-	.	Name=Site4-gRNA2; Note="Neutral criteria, integration efficiency 90% (9 of 10 correct colonies), between PID_14258 and PID_14259"
+scaffold_5	Xu_et_al_2025	integration_site	1180996	1181018	0	+	.	Name=Site4-gRNA1; Note="Neutral criteria, integration efficiency 0% (0 of 12 correct colonies), between PID_14258 and PID_14259"
+scaffold_5	Xu_et_al_2025	integration_site	1391821	1391843	30	-	.	Name=Site5-gRNA2; Note="Neutral criteria, integration efficiency 30% (3 of 10 correct colonies), between PID_14356 and PID_14357"
+scaffold_5	Xu_et_al_2025	integration_site	1391912	1391934	0	-	.	Name=Site5-gRNA1; Note="Neutral criteria, integration efficiency 0% (0 of 12 correct colonies), between PID_14356 and PID_14357"

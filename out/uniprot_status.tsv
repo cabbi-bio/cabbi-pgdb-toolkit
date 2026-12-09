@@ -1,0 +1,851 @@
+gene	accession	status	uniprot_id	organism
+JL09_g100	A0A099P965	live	A0A099P965_PICKU	Pichia kudriavzevii
+JL09_g101	A0A099P9Y2	live	A0A099P9Y2_PICKU	Pichia kudriavzevii
+JL09_g1012	A0A099P6E1	deleted_or_missing		
+JL09_g1013	A0A099P492	deleted_or_missing		
+JL09_g1026	E1CG14	live	E1CG14_PICKU	Pichia kudriavzevii
+JL09_g1028	A0A099P3Y0	deleted_or_missing		
+JL09_g1039	A0A099P6C7	deleted_or_missing		
+JL09_g105	A0A099P960	deleted_or_missing		
+JL09_g1057	A0A099P6D5	live	A0A099P6D5_PICKU	Pichia kudriavzevii
+JL09_g1068	A0A099P4I5	live	A0A099P4I5_PICKU	Pichia kudriavzevii
+JL09_g1071	A0A099P690	live	A0A099P690_PICKU	Pichia kudriavzevii
+JL09_g1075	A0A099P452	deleted_or_missing		
+JL09_g1076	A0A099P6W8	deleted_or_missing		
+JL09_g1078	A0A099P444	deleted_or_missing		
+JL09_g1091	A0A099P6G0	deleted_or_missing		
+JL09_g1106	A0A099P699	live	A0A099P699_PICKU	Pichia kudriavzevii
+JL09_g1116	A0A099P6G5	deleted_or_missing		
+JL09_g1128	A0A099P6A5	live	A0A099P6A5_PICKU	Pichia kudriavzevii
+JL09_g1129	A0A099P6U5	deleted_or_missing		
+JL09_g1130	A0A099P4I0	live	A0A099P4I0_PICKU	Pichia kudriavzevii
+JL09_g1140	A0A099P6H5	live	A0A099P6H5_PICKU	Pichia kudriavzevii
+JL09_g1143	A0A099P5W6	deleted_or_missing		
+JL09_g115	A0A099P7E3	deleted_or_missing		
+JL09_g1155	A0A099P5Y4	live	A0A099P5Y4_PICKU	Pichia kudriavzevii
+JL09_g1156	A0A099P6M8	deleted_or_missing		
+JL09_g1157	A0A099P626	deleted_or_missing		
+JL09_g116	A0A099PA07	deleted_or_missing		
+JL09_g1165	A0A099P6I0	deleted_or_missing		
+JL09_g1168	A0A099P3P5	live	A0A099P3P5_PICKU	Pichia kudriavzevii
+JL09_g117	A0A099P991	deleted_or_missing		
+JL09_g1171	A0A099P425	live	A0A099P425_PICKU	Pichia kudriavzevii
+JL09_g1173	A0A099P637	deleted_or_missing		
+JL09_g1182	A0A099P6F0	live	A0A099P6F0_PICKU	Pichia kudriavzevii
+JL09_g1185	A0A099P5U6	live	A0A099P5U6_PICKU	Pichia kudriavzevii
+JL09_g1186	A0A099P3T7	deleted_or_missing		
+JL09_g1205	A0A099P3X8	live	A0A099P3X8_PICKU	Pichia kudriavzevii
+JL09_g121	A0A099P6T1	deleted_or_missing		
+JL09_g1210	A0A099P5W8	deleted_or_missing		
+JL09_g1212	A0A099P403	deleted_or_missing		
+JL09_g1218	A0A099P6L6	live	A0A099P6L6_PICKU	Pichia kudriavzevii
+JL09_g122	A0A099P8N7	deleted_or_missing		
+JL09_g1233	A0A099P6F5	deleted_or_missing		
+JL09_g1235	A0A099P6F8	deleted_or_missing		
+JL09_g1244	A0A099P5V9	live	A0A099P5V9_PICKU	Pichia kudriavzevii
+JL09_g1250	A0A099P6G3	live	A0A099P6G3_PICKU	Pichia kudriavzevii
+JL09_g1253	A0A099P3L9	live	A0A099P3L9_PICKU	Pichia kudriavzevii
+JL09_g1254	A0A099P3U7	deleted_or_missing		
+JL09_g1257	A0A099P3K3	deleted_or_missing		
+JL09_g1262	A0A099P3M1	live	A0A099P3M1_PICKU	Pichia kudriavzevii
+JL09_g1268	A0A099P3M7	deleted_or_missing		
+JL09_g1269	A0A099P685	deleted_or_missing		
+JL09_g1271	A0A099P3Q7	live	A0A099P3Q7_PICKU	Pichia kudriavzevii
+JL09_g1274	A0A099P3G1	live	A0A099P3G1_PICKU	Pichia kudriavzevii
+JL09_g1281	A0A099P6A2	deleted_or_missing		
+JL09_g1284	A0A099P5Q6	deleted_or_missing		
+JL09_g1287	A0A099P5P4	live	A0A099P5P4_PICKU	Pichia kudriavzevii
+JL09_g1290	A0A099P695	deleted_or_missing		
+JL09_g13	A0A099P925	live	A0A099P925_PICKU	Pichia kudriavzevii
+JL09_g1300	A0A099P5J5	deleted_or_missing		
+JL09_g1304	A0A099P650	live	A0A099P650_PICKU	Pichia kudriavzevii
+JL09_g1305	A0A099P3J3	live	A0A099P3J3_PICKU	Pichia kudriavzevii
+JL09_g1308	A0A099P395	live	A0A099P395_PICKU	Pichia kudriavzevii
+JL09_g1322	A0A099P3C5	deleted_or_missing		
+JL09_g133	A0A099P6S6	deleted_or_missing		
+JL09_g1346	A0A099P5M1	live	A0A099P5M1_PICKU	Pichia kudriavzevii
+JL09_g1353	A0A099P6C0	live	A0A099P6C0_PICKU	Pichia kudriavzevii
+JL09_g1354	A0A099P5S2	deleted_or_missing		
+JL09_g1365	A0A099P3B1	deleted_or_missing		
+JL09_g1370	A0A099P657	deleted_or_missing		
+JL09_g1383	A0A099P377	live	A0A099P377_PICKU	Pichia kudriavzevii
+JL09_g1386	A0A099P634	deleted_or_missing		
+JL09_g1388	A0A099P5H7	deleted_or_missing		
+JL09_g139	A0A099P6Z8	deleted_or_missing		
+JL09_g1391	A0A099P619	deleted_or_missing		
+JL09_g1398	A0A099P592	deleted_or_missing		
+JL09_g1412	A0A099P3H6	deleted_or_missing		
+JL09_g1413	A0A099P582	live	A0A099P582_PICKU	Pichia kudriavzevii
+JL09_g1414	A0A099P3G7	deleted_or_missing		
+JL09_g1420	A0A099P588	deleted_or_missing		
+JL09_g1426	A0A099P595	deleted_or_missing		
+JL09_g1429	A0A099P540	deleted_or_missing		
+JL09_g1433	A0A099P5A5	deleted_or_missing		
+JL09_g1435	A0A099P5C0	live	A0A099P5C0_PICKU	Pichia kudriavzevii
+JL09_g1439	A0A099P5H0	deleted_or_missing		
+JL09_g1457	A0A099P2X5	live	A0A099P2X5_PICKU	Pichia kudriavzevii
+JL09_g146	A0A099P686	deleted_or_missing		
+JL09_g1462	A0A099P618	deleted_or_missing		
+JL09_g1468	A0A099P5Z3	deleted_or_missing		
+JL09_g1478	A0A099P388	deleted_or_missing		
+JL09_g1479	A0A099P5I9	live	A0A099P5I9_PICKU	Pichia kudriavzevii
+JL09_g1484	A0A099P5A8	deleted_or_missing		
+JL09_g1499	A0A099P2T7	deleted_or_missing		
+JL09_g1500	A0A099P306	live	A0A099P306_PICKU	Pichia kudriavzevii
+JL09_g151	A0A099P6L0	live	A0A099P6L0_PICKU	Pichia kudriavzevii
+JL09_g1514	A0A099P5F4	live	A0A099P5F4_PICKU	Pichia kudriavzevii
+JL09_g1518	A0A099P5G0	live	A0A099P5G0_PICKU	Pichia kudriavzevii
+JL09_g1526	A0A099P5N7	deleted_or_missing		
+JL09_g1545	A0A099P335	deleted_or_missing		
+JL09_g1555	A0A099P365	live	A0A099P365_PICKU	Pichia kudriavzevii
+JL09_g1565	A0A099P5Q5	deleted_or_missing		
+JL09_g1571	A0A099P4U9	deleted_or_missing		
+JL09_g1590	A0A099P4Z4	deleted_or_missing		
+JL09_g1600	A0A099P4X9	deleted_or_missing		
+JL09_g1613	A0A099P2B8	live	A0A099P2B8_PICKU	Pichia kudriavzevii
+JL09_g1614	A0A099P575	deleted_or_missing		
+JL09_g1624	A0A099P4F3	deleted_or_missing		
+JL09_g1637	A0A099P4E0	deleted_or_missing		
+JL09_g1640	A0A099P4H3	deleted_or_missing		
+JL09_g1654	A0A099P4S1	live	A0A099P4S1_PICKU	Pichia kudriavzevii
+JL09_g1661	A0A099P2N9	deleted_or_missing		
+JL09_g1662	A0A099P594	deleted_or_missing		
+JL09_g1663	A0A099P4D7	deleted_or_missing		
+JL09_g1676	A0A099P566	deleted_or_missing		
+JL09_g1685	A0A099P4G4	deleted_or_missing		
+JL09_g1692	A0A099P4K5	deleted_or_missing		
+JL09_g1702	A0A099P2Q6	deleted_or_missing		
+JL09_g1708	A0A099P544	live	A0A099P544_PICKU	Pichia kudriavzevii
+JL09_g171	A0A099P8T8	live	A0A099P8T8_PICKU	Pichia kudriavzevii
+JL09_g1714	A0A099P2D6	deleted_or_missing		
+JL09_g1715	A0A099P4Z2	deleted_or_missing		
+JL09_g1717	A0A099P231	deleted_or_missing		
+JL09_g173	A0A099P708	live	A0A099P708_PICKU	Pichia kudriavzevii
+JL09_g174	A0A099P8T4	deleted_or_missing		
+JL09_g1742	A0A099P4F8	deleted_or_missing		
+JL09_g1751	A0A099P2C3	live	A0A099P2C3_PICKU	Pichia kudriavzevii
+JL09_g1752	A0A099P4X2	live	A0A099P4X2_PICKU	Pichia kudriavzevii
+JL09_g1756	A0A099P4B5	deleted_or_missing		
+JL09_g176	A0A099P703	deleted_or_missing		
+JL09_g1765	A0A099P4F0	deleted_or_missing		
+JL09_g1766	A0A099P2F6	deleted_or_missing		
+JL09_g177	A0A099P9H7	deleted_or_missing		
+JL09_g1774	A0A099P4W3	deleted_or_missing		
+JL09_g1781	A0A099P4E1	live	A0A099P4E1_PICKU	Pichia kudriavzevii
+JL09_g1785	A0A099P237	deleted_or_missing		
+JL09_g1789	A0A099P485	deleted_or_missing		
+JL09_g1795	A0A099P244	deleted_or_missing		
+JL09_g180	A0A099P8M4	deleted_or_missing		
+JL09_g1804	A0A099P470	deleted_or_missing		
+JL09_g1813	A0A099P4A2	deleted_or_missing		
+JL09_g1818	A0A099P4V2	deleted_or_missing		
+JL09_g1820	A0A099P4Q7	deleted_or_missing		
+JL09_g1826	A0A099P267	live	A0A099P267_PICKU	Pichia kudriavzevii
+JL09_g1827	A0A099P4Q2	live	A0A099P4Q2_PICKU	Pichia kudriavzevii
+JL09_g1828	A0A099P1U8	deleted_or_missing		
+JL09_g1831	A0A099P436	deleted_or_missing		
+JL09_g1840	A0A099P454	live	A0A099P454_PICKU	Pichia kudriavzevii
+JL09_g1841	A0A099P1T9	deleted_or_missing		
+JL09_g1846	A0A099P255	live	A0A099P255_PICKU	Pichia kudriavzevii
+JL09_g1850	A0A099P1X9	deleted_or_missing		
+JL09_g1860	A0A099P3X9	live	A0A099P3X9_PICKU	Pichia kudriavzevii
+JL09_g1864	A0A099P1T3	live	A0A099P1T3_PICKU	Pichia kudriavzevii
+JL09_g1877	A0A099P417	live	A0A099P417_PICKU	Pichia kudriavzevii
+JL09_g1881	A0A099P265	deleted_or_missing		
+JL09_g1889	A0A099P1U4	deleted_or_missing		
+JL09_g1890	A0A099P410	deleted_or_missing		
+JL09_g1892	A0A099P477	live	A0A099P477_PICKU	Pichia kudriavzevii
+JL09_g1918	A0A099P4J4	deleted_or_missing		
+JL09_g1927	A0A099P3Q4	deleted_or_missing		
+JL09_g1931	A0A099P1Q7	deleted_or_missing		
+JL09_g1936	A0A099P228	deleted_or_missing		
+JL09_g1939	A0A099P421	live	A0A099P421_PICKU	Pichia kudriavzevii
+JL09_g1943	A0A099P4I1	deleted_or_missing		
+JL09_g1948	A0A099P3T8	live	A0A099P3T8_PICKU	Pichia kudriavzevii
+JL09_g1951	A0A099P1R4	deleted_or_missing		
+JL09_g1955	A0A099P3W3	live	A0A099P3W3_PICKU	Pichia kudriavzevii
+JL09_g1956	A0A099P4K9	deleted_or_missing		
+JL09_g1968	A0A099P4I3	live	A0A099P4I3_PICKU	Pichia kudriavzevii
+JL09_g1972	A0A099P4L9	live	A0A099P4L9_PICKU	Pichia kudriavzevii
+JL09_g1973	A0A099P434	deleted_or_missing		
+JL09_g1975	A0A099P3W9	deleted_or_missing		
+JL09_g1979	A0A099P3T3	deleted_or_missing		
+JL09_g198	A0A099P912	live	A0A099P912_PICKU	Pichia kudriavzevii
+JL09_g1983	A0A099P3E7	live	A0A099P3E7_PICKU	Pichia kudriavzevii
+JL09_g1988	A0A099P466	deleted_or_missing		
+JL09_g1997	A0A099P1G4	deleted_or_missing		
+JL09_g20	A0A099P8P4	deleted_or_missing		
+JL09_g2004	A0A099P3J2	deleted_or_missing		
+JL09_g2008	A0A099P3R3	deleted_or_missing		
+JL09_g2015	A0A099P3L2	deleted_or_missing		
+JL09_g2023	A0A099P1R9	deleted_or_missing		
+JL09_g2031	A0A099P178	deleted_or_missing		
+JL09_g2045	A0A099P473	live	A0A099P473_PICKU	Pichia kudriavzevii
+JL09_g2048	A0A099P478	deleted_or_missing		
+JL09_g2049	A0A099P1N6	deleted_or_missing		
+JL09_g2057	A0A099P3K2	deleted_or_missing		
+JL09_g2062	A0A099P3H7	deleted_or_missing		
+JL09_g2063	A0A099P1B7	deleted_or_missing		
+JL09_g2064	A0A099P1P8	deleted_or_missing		
+JL09_g2077	A0A099P3E2	deleted_or_missing		
+JL09_g2078	A0A099P3E9	deleted_or_missing		
+JL09_g2081	A0A099P3A2	deleted_or_missing		
+JL09_g2082	A0A099P3J1	deleted_or_missing		
+JL09_g2083	A0A099P400	deleted_or_missing		
+JL09_g2084	A0A099P3Z3	deleted_or_missing		
+JL09_g2086	A0A099P142	deleted_or_missing		
+JL09_g2088	A0A099P3A9	live	A0A099P3A9_PICKU	Pichia kudriavzevii
+JL09_g2096	A0A099P0W4	live	A0A099P0W4_PICKU	Pichia kudriavzevii
+JL09_g2099	A0A099P3C2	deleted_or_missing		
+JL09_g2101	A0A099P1G1	deleted_or_missing		
+JL09_g211	A0A099P947	deleted_or_missing		
+JL09_g2111	A0A099P3A8	deleted_or_missing		
+JL09_g2112	A0A099P3R5	deleted_or_missing		
+JL09_g2116	A0A099P1B1	deleted_or_missing		
+JL09_g2117	A0A099P325	deleted_or_missing		
+JL09_g2119	A0A099P0V5	deleted_or_missing		
+JL09_g2120	A0A099P351	deleted_or_missing		
+JL09_g2125	A0A099P0Z5	live	A0A099P0Z5_PICKU	Pichia kudriavzevii
+JL09_g2139	A0A099P3Q9	live	A0A099P3Q9_PICKU	Pichia kudriavzevii
+JL09_g217	A0A099P9B8	live	A0A099P9B8_PICKU	Pichia kudriavzevii
+JL09_g2171	A0A099P3H8	deleted_or_missing		
+JL09_g2179	A0A099P130	deleted_or_missing		
+JL09_g2184	A0A099P154	live	A0A099P154_PICKU	Pichia kudriavzevii
+JL09_g2186	A0A099P3L0	deleted_or_missing		
+JL09_g219	A0A099P705	deleted_or_missing		
+JL09_g2190	A0A099P190	deleted_or_missing		
+JL09_g220	A0A099P6W9	deleted_or_missing		
+JL09_g2223	A0A099P324	deleted_or_missing		
+JL09_g2226	A0A099P2W1	deleted_or_missing		
+JL09_g223	A0A099P8V0	deleted_or_missing		
+JL09_g2239	A0A099P2Z5	deleted_or_missing		
+JL09_g2241	A0A099P0R6	deleted_or_missing		
+JL09_g2242	A0A099P0Z0	deleted_or_missing		
+JL09_g2250	A0A099P3E6	deleted_or_missing		
+JL09_g2257	A0A099P110	deleted_or_missing		
+JL09_g2262	A0A099P2V9	live	A0A099P2V9_PICKU	Pichia kudriavzevii
+JL09_g2267	A0A099P0X2	deleted_or_missing		
+JL09_g227	A0A099P9E1	deleted_or_missing		
+JL09_g2271	A0A099P3D8	live	A0A099P3D8_PICKU	Pichia kudriavzevii
+JL09_g2272	A0A099P0J7	live	A0A099P0J7_PICKU	Pichia kudriavzevii
+JL09_g2275	A0A099P106	deleted_or_missing		
+JL09_g2278	A0A099P3D4	deleted_or_missing		
+JL09_g2279	A0A099P2Y3	deleted_or_missing		
+JL09_g2280	A0A099P3C3	deleted_or_missing		
+JL09_g2281	A0A099P0Y5	deleted_or_missing		
+JL09_g2287	A0A099P2P8	deleted_or_missing		
+JL09_g2288	A0A099P0I6	deleted_or_missing		
+JL09_g2289	A0A099P2X4	live	A0A099P2X4_PICKU	Pichia kudriavzevii
+JL09_g229	A0A099P8X7	deleted_or_missing		
+JL09_g2295	A0A099P2U3	deleted_or_missing		
+JL09_g2297	A0A099P3G6	deleted_or_missing		
+JL09_g230	A0A099P9V6	live	A0A099P9V6_PICKU	Pichia kudriavzevii
+JL09_g2303	A0A099P2M9	live	A0A099P2M9_PICKU	Pichia kudriavzevii
+JL09_g2309	A0A099P0G4	deleted_or_missing		
+JL09_g2310	A0A099P3D0	deleted_or_missing		
+JL09_g2318	A0A099P0Z7	live	A0A099P0Z7_PICKU	Pichia kudriavzevii
+JL09_g232	A0A099P6Z4	live	A0A099P6Z4_PICKU	Pichia kudriavzevii
+JL09_g2328	A0A099P2N2	deleted_or_missing		
+JL09_g233	A0A099P941	deleted_or_missing		
+JL09_g2333	A0A099P2U5	live	A0A099P2U5_PICKU	Pichia kudriavzevii
+JL09_g2334	A0A099P389	deleted_or_missing		
+JL09_g2351	A0A099P362	deleted_or_missing		
+JL09_g2353	A0A099P0D4	deleted_or_missing		
+JL09_g2354	A0A099P358	deleted_or_missing		
+JL09_g2359	A0A099P2J6	deleted_or_missing		
+JL09_g2364	A0A099P0B5	deleted_or_missing		
+JL09_g2365	A0A099P2I0	deleted_or_missing		
+JL09_g237	A0A099P6Y6	live	A0A099P6Y6_PICKU	Pichia kudriavzevii
+JL09_g2373	A0A099P366	deleted_or_missing		
+JL09_g238	A0A099P797	live	A0A099P797_PICKU	Pichia kudriavzevii
+JL09_g2384	A0A099P2J0	deleted_or_missing		
+JL09_g2390	A0A099P0V1	live	A0A099P0V1_PICKU	Pichia kudriavzevii
+JL09_g2411	A0A099P2F9	deleted_or_missing		
+JL09_g2412	A0A099P290	deleted_or_missing		
+JL09_g2427	A0A099P0Q0	live	A0A099P0Q0_PICKU	Pichia kudriavzevii
+JL09_g2435	A0A099P0J4	live	A0A099P0J4_PICKU	Pichia kudriavzevii
+JL09_g2450	A0A099P305	deleted_or_missing		
+JL09_g2451	A0A099P315	deleted_or_missing		
+JL09_g2455	A0A099P2D0	deleted_or_missing		
+JL09_g2461	A0A099P2H4	deleted_or_missing		
+JL09_g247	A0A099P8U3	live	A0A099P8U3_PICKU	Pichia kudriavzevii
+JL09_g2476	A0A099P2K7	deleted_or_missing		
+JL09_g2484	A0A099NZR3	deleted_or_missing		
+JL09_g2486	A0A099P064	deleted_or_missing		
+JL09_g2487	A0A099P1Y3	live	A0A099P1Y3_PICKU	Pichia kudriavzevii
+JL09_g2491	A0A099P2E6	deleted_or_missing		
+JL09_g2493	A0A099P2B4	deleted_or_missing		
+JL09_g2494	A0A099P2Q7	deleted_or_missing		
+JL09_g2504	A0A099P091	live	A0A099P091_PICKU	Pichia kudriavzevii
+JL09_g2508	A9YUC7	live	A9YUC7_PICKU	Pichia kudriavzevii
+JL09_g252	A0A099P983	live	A0A099P983_PICKU	Pichia kudriavzevii
+JL09_g2523	A0A099P286	deleted_or_missing		
+JL09_g2525	A0A099P075	deleted_or_missing		
+JL09_g253	A0A099P6V8	live	A0A099P6V8_PICKU	Pichia kudriavzevii
+JL09_g2537	A0A099P264	deleted_or_missing		
+JL09_g2540	A0A099NZZ9	deleted_or_missing		
+JL09_g2541	A0A099P276	deleted_or_missing		
+JL09_g2542	A0A099P0G7	live	A0A099P0G7_PICKU	Pichia kudriavzevii
+JL09_g2549	A0A099P1Y7	deleted_or_missing		
+JL09_g2555	A0A099NZY3	deleted_or_missing		
+JL09_g2558	A0A099P2R3	live	A0A099P2R3_PICKU	Pichia kudriavzevii
+JL09_g2568	A0A099P2D4	deleted_or_missing		
+JL09_g257	A0A099P779	live	A0A099P779_PICKU	Pichia kudriavzevii
+JL09_g2577	A0A099P2H0	deleted_or_missing		
+JL09_g2626	A0A099P253	deleted_or_missing		
+JL09_g2627	A0A099P2I1	live	A0A099P2I1_PICKU	Pichia kudriavzevii
+JL09_g2629	A0A099P1W6	deleted_or_missing		
+JL09_g2630	A0A099P1R7	live	A0A099P1R7_PICKU	Pichia kudriavzevii
+JL09_g2633	A0A099P1I6	live	A0A099P1I6_PICKU	Pichia kudriavzevii
+JL09_g2638	A0A099P1J3	deleted_or_missing		
+JL09_g2643	A0A099P1T0	deleted_or_missing		
+JL09_g265	A0A099P8N3	deleted_or_missing		
+JL09_g2650	A0A099P288	live	A0A099P288_PICKU	Pichia kudriavzevii
+JL09_g2667	A0A099NZA1	deleted_or_missing		
+JL09_g2673	A0A099NZE3	live	A0A099NZE3_PICKU	Pichia kudriavzevii
+JL09_g2689	A0A099P2B5	live	A0A099P2B5_PICKU	Pichia kudriavzevii
+JL09_g2712	A0A099P1K5	live	A0A099P1K5_PICKU	Pichia kudriavzevii
+JL09_g272	A0A099P8Q8	deleted_or_missing		
+JL09_g2729	A0A099P1P0	deleted_or_missing		
+JL09_g2736	A0A099P1L3	deleted_or_missing		
+JL09_g2741	A0A099P224	live	A0A099P224_PICKU	Pichia kudriavzevii
+JL09_g275	A0A099P6P2	live	A0A099P6P2_PICKU	Pichia kudriavzevii
+JL09_g2751	A0A099P1K1	live	A0A099P1K1_PICKU	Pichia kudriavzevii
+JL09_g2752	A0A099P1L7	deleted_or_missing		
+JL09_g2760	A0A099P1Q1	deleted_or_missing		
+JL09_g2762	A0A099P1F4	live	A0A099P1F4_PICKU	Pichia kudriavzevii
+JL09_g2766	A0A099NZ89	live	A0A099NZ89_PICKU	Pichia kudriavzevii
+JL09_g2767	A0A099P1F8	deleted_or_missing		
+JL09_g2772	A0A099P1M2	live	A0A099P1M2_PICKU	Pichia kudriavzevii
+JL09_g2773	A0A099P1Z6	deleted_or_missing		
+JL09_g2774	A0A099P199	deleted_or_missing		
+JL09_g2777	A0A099NZ58	deleted_or_missing		
+JL09_g2778	A0A099P1H4	live	A0A099P1H4_PICKU	Pichia kudriavzevii
+JL09_g278	A0A099P9P5	deleted_or_missing		
+JL09_g2791	A0A099NZG4	deleted_or_missing		
+JL09_g2792	A0A099NYZ8	deleted_or_missing		
+JL09_g2795	A0A099P159	deleted_or_missing		
+JL09_g2798	A0A099P155	deleted_or_missing		
+JL09_g2800	A0A099NZ13	live	A0A099NZ13_PICKU	Pichia kudriavzevii
+JL09_g2802	A0A099NZH8	deleted_or_missing		
+JL09_g2807	A0A099NZH6	deleted_or_missing		
+JL09_g2808	A0A099P1I1	live	A0A099P1I1_PICKU	Pichia kudriavzevii
+JL09_g2809	A0A099P1V3	deleted_or_missing		
+JL09_g2825	A0A099NZ06	deleted_or_missing		
+JL09_g2829	A0A099NZ17	deleted_or_missing		
+JL09_g2841	A0A099NYV3	deleted_or_missing		
+JL09_g2848	A0A099P1C6	deleted_or_missing		
+JL09_g2849	A0A099P1N3	deleted_or_missing		
+JL09_g2850	A0A099P1R2	live	A0A099P1R2_PICKU	Pichia kudriavzevii
+JL09_g2851	A0A099P1E9	live	A0A099P1E9_PICKU	Pichia kudriavzevii
+JL09_g2852	A0A099P136	deleted_or_missing		
+JL09_g2853	A0A099NZE7	deleted_or_missing		
+JL09_g2860	A0A099P122	live	A0A099P122_PICKU	Pichia kudriavzevii
+JL09_g2866	A0A099P1P6	live	A0A099P1P6_PICKU	Pichia kudriavzevii
+JL09_g2876	A0A099P1S0	live	A0A099P1S0_PICKU	Pichia kudriavzevii
+JL09_g2890	A0A099P108	deleted_or_missing		
+JL09_g2891	A0A099P1Q8	deleted_or_missing		
+JL09_g2892	A0A099P1C0	deleted_or_missing		
+JL09_g2894	A0A099NZC1	deleted_or_missing		
+JL09_g290	A0A099P8Y1	live	A0A099P8Y1_PICKU	Pichia kudriavzevii
+JL09_g2904	A0A099NZC4	deleted_or_missing		
+JL09_g2910	A0A099NZB2	deleted_or_missing		
+JL09_g2920	A0A099P1J4	deleted_or_missing		
+JL09_g2924	A0A099NZ93	deleted_or_missing		
+JL09_g2935	A0A099NYS9	deleted_or_missing		
+JL09_g2946	A0A099NZ78	deleted_or_missing		
+JL09_g2953	A0A099P0X8	deleted_or_missing		
+JL09_g2954	A0A099NYR2	deleted_or_missing		
+JL09_g2968	A0A099P1A1	deleted_or_missing		
+JL09_g297	A0A099P8A5	deleted_or_missing		
+JL09_g2971	A0A099P0R3	deleted_or_missing		
+JL09_g2976	A0A099NYJ0	live	A0A099NYJ0_PICKU	Pichia kudriavzevii
+JL09_g2983	A0A099NZ14	deleted_or_missing		
+JL09_g2996	A0A099P156	live	A0A099P156_PICKU	Pichia kudriavzevii
+JL09_g2999	A0A099NZ49	deleted_or_missing		
+JL09_g3004	A0A099NZ27	live	A0A099NZ27_PICKU	Pichia kudriavzevii
+JL09_g3008	A0A099P1D1	live	A0A099P1D1_PICKU	Pichia kudriavzevii
+JL09_g3014	A0A099NYZ1	deleted_or_missing		
+JL09_g3024	A0A099NYY4	live	A0A099NYY4_PICKU	Pichia kudriavzevii
+JL09_g3030	A0A099NYV0	deleted_or_missing		
+JL09_g3043	A0A099P0I2	live	A0A099P0I2_PICKU	Pichia kudriavzevii
+JL09_g3046	A0A099P0V7	live	A0A099P0V7_PICKU	Pichia kudriavzevii
+JL09_g3062	A0A099P0J8	live	A0A099P0J8_PICKU	Pichia kudriavzevii
+JL09_g3068	A0A099P158	live	A0A099P158_PICKU	Pichia kudriavzevii
+JL09_g3071	A0A099P0G6	deleted_or_missing		
+JL09_g3073	A0A099P0M1	deleted_or_missing		
+JL09_g3074	A0A099P0V3	live	A0A099P0V3_PICKU	Pichia kudriavzevii
+JL09_g3078	A0A099NY13	deleted_or_missing		
+JL09_g3090	A0A099P0N3	live	A0A099P0N3_PICKU	Pichia kudriavzevii
+JL09_g3094	A0A099NY19	live	A0A099NY19_PICKU	Pichia kudriavzevii
+JL09_g3099	A0A099NYL2	deleted_or_missing		
+JL09_g3101	A0A099P0C7	live	A0A099P0C7_PICKU	Pichia kudriavzevii
+JL09_g3122	A0A099P0E9	live	A0A099P0E9_PICKU	Pichia kudriavzevii
+JL09_g3124	A0A099NY54	deleted_or_missing		
+JL09_g3126	A0A099NYQ7	deleted_or_missing		
+JL09_g313	A0A099P8E1	deleted_or_missing		
+JL09_g3134	A0A099P0S1	deleted_or_missing		
+JL09_g3140	A0A099P0P7	deleted_or_missing		
+JL09_g3142	A0A099P082	live	A0A099P082_PICKU	Pichia kudriavzevii
+JL09_g3146	A0A099P0H7	deleted_or_missing		
+JL09_g3162	A0A099P078	live	A0A099P078_PICKU	Pichia kudriavzevii
+JL09_g3163	A0A099NXZ1	live	A0A099NXZ1_PICKU	Pichia kudriavzevii
+JL09_g3170	A0A099P0Q2	deleted_or_missing		
+JL09_g3175	A0A099NYG5	live	A0A099NYG5_PICKU	Pichia kudriavzevii
+JL09_g3196	A0A099NYE3	live	A0A099NYE3_PICKU	Pichia kudriavzevii
+JL09_g3216	A0A099P023	live	A0A099P023_PICKU	Pichia kudriavzevii
+JL09_g3217	A0A099NYF1	deleted_or_missing		
+JL09_g3227	A0A099P067	deleted_or_missing		
+JL09_g3238	A0A099NZY9	deleted_or_missing		
+JL09_g3239	A0A099NXQ0	live	A0A099NXQ0_PICKU	Pichia kudriavzevii
+JL09_g3243	A0A099NXN8	deleted_or_missing		
+JL09_g3245	A0A099NY91	deleted_or_missing		
+JL09_g3261	A0A099NZX3	live	A0A099NZX3_PICKU	Pichia kudriavzevii
+JL09_g3267	A0A099NY79	deleted_or_missing		
+JL09_g3276	A0A099NY67	live	A0A099NY67_PICKU	Pichia kudriavzevii
+JL09_g3290	A0A099NZU3	live	A0A099NZU3_PICKU	Pichia kudriavzevii
+JL09_g3291	A0A099NXK3	deleted_or_missing		
+JL09_g3293	A0A099NXI5	deleted_or_missing		
+JL09_g3297	A0A099NY59	deleted_or_missing		
+JL09_g3306	A0A099NZT2	deleted_or_missing		
+JL09_g3307	A0A099NXI9	deleted_or_missing		
+JL09_g3308	A0A099NY46	deleted_or_missing		
+JL09_g3313	A0A099NXL9	live	A0A099NXL9_PICKU	Pichia kudriavzevii
+JL09_g3328	A0A099NZP9	live	A0A099NZP9_PICKU	Pichia kudriavzevii
+JL09_g3330	A0A099NY32	live	A0A099NY32_PICKU	Pichia kudriavzevii
+JL09_g3338	A0A099NXH4	live	A0A099NXH4_PICKU	Pichia kudriavzevii
+JL09_g3342	A0A099NXF3	live	A0A099NXF3_PICKU	Pichia kudriavzevii
+JL09_g3344	A0A099P0A2	deleted_or_missing		
+JL09_g3345	A0A099NY37	deleted_or_missing		
+JL09_g3346	A0A099NZQ3	deleted_or_missing		
+JL09_g335	A0A099P617	deleted_or_missing		
+JL09_g336	A0A099P8Z3	deleted_or_missing		
+JL09_g3361	A0A099NZZ1	deleted_or_missing		
+JL09_g3369	A0A099NXE1	live	A0A099NXE1_PICKU	Pichia kudriavzevii
+JL09_g3370	A0A099NZR0	deleted_or_missing		
+JL09_g3374	A0A099NY27	deleted_or_missing		
+JL09_g3375	A0A099P084	live	A0A099P084_PICKU	Pichia kudriavzevii
+JL09_g3376	A0A099P007	deleted_or_missing		
+JL09_g338	A0A099P6F7	deleted_or_missing		
+JL09_g3381	A0A099NXC2	live	A0A099NXC2_PICKU	Pichia kudriavzevii
+JL09_g3385	A0A099NZM0	live	A0A099NZM0_PICKU	Pichia kudriavzevii
+JL09_g339	A0A099P8X8	deleted_or_missing		
+JL09_g3400	A0A099P049	live	A0A099P049_PICKU	Pichia kudriavzevii
+JL09_g3402	A0A099NZM6	live	A0A099NZM6_PICKU	Pichia kudriavzevii
+JL09_g3409	A0A099P053	live	A0A099P053_PICKU	Pichia kudriavzevii
+JL09_g341	A0A099P7X2	live	A0A099P7X2_PICKU	Pichia kudriavzevii
+JL09_g3412	A0A099NXD9	deleted_or_missing		
+JL09_g3418	A0A099NY10	deleted_or_missing		
+JL09_g3425	A0A099P001	deleted_or_missing		
+JL09_g3427	A0A099NZP4	live	A0A099NZP4_PICKU	Pichia kudriavzevii
+JL09_g3428	A0A099NX79	deleted_or_missing		
+JL09_g343	A0A099P8G2	live	A0A099P8G2_PICKU	Pichia kudriavzevii
+JL09_g3452	A0A099P037	deleted_or_missing		
+JL09_g3455	A0A099NZL0	deleted_or_missing		
+JL09_g3457	A0A099P032	deleted_or_missing		
+JL09_g3461	A0A099P019	deleted_or_missing		
+JL09_g3474	A0A099NX43	deleted_or_missing		
+JL09_g348	A0A099P5M6	deleted_or_missing		
+JL09_g3484	A0A099NZK4	deleted_or_missing		
+JL09_g3491	A0A099NZM1	deleted_or_missing		
+JL09_g35	A0A099P9Q9	deleted_or_missing		
+JL09_g3500	A0A099NZV0	deleted_or_missing		
+JL09_g3504	A0A099NZC9	deleted_or_missing		
+JL09_g3505	A0A099NX24	deleted_or_missing		
+JL09_g3506	A0A099NZL4	deleted_or_missing		
+JL09_g3513	A0A099NZ53	deleted_or_missing		
+JL09_g3514	A0A099NWU2	deleted_or_missing		
+JL09_g3528	A0A099NZ75	deleted_or_missing		
+JL09_g3541	A0A099NZ65	live	A0A099NZ65_PICKU	Pichia kudriavzevii
+JL09_g3542	A0A099NZS5	deleted_or_missing		
+JL09_g3545	A0A099NWY9	live	A0A099NWY9_PICKU	Pichia kudriavzevii
+JL09_g3546	A0A099NZI4	deleted_or_missing		
+JL09_g3551	A0A099NZR2	deleted_or_missing		
+JL09_g356	A0A099P6C5	deleted_or_missing		
+JL09_g3561	A0A099NZK0	deleted_or_missing		
+JL09_g3568	A0A099NZJ3	deleted_or_missing		
+JL09_g3570	A0A099NZ98	deleted_or_missing		
+JL09_g3584	A0A099NZA9	live	A0A099NZA9_PICKU	Pichia kudriavzevii
+JL09_g3593	A0A099NZ41	live	A0A099NZ41_PICKU	Pichia kudriavzevii
+JL09_g3595	A0A099NZ36	deleted_or_missing		
+JL09_g3605	A0A099NWP6	live	A0A099NWP6_PICKU	Pichia kudriavzevii
+JL09_g3611	A0A099NWM7	deleted_or_missing		
+JL09_g3619	A0A099NXA0	live	A0A099NXA0_PICKU	Pichia kudriavzevii
+JL09_g3622	A0A099NZ80	live	A0A099NZ80_PICKU	Pichia kudriavzevii
+JL09_g3633	A0A099NX86	deleted_or_missing		
+JL09_g3637	A0A099NZC2	deleted_or_missing		
+JL09_g364	A0A099P5N2	deleted_or_missing		
+JL09_g3641	A0A099NZE5	live	A0A099NZE5_PICKU	Pichia kudriavzevii
+JL09_g3642	A0A099NWN1	deleted_or_missing		
+JL09_g3655	A0A099NX42	deleted_or_missing		
+JL09_g3661	A0A099NZ48	live	A0A099NZ48_PICKU	Pichia kudriavzevii
+JL09_g3668	A0A099NZ52	deleted_or_missing		
+JL09_g3674	A0A099NWH4	deleted_or_missing		
+JL09_g3676	A0A099NYP6	deleted_or_missing		
+JL09_g3685	A0A099NWJ8	live	A0A099NWJ8_PICKU	Pichia kudriavzevii
+JL09_g3691	A0A099NYY2	deleted_or_missing		
+JL09_g3704	A0A099NZ45	live	A0A099NZ45_PICKU	Pichia kudriavzevii
+JL09_g3711	A0A099NZ64	live	A0A099NZ64_PICKU	Pichia kudriavzevii
+JL09_g3715	A0A099NX16	live	A0A099NX16_PICKU	Pichia kudriavzevii
+JL09_g3726	A0A099NYM5	deleted_or_missing		
+JL09_g373	A0A099P6D3	deleted_or_missing		
+JL09_g3732	A0A099NYX0	deleted_or_missing		
+JL09_g3748	A0A099NYI2	deleted_or_missing		
+JL09_g375	A0A099P879	live	A0A099P879_PICKU	Pichia kudriavzevii
+JL09_g3764	A0A099NWV4	deleted_or_missing		
+JL09_g3767	A0A099NYV6	live	A0A099NYV6_PICKU	Pichia kudriavzevii
+JL09_g3772	A0A099NYH1	deleted_or_missing		
+JL09_g3779	A0A099NYY9	deleted_or_missing		
+JL09_g3782	A0A099NW81	deleted_or_missing		
+JL09_g3785	A0A099NYF0	deleted_or_missing		
+JL09_g3797	A0A099NYV4	live	A0A099NYV4_PICKU	Pichia kudriavzevii
+JL09_g3803	A0A099NYS0	deleted_or_missing		
+JL09_g3804	A0A099NYF8	deleted_or_missing		
+JL09_g3814	A0A099NYV9	deleted_or_missing		
+JL09_g3815	A0A099NW50	live	A0A099NW50_PICKU	Pichia kudriavzevii
+JL09_g3824	A0A099NYL7	live	A0A099NYL7_PICKU	Pichia kudriavzevii
+JL09_g3831	A0A099NYC1	live	A0A099NYC1_PICKU	Pichia kudriavzevii
+JL09_g3833	A0A099NYC9	live	A0A099NYC9_PICKU	Pichia kudriavzevii
+JL09_g3834	A0A099NYM1	deleted_or_missing		
+JL09_g3837	A0A099NYT6	deleted_or_missing		
+JL09_g3839	A0A099NYN1	live	A0A099NYN1_PICKU	Pichia kudriavzevii
+JL09_g3841	A0A099NWQ1	deleted_or_missing		
+JL09_g386	A0A099P6K4	live	A0A099P6K4_PICKU	Pichia kudriavzevii
+JL09_g3868	A0A099NYB1	live	A0A099NYB1_PICKU	Pichia kudriavzevii
+JL09_g3871	A0A099NYI7	deleted_or_missing		
+JL09_g3880	A0A099NYJ9	deleted_or_missing		
+JL09_g3902	A0A099NVZ2	deleted_or_missing		
+JL09_g3903	A0A099NYM2	live	A0A099NYM2_PICKU	Pichia kudriavzevii
+JL09_g3904	A0A099NYH6	deleted_or_missing		
+JL09_g3906	A0A099NYM6	deleted_or_missing		
+JL09_g3912	A0A099NWI3	deleted_or_missing		
+JL09_g3936	A0A099NYG3	live	A0A099NYG3_PICKU	Pichia kudriavzevii
+JL09_g3940	A0A099NVW6	live	A0A099NVW6_PICKU	Pichia kudriavzevii
+JL09_g3945	A0A099NYK4	deleted_or_missing		
+JL09_g3946	A0A099NWH1	deleted_or_missing		
+JL09_g3947	A0A099NY62	live	A0A099NY62_PICKU	Pichia kudriavzevii
+JL09_g3954	A0A099NYH5	deleted_or_missing		
+JL09_g396	A0A099P5X8	deleted_or_missing		
+JL09_g3969	A0A099NWC1	deleted_or_missing		
+JL09_g3974	A0A099NY85	deleted_or_missing		
+JL09_g3975	A0A099NVP2	deleted_or_missing		
+JL09_g3977	A0A099NW91	deleted_or_missing		
+JL09_g3979	A0A099NWA9	deleted_or_missing		
+JL09_g3981	A0A099NVL5	live	A0A099NVL5_PICKU	Pichia kudriavzevii
+JL09_g3983	A0A099NYB4	deleted_or_missing		
+JL09_g399	A0A099P868	deleted_or_missing		
+JL09_g4	A0A099P6Q3	deleted_or_missing		
+JL09_g400	A0A099P640	deleted_or_missing		
+JL09_g4002	A0A099NYA1	deleted_or_missing		
+JL09_g4008	A0A099NVF7	deleted_or_missing		
+JL09_g4012	A0A099NY86	deleted_or_missing		
+JL09_g4019	A0A099NXW4	deleted_or_missing		
+JL09_g4023	A0A099NW42	live	A0A099NW42_PICKU	Pichia kudriavzevii
+JL09_g4027	A0A099NVG2	deleted_or_missing		
+JL09_g4031	A0A099NVG7	deleted_or_missing		
+JL09_g4042	A0A099NY41	deleted_or_missing		
+JL09_g405	A0A099P643	deleted_or_missing		
+JL09_g4055	A0A099NY09	deleted_or_missing		
+JL09_g4056	A0A099NY03	live	A0A099NY03_PICKU	Pichia kudriavzevii
+JL09_g4064	A0A099NXR1	live	A0A099NXR1_PICKU	Pichia kudriavzevii
+JL09_g4075	A0A099NXV4	live	A0A099NXV4_PICKU	Pichia kudriavzevii
+JL09_g4083	A0A099NXN2	live	A0A099NXN2_PICKU	Pichia kudriavzevii
+JL09_g4087	A0A099NV94	deleted_or_missing		
+JL09_g4088	A0A099NV99	deleted_or_missing		
+JL09_g410	A0A099P853	live	A0A099P853_PICKU	Pichia kudriavzevii
+JL09_g4107	A0A099NVU3	deleted_or_missing		
+JL09_g4121	A0A099NXY1	deleted_or_missing		
+JL09_g4131	A0A099NVR9	deleted_or_missing		
+JL09_g4137	A0A099NXQ5	live	A0A099NXQ5_PICKU	Pichia kudriavzevii
+JL09_g4140	A0A099NXI4	deleted_or_missing		
+JL09_g4149	A0A099NVP6	deleted_or_missing		
+JL09_g4151	A0A099NV28	deleted_or_missing		
+JL09_g4152	A0A099NXT2	deleted_or_missing		
+JL09_g4153	A0A099NVQ3	live	A0A099NVQ3_PICKU	Pichia kudriavzevii
+JL09_g4155	A0A099NXS7	deleted_or_missing		
+JL09_g4159	A0A099NXL8	deleted_or_missing		
+JL09_g4163	A0A099NVM0	deleted_or_missing		
+JL09_g4168	A0A099NVM7	deleted_or_missing		
+JL09_g4177	A0A099NXR6	live	A0A099NXR6_PICKU	Pichia kudriavzevii
+JL09_g4184	A0A099NVL3	deleted_or_missing		
+JL09_g4185	A0A099NXQ1	deleted_or_missing		
+JL09_g4199	A0A099NXM1	deleted_or_missing		
+JL09_g4200	A0A099NXL1	live	A0A099NXL1_PICKU	Pichia kudriavzevii
+JL09_g4206	A0A099NXH1	live	A0A099NXH1_PICKU	Pichia kudriavzevii
+JL09_g4214	A0A099NXN0	deleted_or_missing		
+JL09_g4219	A0A099NXB7	deleted_or_missing		
+JL09_g4227	A0A099NXI6	live	A0A099NXI6_PICKU	Pichia kudriavzevii
+JL09_g4248	A0A099NXG5	live	A0A099NXG5_PICKU	Pichia kudriavzevii
+JL09_g426	A0A099P8I3	live	A0A099P8I3_PICKU	Pichia kudriavzevii
+JL09_g4262	A0A099NXC1	live	A0A099NXC1_PICKU	Pichia kudriavzevii
+JL09_g4263	A0A099NXH0	live	A0A099NXH0_PICKU	Pichia kudriavzevii
+JL09_g4265	A0A099NX68	deleted_or_missing		
+JL09_g4275	A0A099NVD0	deleted_or_missing		
+JL09_g4285	A0A099NUR5	deleted_or_missing		
+JL09_g429	A0A099P8D4	deleted_or_missing		
+JL09_g4292	A0A099NXD0	live	A0A099NXD0_PICKU	Pichia kudriavzevii
+JL09_g4305	A0A099NXB9	live	A0A099NXB9_PICKU	Pichia kudriavzevii
+JL09_g4308	A0A099NUP4	live	A0A099NUP4_PICKU	Pichia kudriavzevii
+JL09_g431	A0A099P895	deleted_or_missing		
+JL09_g4314	A0A099NX62	live	A0A099NX62_PICKU	Pichia kudriavzevii
+JL09_g4326	A0A099NX14	deleted_or_missing		
+JL09_g4329	A0A099NX49	deleted_or_missing		
+JL09_g4333	A0A099NX54	deleted_or_missing		
+JL09_g4339	A0A099NX85	live	A0A099NX85_PICKU	Pichia kudriavzevii
+JL09_g434	A0A099P8R5	deleted_or_missing		
+JL09_g4345	A0A099NX89	deleted_or_missing		
+JL09_g4353	A0A099NV73	deleted_or_missing		
+JL09_g4354	A0A099NWY4	deleted_or_missing		
+JL09_g4355	A0A099NUK8	live	A0A099NUK8_PICKU	Pichia kudriavzevii
+JL09_g4358	A0A099NX19	deleted_or_missing		
+JL09_g4359	A0A099NX66	live	A0A099NX66_PICKU	Pichia kudriavzevii
+JL09_g4365	A0A099NX27	deleted_or_missing		
+JL09_g4369	A0A099NWZ1	deleted_or_missing		
+JL09_g4374	A0A099NX64	deleted_or_missing		
+JL09_g4376	A0A099NUJ2	deleted_or_missing		
+JL09_g4378	A0A099NV63	live	A0A099NV63_PICKU	Pichia kudriavzevii
+JL09_g4392	A0A099NV50	deleted_or_missing		
+JL09_g4412	A0A099NWZ0	deleted_or_missing		
+JL09_g4419	A0A099NWY0	live	A0A099NWY0_PICKU	Pichia kudriavzevii
+JL09_g4444	A0A099NWT8	live	A0A099NWT8_PICKU	Pichia kudriavzevii
+JL09_g4450	A0A099NUC9	deleted_or_missing		
+JL09_g4461	A0A099NWS5	deleted_or_missing		
+JL09_g4468	A0A099NUW5	deleted_or_missing		
+JL09_g4488	A0A099NWM8	deleted_or_missing		
+JL09_g4493	A0A099NUU3	deleted_or_missing		
+JL09_g4504	A0A099NU22	deleted_or_missing		
+JL09_g4505	A0A099NWK1	deleted_or_missing		
+JL09_g4506	A0A099NWQ2	deleted_or_missing		
+JL09_g4508	A0A099NUS2	live	A0A099NUS2_PICKU	Pichia kudriavzevii
+JL09_g4510	A0A099NWQ2	deleted_or_missing		
+JL09_g4513	A0A099NUS7	deleted_or_missing		
+JL09_g4514	A0A099NWM4	deleted_or_missing		
+JL09_g4530	A0A099NUP5	deleted_or_missing		
+JL09_g4535	A0A099NUN7	deleted_or_missing		
+JL09_g4539	A0A099NWM0	deleted_or_missing		
+JL09_g4546	A0A099NWI1	live	A0A099NWI1_PICKU	Pichia kudriavzevii
+JL09_g4547	A0A099NTY4	live	A0A099NTY4_PICKU	Pichia kudriavzevii
+JL09_g455	A0A099P6A1	deleted_or_missing		
+JL09_g4556	A0A099NUL8	live	A0A099NUL8_PICKU	Pichia kudriavzevii
+JL09_g456	A0A099P5X0	deleted_or_missing		
+JL09_g4563	A0A099NWE5	deleted_or_missing		
+JL09_g4580	A0A099NWC9	deleted_or_missing		
+JL09_g4586	A0A099NWD5	deleted_or_missing		
+JL09_g4589	A0A099NWG1	deleted_or_missing		
+JL09_g4590	A0A099NUG6	deleted_or_missing		
+JL09_g4592	A0A099NWB9	deleted_or_missing		
+JL09_g4593	A0A099NTS8	deleted_or_missing		
+JL09_g4595	A0A099NUF2	deleted_or_missing		
+JL09_g4596	A0A099NTS4	deleted_or_missing		
+JL09_g460	A0A099P932	live	A0A099P932_PICKU	Pichia kudriavzevii
+JL09_g4604	A0A099NWE6	deleted_or_missing		
+JL09_g4618	A0A099NWD4	deleted_or_missing		
+JL09_g462	A0A099P672	live	A0A099P672_PICKU	Pichia kudriavzevii
+JL09_g4620	A0A099NUB6	live	A0A099NUB6_PICKU	Pichia kudriavzevii
+JL09_g4623	A0A099NW98	deleted_or_missing		
+JL09_g4625	A0A099NUA8	deleted_or_missing		
+JL09_g4654	A0A099NTL1	deleted_or_missing		
+JL09_g4686	A0A099NW22	deleted_or_missing		
+JL09_g4689	A0A099NW65	deleted_or_missing		
+JL09_g4693	A0A099NTH7	deleted_or_missing		
+JL09_g4696	A0A099NW10	deleted_or_missing		
+JL09_g470	A0A099P8S7	deleted_or_missing		
+JL09_g4707	A0A099NTG3	deleted_or_missing		
+JL09_g471	A0A099P6A8	live	A0A099P6A8_PICKU	Pichia kudriavzevii
+JL09_g4719	A0A099NU08	deleted_or_missing		
+JL09_g4723	A0A099NVZ4	deleted_or_missing		
+JL09_g4745	A0A099NVV6	live	A0A099NVV6_PICKU	Pichia kudriavzevii
+JL09_g4748	A0A099NVV6	live	A0A099NVV6_PICKU	Pichia kudriavzevii
+JL09_g4749	A0A099NVW7	deleted_or_missing		
+JL09_g479	A0A099P8T1	deleted_or_missing		
+JL09_g4804	A0A099NVV0	live	A0A099NVV0_PICKU	Pichia kudriavzevii
+JL09_g4809	A0A099NVV0	live	A0A099NVV0_PICKU	Pichia kudriavzevii
+JL09_g481	A0A099P8Z0	live	A0A099P8Z0_PICKU	Pichia kudriavzevii
+JL09_g4823	A0A099NT79	deleted_or_missing		
+JL09_g486	A0A099P8B5	deleted_or_missing		
+JL09_g4868	A0A099NT45	deleted_or_missing		
+JL09_g4889	A0A099NVN9	deleted_or_missing		
+JL09_g4890	A0A099NTP2	deleted_or_missing		
+JL09_g4909	A0A099NVJ5	live	A0A099NVJ5_PICKU	Pichia kudriavzevii
+JL09_g494	A0A099P845	live	A0A099P845_PICKU	Pichia kudriavzevii
+JL09_g495	A0A099P5T7	live	A0A099P5T7_PICKU	Pichia kudriavzevii
+JL09_g4963	A0A099NSU9	deleted_or_missing		
+JL09_g4994	A0A099NVC3	live	A0A099NVC3_PICKU	Pichia kudriavzevii
+JL09_g4995	A0A099NTE1	deleted_or_missing		
+JL09_g5	A0A099P984	deleted_or_missing		
+JL09_g50	A0A099P8Y8	deleted_or_missing		
+JL09_g5001	A0A099NTD5	deleted_or_missing		
+JL09_g5003	A0A099NSP8	deleted_or_missing		
+JL09_g5007	A0A099NSP3	live	A0A099NSP3_PICKU	Pichia kudriavzevii
+JL09_g5009	A0A099NVA9	deleted_or_missing		
+JL09_g5016	A0A099NV40	deleted_or_missing		
+JL09_g5019	A0A099NV98	live	A0A099NV98_PICKU	Pichia kudriavzevii
+JL09_g5026	A0A099NSM0	deleted_or_missing		
+JL09_g5038	A0A099NV60	deleted_or_missing		
+JL09_g5066	A0A099NUX9	deleted_or_missing		
+JL09_g5079	A0A099P288	live	A0A099P288_PICKU	Pichia kudriavzevii
+JL09_g508	A0A099P609	deleted_or_missing		
+JL09_g51	A0A099P6S0	deleted_or_missing		
+JL09_g5105	A0A099NT13	deleted_or_missing		
+JL09_g511	A0A099P828	deleted_or_missing		
+JL09_g5116	A0A099NUS5	deleted_or_missing		
+JL09_g512	A0A099P629	live	A0A099P629_PICKU	Pichia kudriavzevii
+JL09_g5125	A0A099NSZ0	deleted_or_missing		
+JL09_g513	A0A099P8L4	deleted_or_missing		
+JL09_g5138	A0A099NUW3	deleted_or_missing		
+JL09_g514	A0A099P824	deleted_or_missing		
+JL09_g5140	A0A099NSX5	deleted_or_missing		
+JL09_g5141	A0A099NUP6	deleted_or_missing		
+JL09_g5170	A0A099NUU9	deleted_or_missing		
+JL09_g5182	A0A099NS69	deleted_or_missing		
+JL09_g5185	A0A099NUI9	deleted_or_missing		
+JL09_g5227	A0A099NUM9	deleted_or_missing		
+JL09_g5232	A0A099NS33	deleted_or_missing		
+JL09_g524	A0A099P8V3	deleted_or_missing		
+JL09_g5259	A0A099NUL6	deleted_or_missing		
+JL09_g5263	A0A099NUJ8	deleted_or_missing		
+JL09_g5268	A0A099NUJ3	live	A0A099NUJ3_PICKU	Pichia kudriavzevii
+JL09_g527	A0A099P8A4	live	A0A099P8A4_PICKU	Pichia kudriavzevii
+JL09_g529	A0A099P7N4	live	A0A099P7N4_PICKU	Pichia kudriavzevii
+JL09_g5291	A0A099NU66	deleted_or_missing		
+JL09_g5300	A0A099NSI8	deleted_or_missing		
+JL09_g5303	A0A099NUG3	deleted_or_missing		
+JL09_g5326	A0A099NU43	deleted_or_missing		
+JL09_g5355	A0A099NSE7	deleted_or_missing		
+JL09_g5356	A0A099NU24	deleted_or_missing		
+JL09_g536	A0A099P7E5	live	A0A099P7E5_PICKU	Pichia kudriavzevii
+JL09_g5367	A0A099NRT8	deleted_or_missing		
+JL09_g5467	A0A099NTS5	deleted_or_missing		
+JL09_g549	A0A099P5D3	live	A0A099P5D3_PICKU	Pichia kudriavzevii
+JL09_g5501	A0A099NTM7	deleted_or_missing		
+JL09_g5520	A0A099NRZ8	deleted_or_missing		
+JL09_g5609	A0A099NTN0	deleted_or_missing		
+JL09_g5621	A0A099NT81	deleted_or_missing		
+JL09_g5641	A0A099NT55	deleted_or_missing		
+JL09_g569	A0A099P5B1	deleted_or_missing		
+JL09_g5691	A0A099NSY9	deleted_or_missing		
+JL09_g570	A0A099P7C1	deleted_or_missing		
+JL09_g5716	A0A099NSW1	deleted_or_missing		
+JL09_g5735	A0A099NRC1	deleted_or_missing		
+JL09_g5758	A0A099NT51	deleted_or_missing		
+JL09_g5771	A0A099NSQ5	deleted_or_missing		
+JL09_g5785	A0A099NT66	deleted_or_missing		
+JL09_g580	A0A099P5R9	deleted_or_missing		
+JL09_g5836	A0A099NR43	deleted_or_missing		
+JL09_g5855	A0A099NT00	deleted_or_missing		
+JL09_g5874	A0A099NSU0	deleted_or_missing		
+JL09_g589	A0A099P5S6	deleted_or_missing		
+JL09_g5899	A0A099NSS1	deleted_or_missing		
+JL09_g592	A0A099P5J6	deleted_or_missing		
+JL09_g594	A0A099P7H5	deleted_or_missing		
+JL09_g597	A0A099P7H2	live	A0A099P7H2_PICKU	Pichia kudriavzevii
+JL09_g600	A0A099P7I9	deleted_or_missing		
+JL09_g6013	A0A099NPZ8	deleted_or_missing		
+JL09_g6026	A0A099NQM0	live	A0A099NQM0_PICKU	Pichia kudriavzevii
+JL09_g603	A0A099P7J5	deleted_or_missing		
+JL09_g6044	A0A099NS95	deleted_or_missing		
+JL09_g6078	A0A099NPP5	deleted_or_missing		
+JL09_g609	A0A099P5L4	deleted_or_missing		
+JL09_g61	A0A099P974	live	A0A099P974_PICKU	Pichia kudriavzevii
+JL09_g6101	A0A099NQE1	deleted_or_missing		
+JL09_g6131	A0A099NQA6	deleted_or_missing		
+JL09_g6134	A0A099NS02	deleted_or_missing		
+JL09_g614	A0A099P576	live	A0A099P576_PICKU	Pichia kudriavzevii
+JL09_g6147	A0A099NS16	deleted_or_missing		
+JL09_g6155	A0A099NS16	deleted_or_missing		
+JL09_g616	A0A099P830	live	A0A099P830_PICKU	Pichia kudriavzevii
+JL09_g62	A0A099P6P7	deleted_or_missing		
+JL09_g620	A0A099P825	deleted_or_missing		
+JL09_g621	A0A099P7G1	live	A0A099P7G1_PICKU	Pichia kudriavzevii
+JL09_g624	A0A099P572	deleted_or_missing		
+JL09_g6330	A0A099NRF5	deleted_or_missing		
+JL09_g6358	A0A099NPP8	deleted_or_missing		
+JL09_g6359	A0A099NR06	deleted_or_missing		
+JL09_g641	A0A099P5H3	deleted_or_missing		
+JL09_g643	A0A099P5T0	deleted_or_missing		
+JL09_g644	A0A099P5A6	live	A0A099P5A6_PICKU	Pichia kudriavzevii
+JL09_g645	A0A099P7L3	deleted_or_missing		
+JL09_g6457	A0A099NRA1	deleted_or_missing		
+JL09_g650	A0A099P7W4	deleted_or_missing		
+JL09_g657	A0A099P5V7	deleted_or_missing		
+JL09_g66	A0A099P8P0	deleted_or_missing		
+JL09_g6627	A0A099NMA6	deleted_or_missing		
+JL09_g6629	A0A099NL08	deleted_or_missing		
+JL09_g671	A0A099P5J4	live	A0A099P5J4_PICKU	Pichia kudriavzevii
+JL09_g678	A0A099P7S4	deleted_or_missing		
+JL09_g684	A0A099P7N5	deleted_or_missing		
+JL09_g686	A0A099P886	deleted_or_missing		
+JL09_g687	A0A099P7M0	deleted_or_missing		
+JL09_g69	A0A099P8K1	deleted_or_missing		
+JL09_g693	A0A099P7B7	deleted_or_missing		
+JL09_g712	A0A099P767	deleted_or_missing		
+JL09_g717	A0A099P772	deleted_or_missing		
+JL09_g72	A0A099P6P9	deleted_or_missing		
+JL09_g724	A0A099P522	deleted_or_missing		
+JL09_g74	A0A099P739	deleted_or_missing		
+JL09_g743	A0A099P4V3	live	A0A099P4V3_PICKU	Pichia kudriavzevii
+JL09_g746	A0A099P723	deleted_or_missing		
+JL09_g753	A0A099P793	deleted_or_missing		
+JL09_g754	A0A099P569	deleted_or_missing		
+JL09_g755	A0A099P7Q4	live	A0A099P7Q4_PICKU	Pichia kudriavzevii
+JL09_g756	A0A099P7U5	live	A0A099P7U5_PICKU	Pichia kudriavzevii
+JL09_g757	A0A099P746	deleted_or_missing		
+JL09_g765	A0A099P583	deleted_or_missing		
+JL09_g771	A0A099P502	deleted_or_missing		
+JL09_g772	A0A099P781	deleted_or_missing		
+JL09_g778	A0A099P796	deleted_or_missing		
+JL09_g780	A0A099P715	deleted_or_missing		
+JL09_g784	A0A099P4U5	deleted_or_missing		
+JL09_g789	A0A099P7M7	live	A0A099P7M7_PICKU	Pichia kudriavzevii
+JL09_g80	A0A099P8X5	live	A0A099P8X5_PICKU	Pichia kudriavzevii
+JL09_g800	A0A099P759	live	A0A099P759_PICKU	Pichia kudriavzevii
+JL09_g810	A0A099P7X6	deleted_or_missing		
+JL09_g816	A0A099P7A4	live	A0A099P7A4_PICKU	Pichia kudriavzevii
+JL09_g818	A0A099P5C2	deleted_or_missing		
+JL09_g819	A0A099P7A1	live	A0A099P7A1_PICKU	Pichia kudriavzevii
+JL09_g826	A0A099P571	live	A0A099P571_PICKU	Pichia kudriavzevii
+JL09_g835	A0A099P4R3	live	A0A099P4R3_PICKU	Pichia kudriavzevii
+JL09_g849	A0A099P738	deleted_or_missing		
+JL09_g850	A0A099P7W0	deleted_or_missing		
+JL09_g853	A0A099P7A2	live	A0A099P7A2_PICKU	Pichia kudriavzevii
+JL09_g857	A0A099P6W3	deleted_or_missing		
+JL09_g860	A0A099P7C4	deleted_or_missing		
+JL09_g879	A0A099P4Z9	live	A0A099P4Z9_PICKU	Pichia kudriavzevii
+JL09_g889	A0A099P4L0	deleted_or_missing		
+JL09_g892	A0A099P6V1	live	A0A099P6V1_PICKU	Pichia kudriavzevii
+JL09_g893	A0A099P4P1	deleted_or_missing		
+JL09_g896	A0A099P4X6	live	A0A099P4X6_PICKU	Pichia kudriavzevii
+JL09_g90	A0A099P7C3	live	A0A099P7C3_PICKU	Pichia kudriavzevii
+JL09_g903	A0A099P4G3	deleted_or_missing		
+JL09_g915	A0A099P6T6	live	A0A099P6T6_PICKU	Pichia kudriavzevii
+JL09_g917	A0A099P7E7	live	A0A099P7E7_PICKU	Pichia kudriavzevii
+JL09_g918	A0A099P6W0	deleted_or_missing		
+JL09_g92	A0A099P717	live	A0A099P717_PICKU	Pichia kudriavzevii
+JL09_g920	A0A099P4K7	live	A0A099P4K7_PICKU	Pichia kudriavzevii
+JL09_g929	A0A099P6N5	deleted_or_missing		
+JL09_g931	A0A099P4V1	live	A0A099P4V1_PICKU	Pichia kudriavzevii
+JL09_g933	A0A099P4L8	live	A0A099P4L8_PICKU	Pichia kudriavzevii
+JL09_g935	Q8NJ70	live	Q8NJ70_PICKU	Pichia kudriavzevii
+JL09_g936	A0A099P7D6	deleted_or_missing		
+JL09_g940	A0A099P6T0	deleted_or_missing		
+JL09_g943	A0A099P6Q5	deleted_or_missing		
+JL09_g944	A0A099P7B6	deleted_or_missing		
+JL09_g951	A0A099P6Y3	deleted_or_missing		
+JL09_g960	A0A099P7B0	deleted_or_missing		
+JL09_g963	A0A099P6S7	live	A0A099P6S7_PICKU	Pichia kudriavzevii
+JL09_g964	A0A099P6R2	live	A0A099P6R2_PICKU	Pichia kudriavzevii
+JL09_g967	A0A099P4I6	deleted_or_missing		
+JL09_g968	A0A099P4N7	live	A0A099P4N7_PICKU	Pichia kudriavzevii
+JL09_g97	A0A099P724	deleted_or_missing		
+JL09_g970	A0A099P4X3	deleted_or_missing		
+JL09_g971	A0A099P7F4	live	A0A099P7F4_PICKU	Pichia kudriavzevii
+JL09_g974	A0A099P7F1	deleted_or_missing		
+JL09_g976	A0A099P6U0	deleted_or_missing		
+JL09_g977	A0A099P4W9	deleted_or_missing		
+JL09_g979	A0A099P4N0	deleted_or_missing		
+JL09_g980	A0A099P4F1	deleted_or_missing		
+JL09_g982	A0A099NSZ0	deleted_or_missing		
+JL09_g983	A0A099P4J9	deleted_or_missing		
+JL09_g993	A0A099P6G8	live	A0A099P6G8_PICKU	Pichia kudriavzevii
+JL09_g994	A0A099P6I2	deleted_or_missing		
+JL09_g995	A0A099P499	deleted_or_missing		

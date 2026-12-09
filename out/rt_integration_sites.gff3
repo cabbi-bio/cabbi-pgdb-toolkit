@@ -1,0 +1,25 @@
+##gff-version 3
+# Characterized chromosomal integration sites for R. toruloides IFO0880.
+# Xu et al. 2025, Metab Eng 89:22-32, PMID:39956426; data IDB-4854964 (CC BY).
+# Coordinates: JGI Rhoto_IFO0880_4 scaffolds (= NCBI GCA_000988875.2, identical).
+scaffold_2	Xu_et_al_2025	transgene_insertion_site	296394	296416	.	+	.	ID=Site2-gRNA1;Name=Site2-gRNA1;efficiency=1of12;efficiency_percent=8;criteria=Neutral;left_gene=PID_12033;right_gene=PID_12034;guide=GAGTACTGGGTGGCATTGCC;pam=GGG
+scaffold_2	Xu_et_al_2025	transgene_insertion_site	296398	296420	.	+	.	ID=Site2-gRNA2;Name=Site2-gRNA2;efficiency=9of10;efficiency_percent=90;criteria=Neutral;left_gene=PID_12033;right_gene=PID_12034;guide=ACTGGGTGGCATTGCCGGGC;pam=TGG
+scaffold_2	Xu_et_al_2025	transgene_insertion_site	1238328	1238350	.	-	.	ID=Site9;Name=Site9;efficiency=10of12;efficiency_percent=83;criteria=Expression;left_gene=PID_12417;right_gene=PID_12418;guide=ACAGGGGCTTCGGTTAGGCA;pam=AGG
+scaffold_3	Xu_et_al_2025	transgene_insertion_site	1683300	1683322	.	+	.	ID=Site3-gRNA2;Name=Site3-gRNA2;efficiency=5of10;efficiency_percent=50;criteria=Neutral;left_gene=PID_13440;right_gene=PID_13441;guide=AGGTGCCGAAGATATCCGTA;pam=CGG
+scaffold_3	Xu_et_al_2025	transgene_insertion_site	1683549	1683571	.	-	.	ID=Site3-gRNA1;Name=Site3-gRNA1;efficiency=0of11;efficiency_percent=0;criteria=Neutral;left_gene=PID_13440;right_gene=PID_13441;guide=AGTTACATAAATAGACTGGG;pam=CGG
+scaffold_4	Xu_et_al_2025	transgene_insertion_site	71910	71932	.	-	.	ID=Site10;Name=Site10;efficiency=6of12;efficiency_percent=50;criteria=Expression;left_gene=PID_13540;right_gene=PID_13541;guide=GCAGGCGTGCAGCAATGTAG;pam=CGG
+scaffold_5	Xu_et_al_2025	transgene_insertion_site	1180612	1180634	.	-	.	ID=Site4-gRNA2;Name=Site4-gRNA2;efficiency=9of10;efficiency_percent=90;criteria=Neutral;left_gene=PID_14258;right_gene=PID_14259;guide=TCTCGACTCGGTTTTAACAG;pam=AGG
+scaffold_5	Xu_et_al_2025	transgene_insertion_site	1180996	1181018	.	+	.	ID=Site4-gRNA1;Name=Site4-gRNA1;efficiency=0of12;efficiency_percent=0;criteria=Neutral;left_gene=PID_14258;right_gene=PID_14259;guide=GTACAGTTTCAACCACTTAG;pam=AGG
+scaffold_5	Xu_et_al_2025	transgene_insertion_site	1391821	1391843	.	-	.	ID=Site5-gRNA2;Name=Site5-gRNA2;efficiency=3of10;efficiency_percent=30;criteria=Neutral;left_gene=PID_14356;right_gene=PID_14357;guide=CTCCCCACAACACCTGTGGC;pam=TGG
+scaffold_5	Xu_et_al_2025	transgene_insertion_site	1391912	1391934	.	-	.	ID=Site5-gRNA1;Name=Site5-gRNA1;efficiency=0of12;efficiency_percent=0;criteria=Neutral;left_gene=PID_14356;right_gene=PID_14357;guide=TAGCTGCTGCTCCGTAGATT;pam=AGG
+scaffold_6	Xu_et_al_2025	transgene_insertion_site	333051	333073	.	-	.	ID=Site11;Name=Site11;efficiency=12of12;efficiency_percent=100;criteria=Expression;left_gene=PID_14608;right_gene=PID_14609;guide=CAACGAGATATCAAGAAGTG;pam=AGG
+scaffold_6	Xu_et_al_2025	transgene_insertion_site	1353714	1353736	.	+	.	ID=Site15;Name=Site15;efficiency=0of10;efficiency_percent=0;criteria=Expression;left_gene=PID_15020;right_gene=PID_15021;guide=GTGCACTGAGACACTTCAAA;pam=GGG
+scaffold_8	Xu_et_al_2025	transgene_insertion_site	873219	873241	.	-	.	ID=Site6;Name=Site6;efficiency=12of12;efficiency_percent=100;criteria=Neutral;left_gene=PID_16067;right_gene=PID_16068;guide=TCTCTTCCAGATACACGGGT;pam=GGG
+scaffold_8	Xu_et_al_2025	transgene_insertion_site	1123267	1123289	.	-	.	ID=Site12;Name=Site12;efficiency=1of12;efficiency_percent=8;criteria=Expression;left_gene=PID_16177;right_gene=PID_16178;guide=CTCTTGCTATGACTTCCCAC;pam=AGG
+scaffold_8	Xu_et_al_2025	transgene_insertion_site	1199203	1199225	.	-	.	ID=Site16;Name=Site16;efficiency=9of10;efficiency_percent=90;criteria=Expression;left_gene=PID_16212;right_gene=PID_16213;guide=GTGTTCATCCTGTTTTTGAG;pam=AGG
+scaffold_11	Xu_et_al_2025	transgene_insertion_site	548238	548260	.	+	.	ID=Site7;Name=Site7;efficiency=0of12;efficiency_percent=0;criteria=Expression;left_gene=PID_9908;right_gene=PID_9909;guide=GCAAGACGTTCAGAGCAACC;pam=GGG
+scaffold_11	Xu_et_al_2025	transgene_insertion_site	826310	826332	.	+	.	ID=Site13;Name=Site13;efficiency=6of10;efficiency_percent=60;criteria=Expression;left_gene=PID_10025;right_gene=PID_10026;guide=TCGCCCAGTCCCTCTTAGTG;pam=AGG
+scaffold_12	Xu_et_al_2025	transgene_insertion_site	627739	627761	.	+	.	ID=Site1;Name=Site1;efficiency=8of12;efficiency_percent=67;criteria=Neutral;left_gene=PID_10333;right_gene=PID_10334;guide=ACGTGACAAGCCCGACCGTA;pam=CGG
+scaffold_13	Xu_et_al_2025	transgene_insertion_site	483558	483580	.	-	.	ID=Site14;Name=Site14;efficiency=0of10;efficiency_percent=0;criteria=Expression;left_gene=PID_10630;right_gene=PID_10631;guide=CTGTTTGCGCCGCTTATCGG;pam=AGG
+scaffold_16	Xu_et_al_2025	transgene_insertion_site	279836	279858	.	+	.	ID=Site17;Name=Site17;efficiency=9of10;efficiency_percent=90;criteria=Expression;left_gene=PID_11450;right_gene=PID_11451;guide=GTAGTAGTCTTGCCCCATCG;pam=TGG
+scaffold_17	Xu_et_al_2025	transgene_insertion_site	224442	224464	.	+	.	ID=Site8;Name=Site8;efficiency=8of12;efficiency_percent=67;criteria=Expression;left_gene=PID_11623;right_gene=PID_11624;guide=ACTTGGTGGTGATTGTAGCA;pam=AGG

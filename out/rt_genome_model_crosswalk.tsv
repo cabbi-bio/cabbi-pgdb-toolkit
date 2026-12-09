@@ -1,0 +1,1109 @@
+model_gene	protein_id	model_name	sc_id	status	gff_gene_id	scaffold	start	end	strand	gff_name
+rt0004	8372	MEU1	YLR017W	matched	gene_4	scaffold_1	10143	11954	+	jgi.p|Rhoto_IFO0880_4|8372
+rt0008	8376	ATH1	YPR026W	matched	gene_8	scaffold_1	23178	26734	-	jgi.p|Rhoto_IFO0880_4|8376
+rt0017	8385	ADO1	YJR105W	matched	gene_17	scaffold_1	48209	50314	+	jgi.p|Rhoto_IFO0880_4|8385
+rt0018	8386			matched	gene_18	scaffold_1	50366	52183	-	jgi.p|Rhoto_IFO0880_4|8386
+rt0027	8395	IMD4,IMD2	YML056C,YHR216W	matched	gene_27	scaffold_1	70213	72645	+	jgi.p|Rhoto_IFO0880_4|8395
+rt0031	8399	DUT1	YBR252W	matched	gene_31	scaffold_1	76786	78045	+	jgi.p|Rhoto_IFO0880_4|8399
+rt0045	8413			matched	gene_45	scaffold_1	108373	110760	-	jgi.p|Rhoto_IFO0880_4|8413
+rt0063	8431			matched	gene_63	scaffold_1	147019	148337	-	jgi.p|Rhoto_IFO0880_4|8431
+rt0066	8434	HEM25	YDL119C	matched	gene_66	scaffold_1	154605	156148	-	jgi.p|Rhoto_IFO0880_4|8434
+rt0073	8441	CHS1,CHS2	YNL192W,YBR038W	matched	gene_73	scaffold_1	169650	173902	+	jgi.p|Rhoto_IFO0880_4|8441
+rt0075	8443	ECM31	YBR176W	matched	gene_75	scaffold_1	180761	182108	-	jgi.p|Rhoto_IFO0880_4|8443
+rt0078	8446	NB5M_rt		matched	gene_78	scaffold_1	185623	186207	+	jgi.p|Rhoto_IFO0880_4|8446
+rt0084	8452	HNT2	YDR305C	matched	gene_84	scaffold_1	201801	202995	+	jgi.p|Rhoto_IFO0880_4|8452
+rt0086	8454	CDA1	YLR307W	matched	gene_86	scaffold_1	204653	206730	-	jgi.p|Rhoto_IFO0880_4|8454
+rt0088	8456		YCL001W-A	matched	gene_88	scaffold_1	210659	212272	-	jgi.p|Rhoto_IFO0880_4|8456
+rt0089	8457		YLR307W	matched	gene_89	scaffold_1	213359	214966	+	jgi.p|Rhoto_IFO0880_4|8457
+rt0092	8460	DOG2,GPP2	YHR043C,YER062C	matched	gene_92	scaffold_1	217373	218871	-	jgi.p|Rhoto_IFO0880_4|8460
+rt0111	8479	VBA5,VBA2	YKR105C,YBR293W	matched	gene_111	scaffold_1	260655	263760	-	jgi.p|Rhoto_IFO0880_4|8479
+rt0136	8504			matched	gene_136	scaffold_1	325958	327840	-	jgi.p|Rhoto_IFO0880_4|8504
+rt0144	8512		YBR023C	matched	gene_144	scaffold_1	358161	365566	+	jgi.p|Rhoto_IFO0880_4|8512
+rt0150	8518	SKN1	YPR159W	matched	gene_150	scaffold_1	375753	378108	-	jgi.p|Rhoto_IFO0880_4|8518
+rt0160	8528			matched	gene_160	scaffold_1	396199	398898	-	jgi.p|Rhoto_IFO0880_4|8528
+rt0168	8536	CAB3	YKL088W	matched	gene_168	scaffold_1	413647	415042	-	jgi.p|Rhoto_IFO0880_4|8536
+rt0172	8540	BNA3	YJL060W	matched	gene_172	scaffold_1	421100	422861	+	jgi.p|Rhoto_IFO0880_4|8540
+rt0174	8542			matched	gene_174	scaffold_1	426052	428903	+	jgi.p|Rhoto_IFO0880_4|8542
+rt0180	8548	CIT2	YCR005C	matched	gene_180	scaffold_1	438943	441127	+	jgi.p|Rhoto_IFO0880_4|8548
+rt0201	8569	PUT2	YHR037W	matched	gene_201	scaffold_1	492772	495021	-	jgi.p|Rhoto_IFO0880_4|8569
+rt0207	8575	HTS1	YPR033C	matched	gene_207	scaffold_1	506295	508770	-	jgi.p|Rhoto_IFO0880_4|8575
+rt0208	8576	DOG1	YHR044C	matched	gene_208	scaffold_1	508825	510211	+	jgi.p|Rhoto_IFO0880_4|8576
+rt0211	8579	GPX2	YBR244W	matched	gene_211	scaffold_1	519400	520899	-	jgi.p|Rhoto_IFO0880_4|8579
+rt0212	8580	NTH1,NTH2	YDR001C,YBR001C	matched	gene_212	scaffold_1	521112	523919	-	jgi.p|Rhoto_IFO0880_4|8580
+rt0217	8585	crtI_rt		matched	gene_217	scaffold_1	538550	540960	-	jgi.p|Rhoto_IFO0880_4|8585
+rt0220	8588	crtZ_rt		matched	gene_220	scaffold_1	542497	544832	-	jgi.p|Rhoto_IFO0880_4|8588
+rt0221	8589	crtYB_rt		matched	gene_221	scaffold_1	545239	547640	+	jgi.p|Rhoto_IFO0880_4|8589
+rt0234	8602	BNA1	YJR025C	matched	gene_234	scaffold_1	577180	578540	-	jgi.p|Rhoto_IFO0880_4|8602
+rt0235	8603			matched	gene_235	scaffold_1	578724	580674	-	jgi.p|Rhoto_IFO0880_4|8603
+rt0237	8605	SMP3	YOR149C	matched	gene_237	scaffold_1	582084	584312	+	jgi.p|Rhoto_IFO0880_4|8605
+rt0239	8607	PMI40	YER003C	matched	gene_239	scaffold_1	585714	587739	+	jgi.p|Rhoto_IFO0880_4|8607
+rt0245	8613		YJL060W	matched	gene_245	scaffold_1	597112	598781	-	jgi.p|Rhoto_IFO0880_4|8613
+rt0250	8618		YLL057C	matched	gene_250	scaffold_1	607313	608781	+	jgi.p|Rhoto_IFO0880_4|8618
+rt0265	8633	URK1	YNR012W	matched	gene_265	scaffold_1	637393	639829	+	jgi.p|Rhoto_IFO0880_4|8633
+rt0267	8635			matched	gene_267	scaffold_1	640769	642445	-	jgi.p|Rhoto_IFO0880_4|8635
+rt0271	8639	ACC1,HFA1	YNR016C,YMR207C	matched	gene_271	scaffold_1	646250	653931	-	jgi.p|Rhoto_IFO0880_4|8639
+rt0283	8651	THR1	YHR025W	matched	gene_283	scaffold_1	673914	675244	-	jgi.p|Rhoto_IFO0880_4|8651
+rt0298	8666		YNL202W	matched	gene_298	scaffold_1	705560	707244	+	jgi.p|Rhoto_IFO0880_4|8666
+rt0302	8670	FAS1	YKL182W	matched	gene_302	scaffold_1	717137	721125	-	jgi.p|Rhoto_IFO0880_4|8670
+rt0303	8671	ERG24	YNL280C	matched	gene_303	scaffold_1	721843	723815	-	jgi.p|Rhoto_IFO0880_4|8671
+rt0309	8677	HEM1	YDR232W	matched	gene_309	scaffold_1	732179	734206	+	jgi.p|Rhoto_IFO0880_4|8677
+rt0310	8678	ERG10	YPL028W	matched	gene_310	scaffold_1	734336	736325	+	jgi.p|Rhoto_IFO0880_4|8678
+rt0324	8692	UGA2	YBR006W	matched	gene_324	scaffold_1	767858	770027	+	jgi.p|Rhoto_IFO0880_4|8692
+rt0331	8699	NUKM_rt		matched	gene_331	scaffold_1	786269	787745	+	jgi.p|Rhoto_IFO0880_4|8699
+rt0334	8702	ERG8	YMR220W	matched	gene_334	scaffold_1	791953	794144	+	jgi.p|Rhoto_IFO0880_4|8702
+rt0339	8707	HIS3	YOR202W	matched	gene_339	scaffold_1	798257	799702	-	jgi.p|Rhoto_IFO0880_4|8707
+rt0341	8709	MET14	YKL001C	matched	gene_341	scaffold_1	801326	802147	+	jgi.p|Rhoto_IFO0880_4|8709
+rt0344	8712	VPS34	YLR240W	matched	gene_344	scaffold_1	804255	807496	+	jgi.p|Rhoto_IFO0880_4|8712
+rt0353	8721	COX11	YPL132W	matched	gene_353	scaffold_1	825969	827371	-	jgi.p|Rhoto_IFO0880_4|8721
+rt0357	8725	BNA5	YLR231C	matched	gene_357	scaffold_1	833814	835903	-	jgi.p|Rhoto_IFO0880_4|8725
+rt0376	8744	MET5	YJR137C	matched	gene_376	scaffold_1	872007	876851	+	jgi.p|Rhoto_IFO0880_4|8744
+rt0389	8757			matched	gene_389	scaffold_1	906518	910896	-	jgi.p|Rhoto_IFO0880_4|8757
+rt0390	8758	ERG12	YMR208W	matched	gene_390	scaffold_1	910913	912334	-	jgi.p|Rhoto_IFO0880_4|8758
+rt0391	8759	STR3	YGL184C	matched	gene_391	scaffold_1	912390	914312	-	jgi.p|Rhoto_IFO0880_4|8759
+rt0398	8766	AVT6	YER119C	matched	gene_398	scaffold_1	925858	928194	+	jgi.p|Rhoto_IFO0880_4|8766
+rt0400	8768	PMT1	YDL095W	matched	gene_400	scaffold_1	930496	933710	+	jgi.p|Rhoto_IFO0880_4|8768
+rt0409	8777	FAS2,FAS1	YPL231W,YKL182W	matched	gene_409	scaffold_1	950698	960325	-	jgi.p|Rhoto_IFO0880_4|8777
+rt0413	8781	ERG3	YLR056W	matched	gene_413	scaffold_1	965870	967292	+	jgi.p|Rhoto_IFO0880_4|8781
+rt0422	8790	GRX3,GRX4	YDR098C,YER174C	matched	gene_422	scaffold_1	984477	985817	+	jgi.p|Rhoto_IFO0880_4|8790
+rt0434	8802	CYC7	YEL039C	matched	gene_434	scaffold_1	1006542	1007801	-	jgi.p|Rhoto_IFO0880_4|8802
+rt0449	8817	NESM_rt		matched	gene_449	scaffold_1	1047119	1047585	-	jgi.p|Rhoto_IFO0880_4|8817
+rt0451	8819	AGX1	YFL030W	matched	gene_451	scaffold_1	1050947	1052587	+	jgi.p|Rhoto_IFO0880_4|8819
+rt0467	8835	ERG26	YGL001C	matched	gene_467	scaffold_1	1084607	1086342	+	jgi.p|Rhoto_IFO0880_4|8835
+rt0477	8845			matched	gene_477	scaffold_1	1108553	1110470	-	jgi.p|Rhoto_IFO0880_4|8845
+rt0491	8859	PFK2	YMR205C	matched	gene_491	scaffold_1	1165998	1167980	-	jgi.p|Rhoto_IFO0880_4|8859
+rt0495	8863	PFK3_rt		matched	gene_495	scaffold_1	1173986	1177426	-	jgi.p|Rhoto_IFO0880_4|8863
+rt0499	8867	PFK4_rt	YGR240C	matched	gene_499	scaffold_1	1185314	1188631	-	jgi.p|Rhoto_IFO0880_4|8867
+rt0510	8878	CAB2	YIL083C	matched	gene_510	scaffold_1	1214457	1216129	-	jgi.p|Rhoto_IFO0880_4|8878
+rt0517	8885	POTm_rt 		matched	gene_517	scaffold_1	1229501	1231364	-	jgi.p|Rhoto_IFO0880_4|8885
+rt0518	8886	MCH1	YDL054C	matched	gene_518	scaffold_1	1231693	1233306	-	jgi.p|Rhoto_IFO0880_4|8886
+rt0521	8889	PIC2	YER053C	matched	gene_521	scaffold_1	1236642	1238815	-	jgi.p|Rhoto_IFO0880_4|8889
+rt0532	8900	COQ1	YBR003W	matched	gene_532	scaffold_1	1266447	1268420	-	jgi.p|Rhoto_IFO0880_4|8900
+rt0537	8905		YIR036C	matched	gene_537	scaffold_1	1274632	1275903	-	jgi.p|Rhoto_IFO0880_4|8905
+rt0540	8908		YBR023C	matched	gene_540	scaffold_1	1279854	1286363	+	jgi.p|Rhoto_IFO0880_4|8908
+rt0544	8912	SEC59	YMR013C	matched	gene_544	scaffold_1	1291246	1294493	-	jgi.p|Rhoto_IFO0880_4|8912
+rt0548	8916	LEU5	YHR002W	matched	gene_548	scaffold_1	1304321	1305986	-	jgi.p|Rhoto_IFO0880_4|8916
+rt0553	8921	TRX3,TRX1	YCR083W,YLR043C	matched	gene_553	scaffold_1	1318121	1318759	-	jgi.p|Rhoto_IFO0880_4|8921
+rt0563	8931	GPI11	YDR302W	matched	gene_563	scaffold_1	1349662	1350985	+	jgi.p|Rhoto_IFO0880_4|8931
+rt0564	8932	MNS1	YJR131W	matched	gene_564	scaffold_1	1350932	1353617	-	jgi.p|Rhoto_IFO0880_4|8932
+rt0568	8936	AAT2	YLR027C	matched	gene_568	scaffold_1	1359492	1361955	-	jgi.p|Rhoto_IFO0880_4|8936
+rt0575	8943		YKL067W	matched	gene_575	scaffold_1	1378523	1379548	+	jgi.p|Rhoto_IFO0880_4|8943
+rt0594	8962	DIP5	YPL265W	matched	gene_594	scaffold_1	1425632	1428847	+	jgi.p|Rhoto_IFO0880_4|8962
+rt0595	8963	LCAD_rt		matched	gene_595	scaffold_1	1429134	1431703	+	jgi.p|Rhoto_IFO0880_4|8963
+rt0601	8969	GAL10	YBR019C	matched	gene_601	scaffold_1	1445661	1447874	+	jgi.p|Rhoto_IFO0880_4|8969
+rt0602	8970	YND1	YER005W	matched	gene_602	scaffold_1	1447803	1451272	-	jgi.p|Rhoto_IFO0880_4|8970
+rt0604	8972	NDE1	YMR145C	matched	gene_604	scaffold_1	1452523	1454931	-	jgi.p|Rhoto_IFO0880_4|8972
+rt0607	8975		YBR006W	matched	gene_607	scaffold_1	1458260	1461138	-	jgi.p|Rhoto_IFO0880_4|8975
+rt0620	8988		YNL202W	matched	gene_620	scaffold_1	1489159	1490851	+	jgi.p|Rhoto_IFO0880_4|8988
+rt0632	9000	ATG15	YCR068W	matched	gene_632	scaffold_1	1516268	1517647	+	jgi.p|Rhoto_IFO0880_4|9000
+rt0641	9009	VPS15	YBR097W	matched	gene_641	scaffold_1	1538374	1544463	+	jgi.p|Rhoto_IFO0880_4|9009
+rt0643	9011	OAC1	YKL120W	matched	gene_643	scaffold_1	1546203	1548129	-	jgi.p|Rhoto_IFO0880_4|9011
+rt0646	9014		YPR192W	matched	gene_646	scaffold_1	1552967	1555102	+	jgi.p|Rhoto_IFO0880_4|9014
+rt0669	9037	ENO1	YGR254W	matched	gene_669	scaffold_1	1610985	1614295	+	jgi.p|Rhoto_IFO0880_4|9037
+rt0671	9039	ALG9	YNL219C	matched	gene_671	scaffold_1	1618473	1620853	+	jgi.p|Rhoto_IFO0880_4|9039
+rt0682	9050	GUD1	YDL238C	matched	gene_682	scaffold_1	1636220	1638640	-	jgi.p|Rhoto_IFO0880_4|9050
+rt0683	9051		YGR170W	matched	gene_683	scaffold_1	1638697	1640473	-	jgi.p|Rhoto_IFO0880_4|9051
+rt0697	9065	POTx3_rt		matched	gene_697	scaffold_1	1665392	1667527	-	jgi.p|Rhoto_IFO0880_4|9065
+rt0711	9079	QRI1	YDL103C	matched	gene_711	scaffold_1	1700267	1702158	+	jgi.p|Rhoto_IFO0880_4|9079
+rt0712	9080	ATP20	YPR020W	matched	gene_712	scaffold_1	1702249	1703188	-	jgi.p|Rhoto_IFO0880_4|9080
+rt0716	9084	HIS7	YBR248C	matched	gene_716	scaffold_1	1709693	1712196	-	jgi.p|Rhoto_IFO0880_4|9084
+rt0717	9085	SER33,SER3	YIL074C,YER081W	matched	gene_717	scaffold_1	1712198	1714195	-	jgi.p|Rhoto_IFO0880_4|9085
+rt0720	9088	CPT1	YNL130C	matched	gene_720	scaffold_1	1718861	1720406	+	jgi.p|Rhoto_IFO0880_4|9088
+rt0733	9101	ADH4	YGL256W	matched	gene_733	scaffold_1	1748767	1750641	+	jgi.p|Rhoto_IFO0880_4|9101
+rt0734	9102	ITR1	YDR497C	matched	gene_734	scaffold_1	1750869	1753209	-	jgi.p|Rhoto_IFO0880_4|9102
+rt0736	9104		YIR035C	matched	gene_736	scaffold_1	1755244	1756596	-	jgi.p|Rhoto_IFO0880_4|9104
+rt0738	9106			matched	gene_738	scaffold_1	1757999	1760705	-	jgi.p|Rhoto_IFO0880_4|9106
+rt0745	9113		YML054C	matched	gene_745	scaffold_1	1780451	1782779	-	jgi.p|Rhoto_IFO0880_4|9113
+rt0757	9125	DCD1	YHR144C	matched	gene_757	scaffold_1	1804262	1807266	+	jgi.p|Rhoto_IFO0880_4|9125
+rt0767	9135	IMA1,IMA2	YGR287C,YOL157C	matched	gene_767	scaffold_1	1828891	1831051	-	jgi.p|Rhoto_IFO0880_4|9135
+rt0769	9137	MAL11	YGR289C	matched	gene_769	scaffold_1	1832128	1834944	+	jgi.p|Rhoto_IFO0880_4|9137
+rt0777	9145	YBT2_rt		matched	gene_777	scaffold_1	1845505	1850431	+	jgi.p|Rhoto_IFO0880_4|9145
+rt0797	9165	COX4	YGL187C	matched	gene_797	scaffold_1	1897462	1898754	+	jgi.p|Rhoto_IFO0880_4|9165
+rt0799	9167	DED81	YHR019C	matched	gene_799	scaffold_1	1901722	1903948	-	jgi.p|Rhoto_IFO0880_4|9167
+rt0808	9176	ILV5	YLR355C	matched	gene_808	scaffold_1	1921061	1923091	+	jgi.p|Rhoto_IFO0880_4|9176
+rt0812	9180		YHL021C	matched	gene_812	scaffold_1	1932378	1934447	-	jgi.p|Rhoto_IFO0880_4|9180
+rt0820	9188	DIT2	YDR402C	matched	gene_820	scaffold_1	1958610	1960839	-	jgi.p|Rhoto_IFO0880_4|9188
+rt0830	9198	CYT1	YOR065W	matched	gene_830	scaffold_1	1988876	1990673	+	jgi.p|Rhoto_IFO0880_4|9198
+rt0842	9210	VMA5	YKL080W	matched	gene_842	scaffold_1	2016868	2019003	+	jgi.p|Rhoto_IFO0880_4|9210
+rt0848	9216		YIL167W	matched	gene_848	scaffold_1	2033018	2034453	+	jgi.p|Rhoto_IFO0880_4|9216
+rt0852	9220	ADE1	YAR015W	matched	gene_852	scaffold_1	2042732	2043876	-	jgi.p|Rhoto_IFO0880_4|9220
+rt0854	9222	GLY1	YEL046C	matched	gene_854	scaffold_1	2045445	2046969	-	jgi.p|Rhoto_IFO0880_4|9222
+rt0872	9240	ERG7	YHR072W	matched	gene_872	scaffold_1	2080742	2084001	+	jgi.p|Rhoto_IFO0880_4|9240
+rt0873	9241	SEC53	YFL045C	matched	gene_873	scaffold_1	2084014	2085962	+	jgi.p|Rhoto_IFO0880_4|9241
+rt0876	9244	MET13	YGL125W	matched	gene_876	scaffold_1	2089626	2091862	-	jgi.p|Rhoto_IFO0880_4|9244
+rt0882	9250	GRX5	YPL059W	matched	gene_882	scaffold_1	2105731	2106642	+	jgi.p|Rhoto_IFO0880_4|9250
+rt0894	9262	TRP5	YGL026C	matched	gene_894	scaffold_1	2135144	2138242	+	jgi.p|Rhoto_IFO0880_4|9262
+rt0899	9267	BNA4	YBL098W	matched	gene_899	scaffold_1	2144764	2146938	+	jgi.p|Rhoto_IFO0880_4|9267
+rt0906	9274		YIL125W	matched	gene_906	scaffold_1	2166702	2170290	-	jgi.p|Rhoto_IFO0880_4|9274
+rt0910	9278	RIB4	YOL143C	matched	gene_910	scaffold_1	2176706	2177850	+	jgi.p|Rhoto_IFO0880_4|9278
+rt0915	9283	QNS1	YHR074W	matched	gene_915	scaffold_1	2183763	2186967	+	jgi.p|Rhoto_IFO0880_4|9283
+rt0930	9298	FMN1	YDR236C	matched	gene_930	scaffold_10	267	1818	-	jgi.p|Rhoto_IFO0880_4|9298
+rt0932	9300	TPI1	YDR050C	matched	gene_932	scaffold_10	6530	8158	-	jgi.p|Rhoto_IFO0880_4|9300
+rt0947	9315		YML042W	matched	gene_947	scaffold_10	38851	41671	-	jgi.p|Rhoto_IFO0880_4|9315
+rt0958	9326	DUR1,2	YBR208C	matched	gene_958	scaffold_10	68015	73092	+	jgi.p|Rhoto_IFO0880_4|9326
+rt0963	9331	CRC1	YOR100C	matched	gene_963	scaffold_10	83961	86301	-	jgi.p|Rhoto_IFO0880_4|9331
+rt0986	9354	CTT1	YGR088W	matched	gene_986	scaffold_10	136109	139806	+	jgi.p|Rhoto_IFO0880_4|9354
+rt0996	9364	FET3	YMR058W	matched	gene_996	scaffold_10	160402	163875	-	jgi.p|Rhoto_IFO0880_4|9364
+rt1009	9377	ARG5,6	YER069W	matched	gene_1009	scaffold_10	194089	197591	+	jgi.p|Rhoto_IFO0880_4|9377
+rt1057	9425	LCB2	YDR062W	matched	gene_1057	scaffold_10	295775	298601	+	jgi.p|Rhoto_IFO0880_4|9425
+rt1060	9428	DNF1,DRS2	YER166W,YAL026C	matched	gene_1060	scaffold_10	301635	307856	-	jgi.p|Rhoto_IFO0880_4|9428
+rt1066	9434		YMR250W	matched	gene_1066	scaffold_10	320003	322252	-	jgi.p|Rhoto_IFO0880_4|9434
+rt1067	9435	GAD1	YMR250W	matched	gene_1067	scaffold_10	323098	325825	-	jgi.p|Rhoto_IFO0880_4|9435
+rt1089	9457	MLS1,DAL7	YNL117W,YIR031C	matched	gene_1089	scaffold_10	381466	384115	+	jgi.p|Rhoto_IFO0880_4|9457
+rt1127	9495	LYS2	YBR115C	matched	gene_1127	scaffold_10	466383	471263	+	jgi.p|Rhoto_IFO0880_4|9495
+rt1131	9499	CYS3	YAL012W	matched	gene_1131	scaffold_10	480836	482753	-	jgi.p|Rhoto_IFO0880_4|9499
+rt1145	9513	PAA1	YDR071C	matched	gene_1145	scaffold_10	512517	513961	-	jgi.p|Rhoto_IFO0880_4|9513
+rt1147	9515	SER33	YIL074C	matched	gene_1147	scaffold_10	515771	517314	-	jgi.p|Rhoto_IFO0880_4|9515
+rt1153	9521	CST26	YBR042C	matched	gene_1153	scaffold_10	524499	526175	-	jgi.p|Rhoto_IFO0880_4|9521
+rt1163	9531			matched	gene_1163	scaffold_10	548999	552096	+	jgi.p|Rhoto_IFO0880_4|9531
+rt1168	9536		YKL215C	matched	gene_1168	scaffold_10	560830	563177	-	jgi.p|Rhoto_IFO0880_4|9536
+rt1169	9537		YKL215C	matched	gene_1169	scaffold_10	563221	566148	+	jgi.p|Rhoto_IFO0880_4|9537
+rt1203	9571			matched	gene_1203	scaffold_10	641657	643946	+	jgi.p|Rhoto_IFO0880_4|9571
+rt1206	9574	HMG2	YLR450W	matched	gene_1206	scaffold_10	646514	651293	+	jgi.p|Rhoto_IFO0880_4|9574
+rt1221	9589	PGI1	YBR196C	matched	gene_1221	scaffold_10	679829	682242	+	jgi.p|Rhoto_IFO0880_4|9589
+rt1228	9596	GSY1	YFR015C	matched	gene_1228	scaffold_10	699520	703234	+	jgi.p|Rhoto_IFO0880_4|9596
+rt1254	9622	VMA4	YOR332W	matched	gene_1254	scaffold_10	761130	762354	+	jgi.p|Rhoto_IFO0880_4|9622
+rt1267	9635	ALT1,ALT2	YLR089C,YDR111C	matched	gene_1267	scaffold_10	793138	795041	+	jgi.p|Rhoto_IFO0880_4|9635
+rt1269	9637	PXA1	YPL147W	matched	gene_1269	scaffold_10	796424	800199	-	jgi.p|Rhoto_IFO0880_4|9637
+rt1271	9639			matched	gene_1271	scaffold_10	803007	806888	+	jgi.p|Rhoto_IFO0880_4|9639
+rt1276	9644	YJL068C	YJL068C	matched	gene_1276	scaffold_10	815816	817642	+	jgi.p|Rhoto_IFO0880_4|9644
+rt1296	9664	SCS7	YMR272C	matched	gene_1296	scaffold_10	856418	857945	-	jgi.p|Rhoto_IFO0880_4|9664
+rt1299	9667	SHM2	YLR058C	matched	gene_1299	scaffold_10	860509	862713	-	jgi.p|Rhoto_IFO0880_4|9667
+rt1320	9688	TRR1	YDR353W	matched	gene_1320	scaffold_10	921123	924007	-	jgi.p|Rhoto_IFO0880_4|9688
+rt1321	9689		YJR016C	matched	gene_1321	scaffold_10	924621	927018	+	jgi.p|Rhoto_IFO0880_4|9689
+rt1326	9694	COX18	YGR062C	matched	gene_1326	scaffold_11	191	2158	-	jgi.p|Rhoto_IFO0880_4|9694
+rt1332	9700	POX1	YGL205W	matched	gene_1332	scaffold_11	15696	19491	-	jgi.p|Rhoto_IFO0880_4|9700
+rt1336	9704	ARO7	YPR060C	matched	gene_1336	scaffold_11	27433	28983	-	jgi.p|Rhoto_IFO0880_4|9704
+rt1337	9705	MAS1	YLR163C	matched	gene_1337	scaffold_11	28984	31275	+	jgi.p|Rhoto_IFO0880_4|9705
+rt1340	9708		YDL238C	matched	gene_1340	scaffold_11	34213	36478	-	jgi.p|Rhoto_IFO0880_4|9708
+rt1343	9711	CHS2	YBR038W	matched	gene_1343	scaffold_11	40643	45176	-	jgi.p|Rhoto_IFO0880_4|9711
+rt1358	9726		YOR142W	matched	gene_1358	scaffold_11	80345	84761	-	jgi.p|Rhoto_IFO0880_4|9726
+rt1360	9728	YJU3	YKL094W	matched	gene_1360	scaffold_11	88622	90157	+	jgi.p|Rhoto_IFO0880_4|9728
+rt1362	9730	OLE1	YGL055W	matched	gene_1362	scaffold_11	92515	94818	+	jgi.p|Rhoto_IFO0880_4|9730
+rt1363	9731	OAR2_rt		matched	gene_1363	scaffold_11	97886	99864	+	jgi.p|Rhoto_IFO0880_4|9731
+rt1374	9742	THR4	YCR053W	matched	gene_1374	scaffold_11	121119	123367	+	jgi.p|Rhoto_IFO0880_4|9742
+rt1375	9743	HXT13,HXT10	YEL069C,YFL011W	matched	gene_1375	scaffold_11	123529	126891	+	jgi.p|Rhoto_IFO0880_4|9743
+rt1378	9746	TGL5	YOR081C	matched	gene_1378	scaffold_11	130300	134179	+	jgi.p|Rhoto_IFO0880_4|9746
+rt1380	9748	VMA3	YEL027W	matched	gene_1380	scaffold_11	136621	138195	-	jgi.p|Rhoto_IFO0880_4|9748
+rt1384	9752		YDR483W	matched	gene_1384	scaffold_11	143801	145438	-	jgi.p|Rhoto_IFO0880_4|9752
+rt1388	9756		YBR038W	matched	gene_1388	scaffold_11	150149	154291	-	jgi.p|Rhoto_IFO0880_4|9756
+rt1395	9763	KCS1	YDR017C	matched	gene_1395	scaffold_11	166519	170946	-	jgi.p|Rhoto_IFO0880_4|9763
+rt1397	9765	GCD11	YER025W	matched	gene_1397	scaffold_11	173565	176333	-	jgi.p|Rhoto_IFO0880_4|9765
+rt1406	9774			matched	gene_1406	scaffold_11	195622	197457	+	jgi.p|Rhoto_IFO0880_4|9774
+rt1414	9782	PIK1	YNL267W	matched	gene_1414	scaffold_11	215126	219858	-	jgi.p|Rhoto_IFO0880_4|9782
+rt1432	9800	ILV6	YCL009C	matched	gene_1432	scaffold_11	267327	269106	-	jgi.p|Rhoto_IFO0880_4|9800
+rt1437	9805	GDA1	YEL042W	matched	gene_1437	scaffold_11	277575	279045	-	jgi.p|Rhoto_IFO0880_4|9805
+rt1441	9809	NDE2	YDL085W	matched	gene_1441	scaffold_11	285581	288030	-	jgi.p|Rhoto_IFO0880_4|9809
+rt1454	9822			matched	gene_1454	scaffold_11	330144	331642	+	jgi.p|Rhoto_IFO0880_4|9822
+rt1457	9825	MET6	YER091C	matched	gene_1457	scaffold_11	336268	339519	-	jgi.p|Rhoto_IFO0880_4|9825
+rt1470	9838	ECM38	YLR299W	matched	gene_1470	scaffold_11	368201	370453	+	jgi.p|Rhoto_IFO0880_4|9838
+rt1473	9841	STL2_rt		matched	gene_1473	scaffold_11	384859	388212	-	jgi.p|Rhoto_IFO0880_4|9841
+rt1480	9848	STL1,HXT5	YDR536W,YHR096C	matched	gene_1480	scaffold_11	403503	404169	+	jgi.p|Rhoto_IFO0880_4|9848
+rt1487	9855	YNL247W	YNL247W	matched	gene_1487	scaffold_11	420051	423071	+	jgi.p|Rhoto_IFO0880_4|9855
+rt1488	9856	GDH2	YDL215C	matched	gene_1488	scaffold_11	423330	427670	-	jgi.p|Rhoto_IFO0880_4|9856
+rt1518	9886	CIR1	YGR207C	matched	gene_1518	scaffold_11	496858	498308	-	jgi.p|Rhoto_IFO0880_4|9886
+rt1519	9887	GPI12	YMR281W	matched	gene_1519	scaffold_11	498486	499593	-	jgi.p|Rhoto_IFO0880_4|9887
+rt1520	9888	HIS1	YER055C	matched	gene_1520	scaffold_11	499801	501322	+	jgi.p|Rhoto_IFO0880_4|9888
+rt1532	9900	TRP4	YDR354W	matched	gene_1532	scaffold_11	527100	528610	-	jgi.p|Rhoto_IFO0880_4|9900
+rt1537	9905	GPI14	YJR013W	matched	gene_1537	scaffold_11	537533	539184	-	jgi.p|Rhoto_IFO0880_4|9905
+rt1542	9910	GPM1	YKL152C	matched	gene_1542	scaffold_11	551395	552800	-	jgi.p|Rhoto_IFO0880_4|9910
+rt1544	9912	FAT1	YBR041W	matched	gene_1544	scaffold_11	555278	558307	+	jgi.p|Rhoto_IFO0880_4|9912
+rt1561	9929	GSH2	YOL049W	matched	gene_1561	scaffold_11	598631	600413	+	jgi.p|Rhoto_IFO0880_4|9929
+rt1567	9935		YHR201C	matched	gene_1567	scaffold_11	612753	615093	-	jgi.p|Rhoto_IFO0880_4|9935
+rt1572	9940	ATP17	YDR377W	matched	gene_1572	scaffold_11	624173	624749	+	jgi.p|Rhoto_IFO0880_4|9940
+rt1577	9945	ALG11	YNL048W	matched	gene_1577	scaffold_11	637857	639925	-	jgi.p|Rhoto_IFO0880_4|9945
+rt1591	9959	PGM2,PGM1	YMR105C,YKL127W	matched	gene_1591	scaffold_11	673313	676159	+	jgi.p|Rhoto_IFO0880_4|9959
+rt1611	9979	TSC10	YBR265W	matched	gene_1611	scaffold_11	715684	717397	+	jgi.p|Rhoto_IFO0880_4|9979
+rt1613	9981	CWH41	YGL027C	matched	gene_1613	scaffold_11	719549	722839	-	jgi.p|Rhoto_IFO0880_4|9981
+rt1622	9990	ARD1		matched	gene_1622	scaffold_11	743466	745865	-	jgi.p|Rhoto_IFO0880_4|9990
+rt1627	9995	SDT1	YGL224C	matched	gene_1627	scaffold_11	751603	753039	-	jgi.p|Rhoto_IFO0880_4|9995
+rt1632	10000	ZWF1	YNL241C	matched	gene_1632	scaffold_11	759695	761804	+	jgi.p|Rhoto_IFO0880_4|10000
+rt1634	10002		YGR263C	matched	gene_1634	scaffold_11	764277	766231	+	jgi.p|Rhoto_IFO0880_4|10002
+rt1639	10007	KGD1	YIL125W	matched	gene_1639	scaffold_11	779248	783085	-	jgi.p|Rhoto_IFO0880_4|10007
+rt1642	10010	NUML_rt		matched	gene_1642	scaffold_11	788725	790046	+	jgi.p|Rhoto_IFO0880_4|10010
+rt1644	10012			matched	gene_1644	scaffold_11	792797	794915	+	jgi.p|Rhoto_IFO0880_4|10012
+rt1648	10016		YBR034C	matched	gene_1648	scaffold_11	802273	804440	+	jgi.p|Rhoto_IFO0880_4|10016
+rt1661	10029		YMR318C	matched	gene_1661	scaffold_11	834382	835630	-	jgi.p|Rhoto_IFO0880_4|10029
+rt1670	10038	TDA10	YGR205W	matched	gene_1670	scaffold_11	851186	852951	-	jgi.p|Rhoto_IFO0880_4|10038
+rt1672	10040	LPD1	YFL018C	matched	gene_1672	scaffold_11	855353	858016	+	jgi.p|Rhoto_IFO0880_4|10040
+rt1675	10043	ASP3-4,ASP3-1	YLR160C,YLR155C	matched	gene_1675	scaffold_11	862825	864885	+	jgi.p|Rhoto_IFO0880_4|10043
+rt1689	10057	CAN1,DIP5	YEL063C,YPL265W	matched	gene_1689	scaffold_11	897015	900119	-	jgi.p|Rhoto_IFO0880_4|10057
+rt1701	10069	AIM45	YPR004C	matched	gene_1701	scaffold_11	928461	930417	-	jgi.p|Rhoto_IFO0880_4|10069
+rt1711	10079	YDR341C	YDR341C	matched	gene_1711	scaffold_12	9070	11520	-	jgi.p|Rhoto_IFO0880_4|10079
+rt1727	10095	ALG2	YGL065C	matched	gene_1727	scaffold_12	53038	55553	-	jgi.p|Rhoto_IFO0880_4|10095
+rt1736	10104			matched	gene_1736	scaffold_12	78075	80787	-	jgi.p|Rhoto_IFO0880_4|10104
+rt1745	10113	ERG2	YMR202W	matched	gene_1745	scaffold_12	102817	103817	+	jgi.p|Rhoto_IFO0880_4|10113
+rt1768	10136	INO1	YJL153C	matched	gene_1768	scaffold_12	156346	158351	-	jgi.p|Rhoto_IFO0880_4|10136
+rt1772	10140			matched	gene_1772	scaffold_12	168857	170832	-	jgi.p|Rhoto_IFO0880_4|10140
+rt1776	10144	CDC60	YPL160W	matched	gene_1776	scaffold_12	177212	181448	-	jgi.p|Rhoto_IFO0880_4|10144
+rt1779	10147			matched	gene_1779	scaffold_12	184945	187514	-	jgi.p|Rhoto_IFO0880_4|10147
+rt1784	10152		YJL060W	matched	gene_1784	scaffold_12	201521	204096	+	jgi.p|Rhoto_IFO0880_4|10152
+rt1788	10156	DGK1	YOR311C	matched	gene_1788	scaffold_12	208812	210743	+	jgi.p|Rhoto_IFO0880_4|10156
+rt1802	10170	ROT2	YBR229C	matched	gene_1802	scaffold_12	232564	238231	-	jgi.p|Rhoto_IFO0880_4|10170
+rt1805	10173	TAL1	YLR354C	matched	gene_1805	scaffold_12	244188	245888	-	jgi.p|Rhoto_IFO0880_4|10173
+rt1814	10182	YEF1	YEL041W	matched	gene_1814	scaffold_12	274739	278806	+	jgi.p|Rhoto_IFO0880_4|10182
+rt1816	10184	JEN1	YKL217W	matched	gene_1816	scaffold_12	282501	284889	+	jgi.p|Rhoto_IFO0880_4|10184
+rt1830	10198	DYS1	YHR068W	matched	gene_1830	scaffold_12	317070	318772	+	jgi.p|Rhoto_IFO0880_4|10198
+rt1837	10205	GCV2	YMR189W	matched	gene_1837	scaffold_12	331645	336181	+	jgi.p|Rhoto_IFO0880_4|10205
+rt1838	10206	HIS2	YFR025C	matched	gene_1838	scaffold_12	336356	337681	+	jgi.p|Rhoto_IFO0880_4|10206
+rt1844	10212	YMR226C	YMR226C	matched	gene_1844	scaffold_12	353846	355536	-	jgi.p|Rhoto_IFO0880_4|10212
+rt1845	10213	COQ5	YML110C	matched	gene_1845	scaffold_12	355571	356954	+	jgi.p|Rhoto_IFO0880_4|10213
+rt1850	10218	CIR2	YOR356W	matched	gene_1850	scaffold_12	367829	371084	-	jgi.p|Rhoto_IFO0880_4|10218
+rt1852	10220	LYS5	YGL154C	matched	gene_1852	scaffold_12	376277	377670	-	jgi.p|Rhoto_IFO0880_4|10220
+rt1858	10226	JLP1	YLL057C	matched	gene_1858	scaffold_12	386966	388755	+	jgi.p|Rhoto_IFO0880_4|10226
+rt1860	10228	COX15	YER141W	matched	gene_1860	scaffold_12	391234	393389	-	jgi.p|Rhoto_IFO0880_4|10228
+rt1878	10246	SES1	YDR023W	matched	gene_1878	scaffold_12	420730	422962	-	jgi.p|Rhoto_IFO0880_4|10246
+rt1883	10251			matched	gene_1883	scaffold_12	430168	431962	-	jgi.p|Rhoto_IFO0880_4|10251
+rt1893	10261			matched	gene_1893	scaffold_12	448546	450489	+	jgi.p|Rhoto_IFO0880_4|10261
+rt1896	10264	HXK3_rt		matched	gene_1896	scaffold_12	456052	458137	+	jgi.p|Rhoto_IFO0880_4|10264
+rt1908	10276	AMD2	YDR242W	matched	gene_1908	scaffold_12	490535	492598	-	jgi.p|Rhoto_IFO0880_4|10276
+rt1924	10292	NPT1	YOR209C	matched	gene_1924	scaffold_12	521143	523537	+	jgi.p|Rhoto_IFO0880_4|10292
+rt1925	10293	ECI1	YLR284C	matched	gene_1925	scaffold_12	523662	525143	-	jgi.p|Rhoto_IFO0880_4|10293
+rt1935	10303	LCB1	YMR296C	matched	gene_1935	scaffold_12	548678	550878	+	jgi.p|Rhoto_IFO0880_4|10303
+rt1936	10304	DIT2,ERG5	YDR402C,YMR015C	matched	gene_1936	scaffold_12	551220	553834	-	jgi.p|Rhoto_IFO0880_4|10304
+rt1939	10307		YNR055C	matched	gene_1939	scaffold_12	558483	560826	-	jgi.p|Rhoto_IFO0880_4|10307
+rt1948	10316	PHO84	YML123C	matched	gene_1948	scaffold_12	580409	582858	+	jgi.p|Rhoto_IFO0880_4|10316
+rt1949	10317	VBA1	YMR088C	matched	gene_1949	scaffold_12	583311	585720	-	jgi.p|Rhoto_IFO0880_4|10317
+rt1962	10330	HOM2	YDR158W	matched	gene_1962	scaffold_12	617529	619157	-	jgi.p|Rhoto_IFO0880_4|10330
+rt1963	10331	BNA6	YFR047C	matched	gene_1963	scaffold_12	619223	620816	-	jgi.p|Rhoto_IFO0880_4|10331
+rt1964	10332	FOL2	YGR267C	matched	gene_1964	scaffold_12	621166	622157	-	jgi.p|Rhoto_IFO0880_4|10332
+rt1965	10333	SET1	YHR119W	matched	gene_1965	scaffold_12	622721	626978	-	jgi.p|Rhoto_IFO0880_4|10333
+rt1970	10338			matched	gene_1970	scaffold_12	637925	640351	-	jgi.p|Rhoto_IFO0880_4|10338
+rt1973	10341	VIP1	YLR410W	matched	gene_1973	scaffold_12	645939	650088	+	jgi.p|Rhoto_IFO0880_4|10341
+rt1987	10355		YNR055C	matched	gene_1987	scaffold_12	676709	679374	+	jgi.p|Rhoto_IFO0880_4|10355
+rt1991	10359	FUI1	YBL042C	matched	gene_1991	scaffold_12	687558	690393	+	jgi.p|Rhoto_IFO0880_4|10359
+rt2006	10374	MET10	YFR030W	matched	gene_2006	scaffold_12	724216	728973	+	jgi.p|Rhoto_IFO0880_4|10374
+rt2023	10391	LCB5	YLR260W	matched	gene_2023	scaffold_12	767575	770006	-	jgi.p|Rhoto_IFO0880_4|10391
+rt2040	10408	ACAD11_rt		matched	gene_2040	scaffold_12	811167	813780	-	jgi.p|Rhoto_IFO0880_4|10408
+rt2053	10421		YER073W	matched	gene_2053	scaffold_12	842019	844467	+	jgi.p|Rhoto_IFO0880_4|10421
+rt2059	10427	SLC1	YDL052C	matched	gene_2059	scaffold_12	853881	854956	-	jgi.p|Rhoto_IFO0880_4|10427
+rt2060	10428	LYS12	YIL094C	matched	gene_2060	scaffold_12	855791	857665	-	jgi.p|Rhoto_IFO0880_4|10428
+rt2062	10430	NMA1,NMA2	YLR328W,YGR010W	matched	gene_2062	scaffold_12	859769	861650	-	jgi.p|Rhoto_IFO0880_4|10430
+rt2087	10455	FET4	YMR319C	matched	gene_2087	scaffold_13	41484	43178	+	jgi.p|Rhoto_IFO0880_4|10455
+rt2092	10460	FOL3	YMR113W	matched	gene_2092	scaffold_13	52254	54292	+	jgi.p|Rhoto_IFO0880_4|10460
+rt2093	10461	KTR1	YOR099W	matched	gene_2093	scaffold_13	54291	56718	+	jgi.p|Rhoto_IFO0880_4|10461
+rt2101	10469	NHX1	YDR456W	matched	gene_2101	scaffold_13	73037	76672	+	jgi.p|Rhoto_IFO0880_4|10469
+rt2107	10475	PAN6	YIL145C	matched	gene_2107	scaffold_13	93726	95489	+	jgi.p|Rhoto_IFO0880_4|10475
+rt2116	10484	PGU1	YJR153W	matched	gene_2116	scaffold_13	110471	111882	+	jgi.p|Rhoto_IFO0880_4|10484
+rt2122	10490		YML086C	matched	gene_2122	scaffold_13	124506	126965	+	jgi.p|Rhoto_IFO0880_4|10490
+rt2136	10504		YGR170W	matched	gene_2136	scaffold_13	153030	154707	+	jgi.p|Rhoto_IFO0880_4|10504
+rt2146	10514	CTP1	YBR291C	matched	gene_2146	scaffold_13	185762	187254	-	jgi.p|Rhoto_IFO0880_4|10514
+rt2147	10515	HEM4	YOR278W	matched	gene_2147	scaffold_13	187353	188300	+	jgi.p|Rhoto_IFO0880_4|10515
+rt2172	10540	PCT1	YGR202C	matched	gene_2172	scaffold_13	249604	252159	-	jgi.p|Rhoto_IFO0880_4|10540
+rt2173	10541	NB4M_rt		matched	gene_2173	scaffold_13	252585	253624	+	jgi.p|Rhoto_IFO0880_4|10541
+rt2181	10549		YJL168C	matched	gene_2181	scaffold_13	278274	281386	+	jgi.p|Rhoto_IFO0880_4|10549
+rt2183	10551	OAR1_rt		matched	gene_2183	scaffold_13	284423	286019	-	jgi.p|Rhoto_IFO0880_4|10551
+rt2190	10558	OAR3_rt		matched	gene_2190	scaffold_13	301081	303291	+	jgi.p|Rhoto_IFO0880_4|10558
+rt2202	10570			matched	gene_2202	scaffold_13	341395	343073	-	jgi.p|Rhoto_IFO0880_4|10570
+rt2204	10572			matched	gene_2204	scaffold_13	347755	349014	+	jgi.p|Rhoto_IFO0880_4|10572
+rt2220	10588	HRP1	YOL123W	matched	gene_2220	scaffold_13	388311	391065	+	jgi.p|Rhoto_IFO0880_4|10588
+rt2224	10592	GND2,GND1	YGR256W,YHR183W	matched	gene_2224	scaffold_13	400452	403367	-	jgi.p|Rhoto_IFO0880_4|10592
+rt2234	10602	ARO4	YBR249C	matched	gene_2234	scaffold_13	427932	430219	-	jgi.p|Rhoto_IFO0880_4|10602
+rt2239	10607	crtB_rt		matched	gene_2239	scaffold_13	438330	439601	+	jgi.p|Rhoto_IFO0880_4|10607
+rt2245	10613	TDH1	YJL052W	matched	gene_2245	scaffold_13	454456	456978	+	jgi.p|Rhoto_IFO0880_4|10613
+rt2246	10614	MDH2	YKL085W	matched	gene_2246	scaffold_13	456949	458914	-	jgi.p|Rhoto_IFO0880_4|10614
+rt2265	10633	COQ8	YGL119W	matched	gene_2265	scaffold_13	485924	488177	-	jgi.p|Rhoto_IFO0880_4|10633
+rt2267	10635	ODC2	YOR222W	matched	gene_2267	scaffold_13	488424	490094	+	jgi.p|Rhoto_IFO0880_4|10635
+rt2279	10647	CHO2	YGR157W	matched	gene_2279	scaffold_13	506799	510896	-	jgi.p|Rhoto_IFO0880_4|10647
+rt2297	10665	GPT2	YKR067W	matched	gene_2297	scaffold_13	552441	555348	+	jgi.p|Rhoto_IFO0880_4|10665
+rt2305	10673	MET22	YOL064C	matched	gene_2305	scaffold_13	568622	570651	-	jgi.p|Rhoto_IFO0880_4|10673
+rt2306	10674	ATP14	YLR295C	matched	gene_2306	scaffold_13	570655	571887	-	jgi.p|Rhoto_IFO0880_4|10674
+rt2309	10677	PHS1	YJL097W	matched	gene_2309	scaffold_13	575653	577108	-	jgi.p|Rhoto_IFO0880_4|10677
+rt2312	10680	PDX3	YBR035C	matched	gene_2312	scaffold_13	582916	584096	+	jgi.p|Rhoto_IFO0880_4|10680
+rt2317	10685	COX6	YHR051W	matched	gene_2317	scaffold_13	592674	594331	+	jgi.p|Rhoto_IFO0880_4|10685
+rt2336	10704	STL1	YDR536W	matched	gene_2336	scaffold_13	653967	656080	-	jgi.p|Rhoto_IFO0880_4|10704
+rt2348	10716	URA5	YML106W	matched	gene_2348	scaffold_13	681914	683152	-	jgi.p|Rhoto_IFO0880_4|10716
+rt2354	10722		YMR250W	matched	gene_2354	scaffold_13	692227	694852	+	jgi.p|Rhoto_IFO0880_4|10722
+rt2385	10753	GUS1	YGL245W	matched	gene_2385	scaffold_13	765704	769359	+	jgi.p|Rhoto_IFO0880_4|10753
+rt2393	10761			matched	gene_2393	scaffold_14	13332	14911	+	jgi.p|Rhoto_IFO0880_4|10761
+rt2404	10772			matched	gene_2404	scaffold_14	37445	40154	-	jgi.p|Rhoto_IFO0880_4|10772
+rt2416	10784			matched	gene_2416	scaffold_14	72061	74634	+	jgi.p|Rhoto_IFO0880_4|10784
+rt2418	10786			matched	gene_2418	scaffold_14	76818	79406	+	jgi.p|Rhoto_IFO0880_4|10786
+rt2434	10802	VMA9	YCL005W-A	matched	gene_2434	scaffold_14	119507	119841	-	jgi.p|Rhoto_IFO0880_4|10802
+rt2443	10811		YKR066C	matched	gene_2443	scaffold_14	143292	145598	+	jgi.p|Rhoto_IFO0880_4|10811
+rt2444	10812	NHA1	YLR138W	matched	gene_2444	scaffold_14	145671	150386	+	jgi.p|Rhoto_IFO0880_4|10812
+rt2473	10841	PCK1	YKR097W	matched	gene_2473	scaffold_14	230011	233558	-	jgi.p|Rhoto_IFO0880_4|10841
+rt2476	10844		YOR074C	matched	gene_2476	scaffold_14	240047	241638	-	jgi.p|Rhoto_IFO0880_4|10844
+rt2477	10845	CDC21	YOR074C	matched	gene_2477	scaffold_14	242038	243139	-	jgi.p|Rhoto_IFO0880_4|10845
+rt2496	10864	HXT_1_rt		matched	gene_2496	scaffold_14	287673	290863	+	jgi.p|Rhoto_IFO0880_4|10864
+rt2501	10869	RBK1	YCR036W	matched	gene_2501	scaffold_14	301720	303363	+	jgi.p|Rhoto_IFO0880_4|10869
+rt2517	10885	DIA3	YDL024C	matched	gene_2517	scaffold_14	337169	339877	-	jgi.p|Rhoto_IFO0880_4|10885
+rt2528	10896			matched	gene_2528	scaffold_14	365082	366780	+	jgi.p|Rhoto_IFO0880_4|10896
+rt2529	10897		YGR170W	matched	gene_2529	scaffold_14	366940	368677	-	jgi.p|Rhoto_IFO0880_4|10897
+rt2532	10900	GEP4	YHR100C	matched	gene_2532	scaffold_14	375571	377208	+	jgi.p|Rhoto_IFO0880_4|10900
+rt2544	10912		YNL202W	matched	gene_2544	scaffold_14	404733	406371	-	jgi.p|Rhoto_IFO0880_4|10912
+rt2557	10925		YBL098W	matched	gene_2557	scaffold_14	437565	439347	+	jgi.p|Rhoto_IFO0880_4|10925
+rt2565	10933	URE2	YNL229C	matched	gene_2565	scaffold_14	457320	458239	+	jgi.p|Rhoto_IFO0880_4|10933
+rt2566	10934	DTR1	YBR180W	matched	gene_2566	scaffold_14	458931	461054	+	jgi.p|Rhoto_IFO0880_4|10934
+rt2569	10937		YOL140W	matched	gene_2569	scaffold_14	465903	468267	+	jgi.p|Rhoto_IFO0880_4|10937
+rt2573	10941	ALG6	YOR002W	matched	gene_2573	scaffold_14	474232	477732	-	jgi.p|Rhoto_IFO0880_4|10941
+rt2574	10942			matched	gene_2574	scaffold_14	477437	478940	+	jgi.p|Rhoto_IFO0880_4|10942
+rt2577	10945			matched	gene_2577	scaffold_14	482300	483426	-	jgi.p|Rhoto_IFO0880_4|10945
+rt2578	10946		YBR220C	matched	gene_2578	scaffold_14	483514	486119	-	jgi.p|Rhoto_IFO0880_4|10946
+rt2593	10961	YIA6	YIL006W	matched	gene_2593	scaffold_14	554356	555895	+	jgi.p|Rhoto_IFO0880_4|10961
+rt2613	10981	ERG4	YGL012W	matched	gene_2613	scaffold_14	594831	597233	+	jgi.p|Rhoto_IFO0880_4|10981
+rt2621	10989		YBR019C	matched	gene_2621	scaffold_14	611391	613373	+	jgi.p|Rhoto_IFO0880_4|10989
+rt2643	11011	LAP2	YNL045W	matched	gene_2643	scaffold_14	661108	664415	+	jgi.p|Rhoto_IFO0880_4|11011
+rt2649	11017	TPO1	YLL028W	matched	gene_2649	scaffold_14	672957	675080	-	jgi.p|Rhoto_IFO0880_4|11017
+rt2654	11022	GUT1	YHL032C	matched	gene_2654	scaffold_14	685010	688562	+	jgi.p|Rhoto_IFO0880_4|11022
+rt2657	11025	VMA11	YPL234C	matched	gene_2657	scaffold_14	695403	696861	-	jgi.p|Rhoto_IFO0880_4|11025
+rt2671	11039	GUT2	YIL155C	matched	gene_2671	scaffold_14	726103	730280	-	jgi.p|Rhoto_IFO0880_4|11039
+rt2682	11050	MET1	YKR069W	matched	gene_2682	scaffold_14	767232	769824	+	jgi.p|Rhoto_IFO0880_4|11050
+rt2684	11052	VMA13	YPR036W	matched	gene_2684	scaffold_14	775576	778230	-	jgi.p|Rhoto_IFO0880_4|11052
+rt2689	11057			matched	gene_2689	scaffold_15	10233	12338	-	jgi.p|Rhoto_IFO0880_4|11057
+rt2696	11064	VMA2	YBR127C	matched	gene_2696	scaffold_15	25666	28430	-	jgi.p|Rhoto_IFO0880_4|11064
+rt2707	11075	GAL2,HXT2	YLR081W,YMR011W	matched	gene_2707	scaffold_15	48375	51180	-	jgi.p|Rhoto_IFO0880_4|11075
+rt2726	11094			matched	gene_2726	scaffold_15	84656	85917	-	jgi.p|Rhoto_IFO0880_4|11094
+rt2735	11103	COX10	YPL172C	matched	gene_2735	scaffold_15	101208	103002	+	jgi.p|Rhoto_IFO0880_4|11103
+rt2739	11107	TPO4,TPO1	YOR273C,YLL028W	matched	gene_2739	scaffold_15	109690	112293	-	jgi.p|Rhoto_IFO0880_4|11107
+rt2746	11114	CAB5	YDR196C	matched	gene_2746	scaffold_15	127601	128630	-	jgi.p|Rhoto_IFO0880_4|11114
+rt2749	11117	VMA6	YLR447C	matched	gene_2749	scaffold_15	132510	133901	+	jgi.p|Rhoto_IFO0880_4|11117
+rt2756	11124	ALD4	YOR374W	matched	gene_2756	scaffold_15	146345	148269	+	jgi.p|Rhoto_IFO0880_4|11124
+rt2761	11129	IDP1	YDL066W	matched	gene_2761	scaffold_15	157050	159053	+	jgi.p|Rhoto_IFO0880_4|11129
+rt2768	11136	SNO1	YMR095C	matched	gene_2768	scaffold_15	170406	171341	-	jgi.p|Rhoto_IFO0880_4|11136
+rt2769	11137	SNZ1	YMR096W	matched	gene_2769	scaffold_15	171565	173214	+	jgi.p|Rhoto_IFO0880_4|11137
+rt2777	11145	PRS3	YHL011C	matched	gene_2777	scaffold_15	186050	187746	-	jgi.p|Rhoto_IFO0880_4|11145
+rt2779	11147	THI5	YFL058W	matched	gene_2779	scaffold_15	191338	193074	-	jgi.p|Rhoto_IFO0880_4|11147
+rt2799	11167	FAA1	YOR317W	matched	gene_2799	scaffold_15	242181	245053	-	jgi.p|Rhoto_IFO0880_4|11167
+rt2804	11172		YJL026W	matched	gene_2804	scaffold_15	257436	258912	+	jgi.p|Rhoto_IFO0880_4|11172
+rt2810	11178	MDH1	YKL085W	matched	gene_2810	scaffold_15	278630	280447	+	jgi.p|Rhoto_IFO0880_4|11178
+rt2815	11183	KGD2,LAT1	YDR148C,YNL071W	matched	gene_2815	scaffold_15	286739	289014	+	jgi.p|Rhoto_IFO0880_4|11183
+rt2833	11201	STL3_rt		matched	gene_2833	scaffold_15	321440	324159	-	jgi.p|Rhoto_IFO0880_4|11201
+rt2834	11202	ALG7	YBR243C	matched	gene_2834	scaffold_15	324460	326344	+	jgi.p|Rhoto_IFO0880_4|11202
+rt2835	11203	HACDm_rt		matched	gene_2835	scaffold_15	326472	328476	+	jgi.p|Rhoto_IFO0880_4|11203
+rt2839	11207			matched	gene_2839	scaffold_15	333660	337880	-	jgi.p|Rhoto_IFO0880_4|11207
+rt2848	11216			matched	gene_2848	scaffold_15	354155	357278	-	jgi.p|Rhoto_IFO0880_4|11216
+rt2849	11217	SPE2	YOL052C	matched	gene_2849	scaffold_15	358051	360050	+	jgi.p|Rhoto_IFO0880_4|11217
+rt2880	11248			matched	gene_2880	scaffold_15	436029	438734	+	jgi.p|Rhoto_IFO0880_4|11248
+rt2898	11266	YBT1,VMR1	YLL048C,YHL035C	matched	gene_2898	scaffold_15	482930	488779	-	jgi.p|Rhoto_IFO0880_4|11266
+rt2901	11269	UGA4	YDL210W	matched	gene_2901	scaffold_15	494917	497480	+	jgi.p|Rhoto_IFO0880_4|11269
+rt2904	11272	ALG12	YNR030W	matched	gene_2904	scaffold_15	503629	505755	+	jgi.p|Rhoto_IFO0880_4|11272
+rt2922	11290	RNR1	YER070W	matched	gene_2922	scaffold_15	564381	568569	+	jgi.p|Rhoto_IFO0880_4|11290
+rt2949	11317	COX12	YLR038C	matched	gene_2949	scaffold_15	627743	628552	+	jgi.p|Rhoto_IFO0880_4|11317
+rt2960	11328	CIT3	YPR001W	matched	gene_2960	scaffold_15	653159	654002	+	jgi.p|Rhoto_IFO0880_4|11328
+rt2963	11331	CIT1	YNR001C	matched	gene_2963	scaffold_15	660264	663580	-	jgi.p|Rhoto_IFO0880_4|11331
+rt2964	11332	GAL7	YBR018C	matched	gene_2964	scaffold_15	664121	666393	+	jgi.p|Rhoto_IFO0880_4|11332
+rt2972	11340	DIE2	YGR227W	matched	gene_2972	scaffold_15	685976	688171	+	jgi.p|Rhoto_IFO0880_4|11340
+rt2975	11343	ELO4_rt		matched	gene_2975	scaffold_15	693422	694637	+	jgi.p|Rhoto_IFO0880_4|11343
+rt2976	11344	TMS1	YDR105C	matched	gene_2976	scaffold_15	694846	697271	-	jgi.p|Rhoto_IFO0880_4|11344
+rt2983	11351	EPT1	YHR123W	matched	gene_2983	scaffold_16	8690	11401	+	jgi.p|Rhoto_IFO0880_4|11351
+rt2984	11352	COX8_2_rt		matched	gene_2984	scaffold_16	11630	12169	+	jgi.p|Rhoto_IFO0880_4|11352
+rt2994	11362	FOX2	YKR009C	matched	gene_2994	scaffold_16	30014	34335	-	jgi.p|Rhoto_IFO0880_4|11362
+rt3013	11381	SAC1	YKL212W	matched	gene_3013	scaffold_16	74903	77968	-	jgi.p|Rhoto_IFO0880_4|11381
+rt3021	11389	TPS1	YBR126C	matched	gene_3021	scaffold_16	115283	117755	-	jgi.p|Rhoto_IFO0880_4|11389
+rt3023	11391	CERS1_rt		matched	gene_3023	scaffold_16	119136	121001	-	jgi.p|Rhoto_IFO0880_4|11391
+rt3035	11403	VMA16	YHR026W	matched	gene_3035	scaffold_16	151872	153262	-	jgi.p|Rhoto_IFO0880_4|11403
+rt3050	11418	PHO91,PHO87	YNR013C,YCR037C	matched	gene_3050	scaffold_16	193886	198661	+	jgi.p|Rhoto_IFO0880_4|11418
+rt3052	11420	FRD1	YEL047C	matched	gene_3052	scaffold_16	201345	204980	-	jgi.p|Rhoto_IFO0880_4|11420
+rt3077	11445	GPI18	YBR004C	matched	gene_3077	scaffold_16	264208	265792	-	jgi.p|Rhoto_IFO0880_4|11445
+rt3078	11446	PSD2	YGR170W	matched	gene_3078	scaffold_16	265793	270722	-	jgi.p|Rhoto_IFO0880_4|11446
+rt3095	11463	STR2	YJR130C	matched	gene_3095	scaffold_16	307268	310263	-	jgi.p|Rhoto_IFO0880_4|11463
+rt3097	11465	COQ3	YOL096C	matched	gene_3097	scaffold_16	311599	312739	+	jgi.p|Rhoto_IFO0880_4|11465
+rt3101	11469	AMD1	YML035C	matched	gene_3101	scaffold_16	321680	325653	-	jgi.p|Rhoto_IFO0880_4|11469
+rt3107	11475	HST2	YPL015C	matched	gene_3107	scaffold_16	338848	340984	+	jgi.p|Rhoto_IFO0880_4|11475
+rt3118	11486	YHR020W	YHR020W	matched	gene_3118	scaffold_16	359181	362196	+	jgi.p|Rhoto_IFO0880_4|11486
+rt3125	11493	QUINP2_rt		matched	gene_3125	scaffold_16	377288	379485	-	jgi.p|Rhoto_IFO0880_4|11493
+rt3157	11525	GUK1	YDR454C	matched	gene_3157	scaffold_16	450072	451250	-	jgi.p|Rhoto_IFO0880_4|11525
+rt3160	11528	COX9_2_rt		matched	gene_3160	scaffold_16	454625	455775	-	jgi.p|Rhoto_IFO0880_4|11528
+rt3166	11534	PHO91,PHO87	YNR013C,YCR037C	matched	gene_3166	scaffold_16	468626	473400	+	jgi.p|Rhoto_IFO0880_4|11534
+rt3174	11542	FAD1	YDL045C	matched	gene_3174	scaffold_17	10638	12286	+	jgi.p|Rhoto_IFO0880_4|11542
+rt3182	11550		YPR127W	matched	gene_3182	scaffold_17	33026	34846	+	jgi.p|Rhoto_IFO0880_4|11550
+rt3215	11583	CHO1	YER026C	matched	gene_3215	scaffold_17	110654	112353	+	jgi.p|Rhoto_IFO0880_4|11583
+rt3226	11594	MNN5	YJL186W	matched	gene_3226	scaffold_17	140353	142107	-	jgi.p|Rhoto_IFO0880_4|11594
+rt3236	11604	ARG4	YHR018C	matched	gene_3236	scaffold_17	173698	175795	-	jgi.p|Rhoto_IFO0880_4|11604
+rt3242	11610	HIS6	YIL020C	matched	gene_3242	scaffold_17	194821	196401	-	jgi.p|Rhoto_IFO0880_4|11610
+rt3250	11618	QCR2	YPR191W	matched	gene_3250	scaffold_17	212369	214181	+	jgi.p|Rhoto_IFO0880_4|11618
+rt3253	11621		YDL114W	matched	gene_3253	scaffold_17	218383	220191	+	jgi.p|Rhoto_IFO0880_4|11621
+rt3255	11623		YBR019C	matched	gene_3255	scaffold_17	220917	223667	-	jgi.p|Rhoto_IFO0880_4|11623
+rt3256	11624	ACO1,ACO2	YLR304C,YJL200C	matched	gene_3256	scaffold_17	224885	230670	+	jgi.p|Rhoto_IFO0880_4|11624
+rt3257	11625	MUP1	YGR055W	matched	gene_3257	scaffold_17	230703	232802	+	jgi.p|Rhoto_IFO0880_4|11625
+rt3261	11629	SHH3	YMR118C	matched	gene_3261	scaffold_17	238521	239668	+	jgi.p|Rhoto_IFO0880_4|11629
+rt3274	11642			matched	gene_3274	scaffold_17	262944	266044	-	jgi.p|Rhoto_IFO0880_4|11642
+rt3278	11646	HIS4	YCL030C	matched	gene_3278	scaffold_17	272416	277579	-	jgi.p|Rhoto_IFO0880_4|11646
+rt3279	11647	KRE6	YPR159W	matched	gene_3279	scaffold_17	277823	280858	-	jgi.p|Rhoto_IFO0880_4|11647
+rt3281	11649	TPO3	YPR156C	matched	gene_3281	scaffold_17	282491	284863	+	jgi.p|Rhoto_IFO0880_4|11649
+rt3282	11650	ADH2	YMR303C	matched	gene_3282	scaffold_17	285167	286436	-	jgi.p|Rhoto_IFO0880_4|11650
+rt3293	11661	PNC1	YGL037C	matched	gene_3293	scaffold_17	318203	319692	+	jgi.p|Rhoto_IFO0880_4|11661
+rt3300	11668			matched	gene_3300	scaffold_17	335758	339640	-	jgi.p|Rhoto_IFO0880_4|11668
+rt3311	11679	TDH4_rt		matched	gene_3311	scaffold_17	365939	367654	-	jgi.p|Rhoto_IFO0880_4|11679
+rt3313	11681	IDH2	YOR136W	matched	gene_3313	scaffold_17	369815	372294	-	jgi.p|Rhoto_IFO0880_4|11681
+rt3314	11682	IDH1	YNL037C	matched	gene_3314	scaffold_17	372296	374482	+	jgi.p|Rhoto_IFO0880_4|11682
+rt3318	11686	PHO89	YBR296C	matched	gene_3318	scaffold_17	383705	386213	+	jgi.p|Rhoto_IFO0880_4|11686
+rt3333	11701	GWT1	YJL091C	matched	gene_3333	scaffold_17	411670	413695	-	jgi.p|Rhoto_IFO0880_4|11701
+rt3334	11702	NUGM_rt		matched	gene_3334	scaffold_17	413780	415074	+	jgi.p|Rhoto_IFO0880_4|11702
+rt3348	11716	ERG5	YMR015C	matched	gene_3348	scaffold_17	446827	449609	-	jgi.p|Rhoto_IFO0880_4|11716
+rt3355	11723	PGC1	YPL206C	matched	gene_3355	scaffold_17	482324	484832	+	jgi.p|Rhoto_IFO0880_4|11723
+rt3356	11724	BUD23	YCR047C	matched	gene_3356	scaffold_17	484855	486454	-	jgi.p|Rhoto_IFO0880_4|11724
+rt3373	11741	MET16	YPR167C	matched	gene_3373	scaffold_17	523671	524664	-	jgi.p|Rhoto_IFO0880_4|11741
+rt3377	11745			matched	gene_3377	scaffold_17	531386	533428	-	jgi.p|Rhoto_IFO0880_4|11745
+rt3378	11746			matched	gene_3378	scaffold_17	533478	536146	-	jgi.p|Rhoto_IFO0880_4|11746
+rt3384	11752	UGP1	YKL035W	matched	gene_3384	scaffold_17	550880	554431	-	jgi.p|Rhoto_IFO0880_4|11752
+rt3387	11755			matched	gene_3387	scaffold_17	557525	558870	+	jgi.p|Rhoto_IFO0880_4|11755
+rt3388	11756	GCY1	YOR120W	matched	gene_3388	scaffold_17	559521	561050	-	jgi.p|Rhoto_IFO0880_4|11756
+rt3401	11769	COX9_1_rt		matched	gene_3401	scaffold_18	158	1255	-	jgi.p|Rhoto_IFO0880_4|11769
+rt3408	11776			matched	gene_3408	scaffold_18	18092	20683	+	jgi.p|Rhoto_IFO0880_4|11776
+rt3417	11785			matched	gene_3417	scaffold_18	43744	46912	-	jgi.p|Rhoto_IFO0880_4|11785
+rt3419	11787	PDE2	YOR360C	matched	gene_3419	scaffold_18	50010	53314	+	jgi.p|Rhoto_IFO0880_4|11787
+rt3422	11790		YDL236W	matched	gene_3422	scaffold_18	61758	63329	-	jgi.p|Rhoto_IFO0880_4|11790
+rt3425	11793			matched	gene_3425	scaffold_18	67854	69279	-	jgi.p|Rhoto_IFO0880_4|11793
+rt3431	11799	ARE2	YNR019W	matched	gene_3431	scaffold_18	82517	85523	+	jgi.p|Rhoto_IFO0880_4|11799
+rt3434	11802	SHH4	YLR164W	matched	gene_3434	scaffold_18	90390	91587	+	jgi.p|Rhoto_IFO0880_4|11802
+rt3441	11809	ALG5	YPL227C	matched	gene_3441	scaffold_18	112442	113866	+	jgi.p|Rhoto_IFO0880_4|11809
+rt3458	11826	SPT14	YPL175W	matched	gene_3458	scaffold_18	145752	147635	-	jgi.p|Rhoto_IFO0880_4|11826
+rt3465	11833		YBR222C	matched	gene_3465	scaffold_18	166739	169148	-	jgi.p|Rhoto_IFO0880_4|11833
+rt3469	11837	ETR1	YBR026C	matched	gene_3469	scaffold_18	177477	179110	+	jgi.p|Rhoto_IFO0880_4|11837
+rt3472	11840			matched	gene_3472	scaffold_18	185192	186733	+	jgi.p|Rhoto_IFO0880_4|11840
+rt3476	11844	GLN1	YPR035W	matched	gene_3476	scaffold_18	198470	200585	-	jgi.p|Rhoto_IFO0880_4|11844
+rt3492	11860			matched	gene_3492	scaffold_18	232837	234466	-	jgi.p|Rhoto_IFO0880_4|11860
+rt3499	11867	HEM14	YER014W	matched	gene_3499	scaffold_18	243095	244996	-	jgi.p|Rhoto_IFO0880_4|11867
+rt3505	11873	RPE2_rt		matched	gene_3505	scaffold_18	257806	259201	-	jgi.p|Rhoto_IFO0880_4|11873
+rt3507	11875			matched	gene_3507	scaffold_18	260597	262162	-	jgi.p|Rhoto_IFO0880_4|11875
+rt3508	11876			matched	gene_3508	scaffold_18	262160	263731	+	jgi.p|Rhoto_IFO0880_4|11876
+rt3509	11877		YIR027C	matched	gene_3509	scaffold_18	263913	265913	-	jgi.p|Rhoto_IFO0880_4|11877
+rt3510	11878	MSS4	YDR208W	matched	gene_3510	scaffold_18	266286	268239	-	jgi.p|Rhoto_IFO0880_4|11878
+rt3514	11882	YPR1	YDR368W	matched	gene_3514	scaffold_18	284007	285546	+	jgi.p|Rhoto_IFO0880_4|11882
+rt3516	11884	DAL1	YIR027C	matched	gene_3516	scaffold_18	288444	290410	+	jgi.p|Rhoto_IFO0880_4|11884
+rt3525	11893	GAL2,HXT7	YLR081W,YDR342C	matched	gene_3525	scaffold_18	307558	311482	-	jgi.p|Rhoto_IFO0880_4|11893
+rt3531	11899	FMT1	YBL013W	matched	gene_3531	scaffold_18	324086	325765	+	jgi.p|Rhoto_IFO0880_4|11899
+rt3539	11907		YDR036C	matched	gene_3539	scaffold_2	4552	6104	-	jgi.p|Rhoto_IFO0880_4|11907
+rt3541	11909	ILV1	YER086W	matched	gene_3541	scaffold_2	8230	10884	+	jgi.p|Rhoto_IFO0880_4|11909
+rt3542	11910	MVD1	YNR043W	matched	gene_3542	scaffold_2	11016	12700	-	jgi.p|Rhoto_IFO0880_4|11910
+rt3556	11924	STL4_rt		matched	gene_3556	scaffold_2	38444	40817	+	jgi.p|Rhoto_IFO0880_4|11924
+rt3557	11925	DPL1	YDR294C	matched	gene_3557	scaffold_2	40951	44002	+	jgi.p|Rhoto_IFO0880_4|11925
+rt3577	11945	KRS1	YDR037W	matched	gene_3577	scaffold_2	88780	92638	+	jgi.p|Rhoto_IFO0880_4|11945
+rt3584	11952	FDH1	YOR388C	matched	gene_3584	scaffold_2	104550	106649	-	jgi.p|Rhoto_IFO0880_4|11952
+rt3590	11958	ATP3	YBR039W	matched	gene_3590	scaffold_2	118741	120397	+	jgi.p|Rhoto_IFO0880_4|11958
+rt3591	11959			matched	gene_3591	scaffold_2	120326	122766	-	jgi.p|Rhoto_IFO0880_4|11959
+rt3594	11962			matched	gene_3594	scaffold_2	127357	129119	+	jgi.p|Rhoto_IFO0880_4|11962
+rt3595	11963			matched	gene_3595	scaffold_2	129424	131187	-	jgi.p|Rhoto_IFO0880_4|11963
+rt3599	11967	ATP16	YDL004W	matched	gene_3599	scaffold_2	138469	139893	+	jgi.p|Rhoto_IFO0880_4|11967
+rt3605	11973	ALA1	YOR335C	matched	gene_3605	scaffold_2	154642	158086	+	jgi.p|Rhoto_IFO0880_4|11973
+rt3609	11977	SDH2	YLL041C	matched	gene_3609	scaffold_2	162373	164038	-	jgi.p|Rhoto_IFO0880_4|11977
+rt3614	11982	HXK2	YGL253W	matched	gene_3614	scaffold_2	168774	171345	-	jgi.p|Rhoto_IFO0880_4|11982
+rt3621	11989			matched	gene_3621	scaffold_2	183143	185824	-	jgi.p|Rhoto_IFO0880_4|11989
+rt3625	11993			matched	gene_3625	scaffold_2	194654	197806	-	jgi.p|Rhoto_IFO0880_4|11993
+rt3639	12007	GSH1	YJL101C	matched	gene_3639	scaffold_2	225559	229442	-	jgi.p|Rhoto_IFO0880_4|12007
+rt3654	12022		YJL101C	matched	gene_3654	scaffold_2	269358	271210	+	jgi.p|Rhoto_IFO0880_4|12022
+rt3663	12031	MCY1	YGR012W	matched	gene_3663	scaffold_2	288076	290024	-	jgi.p|Rhoto_IFO0880_4|12031
+rt3664	12032	PET8	YNL003C	matched	gene_3664	scaffold_2	290844	292094	-	jgi.p|Rhoto_IFO0880_4|12032
+rt3666	12034	TPS2	YDR074W	matched	gene_3666	scaffold_2	297189	300185	+	jgi.p|Rhoto_IFO0880_4|12034
+rt3670	12038	RUD3	YOR216C	matched	gene_3670	scaffold_2	306852	309104	-	jgi.p|Rhoto_IFO0880_4|12038
+rt3674	12042	ALD5	YER073W	matched	gene_3674	scaffold_2	314393	316966	+	jgi.p|Rhoto_IFO0880_4|12042
+rt3682	12050	TOR1	YJR066W	matched	gene_3682	scaffold_2	332807	341262	-	jgi.p|Rhoto_IFO0880_4|12050
+rt3683	12051	GOR1	YNL274C	matched	gene_3683	scaffold_2	341498	343253	-	jgi.p|Rhoto_IFO0880_4|12051
+rt3712	12080	HOM6	YJR139C	matched	gene_3712	scaffold_2	410113	411768	-	jgi.p|Rhoto_IFO0880_4|12080
+rt3730	12098		YKL104C	matched	gene_3730	scaffold_2	446809	447756	+	jgi.p|Rhoto_IFO0880_4|12098
+rt3731	12099	GFA1	YKL104C	matched	gene_3731	scaffold_2	449924	452631	-	jgi.p|Rhoto_IFO0880_4|12099
+rt3748	12116	KGD2	YDR148C	matched	gene_3748	scaffold_2	490278	492636	-	jgi.p|Rhoto_IFO0880_4|12116
+rt3750	12118	URA3	YEL021W	matched	gene_3750	scaffold_2	497697	498922	-	jgi.p|Rhoto_IFO0880_4|12118
+rt3753	12121	PMT4	YJR143C	matched	gene_3753	scaffold_2	505655	508720	-	jgi.p|Rhoto_IFO0880_4|12121
+rt3754	12122	ERG13	YML126C	matched	gene_3754	scaffold_2	508841	511191	-	jgi.p|Rhoto_IFO0880_4|12122
+rt3755	12123	SLM5	YCR024C	matched	gene_3755	scaffold_2	511192	513104	-	jgi.p|Rhoto_IFO0880_4|12123
+rt3764	12132	ADE2	YOR128C	matched	gene_3764	scaffold_2	531340	533683	-	jgi.p|Rhoto_IFO0880_4|12132
+rt3783	12151	GRE2	YOL151W	matched	gene_3783	scaffold_2	572145	573439	+	jgi.p|Rhoto_IFO0880_4|12151
+rt3786	12154	GPD1	YDL022W	matched	gene_3786	scaffold_2	578150	580373	-	jgi.p|Rhoto_IFO0880_4|12154
+rt3787	12155	ARO3	YDR035W	matched	gene_3787	scaffold_2	581185	583154	+	jgi.p|Rhoto_IFO0880_4|12155
+rt3790	12158	STT3	YGL022W	matched	gene_3790	scaffold_2	585622	588790	+	jgi.p|Rhoto_IFO0880_4|12158
+rt3791	12159	DFR1	YOR236W	matched	gene_3791	scaffold_2	588511	589637	-	jgi.p|Rhoto_IFO0880_4|12159
+rt3794	12162	COX23	YHR116W	matched	gene_3794	scaffold_2	597031	598090	-	jgi.p|Rhoto_IFO0880_4|12162
+rt3802	12170	ADE12	YNL220W	matched	gene_3802	scaffold_2	611047	612951	-	jgi.p|Rhoto_IFO0880_4|12170
+rt3852	12220			matched	gene_3852	scaffold_2	744230	745994	-	jgi.p|Rhoto_IFO0880_4|12220
+rt3853	12221	TNA1	YGR260W	matched	gene_3853	scaffold_2	746086	748784	-	jgi.p|Rhoto_IFO0880_4|12221
+rt3874	12242		YNL168C	matched	gene_3874	scaffold_2	801011	802122	+	jgi.p|Rhoto_IFO0880_4|12242
+rt3875	12243			matched	gene_3875	scaffold_2	802441	804314	-	jgi.p|Rhoto_IFO0880_4|12243
+rt3880	12248	GDH3	YAL062W	matched	gene_3880	scaffold_2	812217	813988	-	jgi.p|Rhoto_IFO0880_4|12248
+rt3897	12265			matched	gene_3897	scaffold_2	846015	847556	-	jgi.p|Rhoto_IFO0880_4|12265
+rt3901	12269	DAK2	YFL053W	matched	gene_3901	scaffold_2	852049	854726	-	jgi.p|Rhoto_IFO0880_4|12269
+rt3915	12283			matched	gene_3915	scaffold_2	890540	892429	-	jgi.p|Rhoto_IFO0880_4|12283
+rt3923	12291	URA4	YLR420W	matched	gene_3923	scaffold_2	913003	914315	-	jgi.p|Rhoto_IFO0880_4|12291
+rt3932	12300	FAP7	YDL166C	matched	gene_3932	scaffold_2	935740	936752	+	jgi.p|Rhoto_IFO0880_4|12300
+rt3934	12302	CPA2,URA2	YJR109C,YJL130C	matched	gene_3934	scaffold_2	940362	944260	+	jgi.p|Rhoto_IFO0880_4|12302
+rt3937	12305		YDR127W	matched	gene_3937	scaffold_2	946193	947838	-	jgi.p|Rhoto_IFO0880_4|12305
+rt3938	12306			matched	gene_3938	scaffold_2	948000	949684	-	jgi.p|Rhoto_IFO0880_4|12306
+rt3939	12307		YGL256W	matched	gene_3939	scaffold_2	950019	951719	+	jgi.p|Rhoto_IFO0880_4|12307
+rt3985	12353	FEN2	YCR028C	matched	gene_3985	scaffold_2	1076134	1078783	-	jgi.p|Rhoto_IFO0880_4|12353
+rt3986	12354		YBR281C	matched	gene_3986	scaffold_2	1078784	1080869	+	jgi.p|Rhoto_IFO0880_4|12354
+rt4016	12384	URH1	YDR400W	matched	gene_4016	scaffold_2	1166386	1167803	-	jgi.p|Rhoto_IFO0880_4|12384
+rt4017	12385	PLB1	YMR008C	matched	gene_4017	scaffold_2	1168260	1170390	+	jgi.p|Rhoto_IFO0880_4|12385
+rt4019	12387	RIM2	YBR192W	matched	gene_4019	scaffold_2	1173193	1175173	+	jgi.p|Rhoto_IFO0880_4|12387
+rt4023	12391		YDL086W	matched	gene_4023	scaffold_2	1181928	1183428	-	jgi.p|Rhoto_IFO0880_4|12391
+rt4039	12407		YGL202W	matched	gene_4039	scaffold_2	1217761	1219740	-	jgi.p|Rhoto_IFO0880_4|12407
+rt4042	12410	NIT2	YJL126W	matched	gene_4042	scaffold_2	1222725	1223895	-	jgi.p|Rhoto_IFO0880_4|12410
+rt4053	12421	ADE17,ADE16	YMR120C,YLR028C	matched	gene_4053	scaffold_2	1245333	1248162	-	jgi.p|Rhoto_IFO0880_4|12421
+rt4066	12434	NPY1	YGL067W	matched	gene_4066	scaffold_2	1273217	1275341	-	jgi.p|Rhoto_IFO0880_4|12434
+rt4068	12436			matched	gene_4068	scaffold_2	1277194	1279271	+	jgi.p|Rhoto_IFO0880_4|12436
+rt4069	12437	GPI13	YLL031C	matched	gene_4069	scaffold_2	1279422	1283149	-	jgi.p|Rhoto_IFO0880_4|12437
+rt4077	12445	XPT1	YJR133W	matched	gene_4077	scaffold_2	1302062	1303838	+	jgi.p|Rhoto_IFO0880_4|12445
+rt4099	12467			matched	gene_4099	scaffold_2	1359360	1360302	-	jgi.p|Rhoto_IFO0880_4|12467
+rt4102	12470	FRS2	YFL022C	matched	gene_4102	scaffold_2	1362746	1364996	+	jgi.p|Rhoto_IFO0880_4|12470
+rt4107	12475	GNA1	YFL017C	matched	gene_4107	scaffold_2	1372568	1373212	-	jgi.p|Rhoto_IFO0880_4|12475
+rt4108	12476	ABZ2	YMR289W	matched	gene_4108	scaffold_2	1373354	1374334	+	jgi.p|Rhoto_IFO0880_4|12476
+rt4112	12480	MNT3	YIL014W	matched	gene_4112	scaffold_2	1377928	1380174	+	jgi.p|Rhoto_IFO0880_4|12480
+rt4117	12485	PAH1	YMR165C	matched	gene_4117	scaffold_2	1388757	1393096	+	jgi.p|Rhoto_IFO0880_4|12485
+rt4127	12495	RIB5	YBR256C	matched	gene_4127	scaffold_2	1415232	1416394	+	jgi.p|Rhoto_IFO0880_4|12495
+rt4138	12506	COX7_rt		matched	gene_4138	scaffold_2	1448098	1448646	-	jgi.p|Rhoto_IFO0880_4|12506
+rt4145	12513	MET2	YNL277W	matched	gene_4145	scaffold_2	1460694	1462730	-	jgi.p|Rhoto_IFO0880_4|12513
+rt4150	12518	YMC2	YBR104W	matched	gene_4150	scaffold_2	1474774	1476217	+	jgi.p|Rhoto_IFO0880_4|12518
+rt4171	12539			matched	gene_4171	scaffold_2	1527904	1529840	-	jgi.p|Rhoto_IFO0880_4|12539
+rt4177	12545	VRG4	YGL225W	matched	gene_4177	scaffold_2	1542931	1545009	-	jgi.p|Rhoto_IFO0880_4|12545
+rt4178	12546	RKM3	YBR030W	matched	gene_4178	scaffold_2	1545010	1547022	+	jgi.p|Rhoto_IFO0880_4|12546
+rt4183	12551	RIB1	YBL033C	matched	gene_4183	scaffold_2	1555465	1557887	-	jgi.p|Rhoto_IFO0880_4|12551
+rt4186	12554		YDR371W	matched	gene_4186	scaffold_2	1564244	1566200	+	jgi.p|Rhoto_IFO0880_4|12554
+rt4187	12555	FAA2	YER015W	matched	gene_4187	scaffold_2	1566413	1568898	-	jgi.p|Rhoto_IFO0880_4|12555
+rt4194	12562	FAU1	YER183C	matched	gene_4194	scaffold_2	1584688	1585693	+	jgi.p|Rhoto_IFO0880_4|12562
+rt4198	12566		YER178W	matched	gene_4198	scaffold_2	1590487	1592266	-	jgi.p|Rhoto_IFO0880_4|12566
+rt4202	12570	MCAD_rt		matched	gene_4202	scaffold_2	1596953	1599702	-	jgi.p|Rhoto_IFO0880_4|12570
+rt4213	12581	NCE103	YNL036W	matched	gene_4213	scaffold_2	1625802	1627146	-	jgi.p|Rhoto_IFO0880_4|12581
+rt4220	12588	FRQ1	YDR373W	matched	gene_4220	scaffold_2	1644282	1645981	-	jgi.p|Rhoto_IFO0880_4|12588
+rt4228	12596	PGS1	YCL004W	matched	gene_4228	scaffold_2	1664349	1666570	+	jgi.p|Rhoto_IFO0880_4|12596
+rt4237	12605	SFC1	YJR095W	matched	gene_4237	scaffold_2	1687102	1689290	+	jgi.p|Rhoto_IFO0880_4|12605
+rt4254	12622			matched	gene_4254	scaffold_2	1719227	1720870	-	jgi.p|Rhoto_IFO0880_4|12622
+rt4257	12625	MTD1	YKR080W	matched	gene_4257	scaffold_2	1725575	1726851	-	jgi.p|Rhoto_IFO0880_4|12625
+rt4267	12635	SPE1	YKL184W	matched	gene_4267	scaffold_2	1750251	1751902	-	jgi.p|Rhoto_IFO0880_4|12635
+rt4269	12637	SHB17	YKR043C	matched	gene_4269	scaffold_2	1754262	1755476	+	jgi.p|Rhoto_IFO0880_4|12637
+rt4271	12639	GDB1	YPR184W	matched	gene_4271	scaffold_2	1759045	1764885	-	jgi.p|Rhoto_IFO0880_4|12639
+rt4274	12642	PDH1	YPR002W	matched	gene_4274	scaffold_2	1771436	1774057	+	jgi.p|Rhoto_IFO0880_4|12642
+rt4278	12646	SSU1	YPL092W	matched	gene_4278	scaffold_2	1785898	1788281	+	jgi.p|Rhoto_IFO0880_4|12646
+rt4281	12649	RER2	YBR002C	matched	gene_4281	scaffold_2	1794791	1795923	+	jgi.p|Rhoto_IFO0880_4|12649
+rt4284	12652		YDR371W	matched	gene_4284	scaffold_2	1800963	1803614	+	jgi.p|Rhoto_IFO0880_4|12652
+rt4312	12680	DRS2	YAL026C	matched	gene_4312	scaffold_2	1872591	1877235	-	jgi.p|Rhoto_IFO0880_4|12680
+rt4334	12702		YIL043C	matched	gene_4334	scaffold_2	1931454	1935124	+	jgi.p|Rhoto_IFO0880_4|12702
+rt4336	12704	PET9	YBL030C	matched	gene_4336	scaffold_2	1937098	1938973	+	jgi.p|Rhoto_IFO0880_4|12704
+rt4363	12731	BIO3	YNR058W	matched	gene_4363	scaffold_3	7688	10353	-	jgi.p|Rhoto_IFO0880_4|12731
+rt4368	12736		YDR062W	matched	gene_4368	scaffold_3	26670	28178	-	jgi.p|Rhoto_IFO0880_4|12736
+rt4374	12742	POX2_rt		matched	gene_4374	scaffold_3	43016	46171	-	jgi.p|Rhoto_IFO0880_4|12742
+rt4375	12743	AVT3	YKL146W	matched	gene_4375	scaffold_3	46299	49451	-	jgi.p|Rhoto_IFO0880_4|12743
+rt4380	12748	OPI3	YJR073C	matched	gene_4380	scaffold_3	58294	59627	+	jgi.p|Rhoto_IFO0880_4|12748
+rt4384	12752	POX3_rt		matched	gene_4384	scaffold_3	65499	68176	+	jgi.p|Rhoto_IFO0880_4|12752
+rt4385	12753		YLR307W	matched	gene_4385	scaffold_3	68273	69417	-	jgi.p|Rhoto_IFO0880_4|12753
+rt4390	12758	PUT4,DIP5	YOR348C,YPL265W	matched	gene_4390	scaffold_3	75993	78747	+	jgi.p|Rhoto_IFO0880_4|12758
+rt4393	12761		YKL029C	matched	gene_4393	scaffold_3	82282	84844	+	jgi.p|Rhoto_IFO0880_4|12761
+rt4410	12778	THI20	YOL055C	matched	gene_4410	scaffold_3	115049	117464	-	jgi.p|Rhoto_IFO0880_4|12778
+rt4413	12781	GIT1	YCR098C	matched	gene_4413	scaffold_3	126051	129167	-	jgi.p|Rhoto_IFO0880_4|12781
+rt4416	12784		YDR368W	matched	gene_4416	scaffold_3	134337	136078	+	jgi.p|Rhoto_IFO0880_4|12784
+rt4419	12787	HST3	YOR025W	matched	gene_4419	scaffold_3	139692	142301	-	jgi.p|Rhoto_IFO0880_4|12787
+rt4427	12795		YMR226C	matched	gene_4427	scaffold_3	160033	161409	+	jgi.p|Rhoto_IFO0880_4|12795
+rt4445	12813		YMR008C	matched	gene_4445	scaffold_3	197267	200001	+	jgi.p|Rhoto_IFO0880_4|12813
+rt4453	12821			matched	gene_4453	scaffold_3	218771	222428	-	jgi.p|Rhoto_IFO0880_4|12821
+rt4454	12822			matched	gene_4454	scaffold_3	223173	226550	-	jgi.p|Rhoto_IFO0880_4|12822
+rt4475	12843	ERG11	YHR007C	matched	gene_4475	scaffold_3	271874	274192	-	jgi.p|Rhoto_IFO0880_4|12843
+rt4487	12855	PLC1	YPL268W	matched	gene_4487	scaffold_3	298539	301377	-	jgi.p|Rhoto_IFO0880_4|12855
+rt4499	12867		YBR208C	matched	gene_4499	scaffold_3	323822	327562	-	jgi.p|Rhoto_IFO0880_4|12867
+rt4502	12870			matched	gene_4502	scaffold_3	332626	335023	-	jgi.p|Rhoto_IFO0880_4|12870
+rt4513	12881	CDS1	YBR029C	matched	gene_4513	scaffold_3	355216	357916	-	jgi.p|Rhoto_IFO0880_4|12881
+rt4526	12894			matched	gene_4526	scaffold_3	382702	384585	+	jgi.p|Rhoto_IFO0880_4|12894
+rt4530	12898	GCV1	YDR019C	matched	gene_4530	scaffold_3	392856	395135	+	jgi.p|Rhoto_IFO0880_4|12898
+rt4534	12902	DAL4	YIR028W	matched	gene_4534	scaffold_3	400190	402441	-	jgi.p|Rhoto_IFO0880_4|12902
+rt4541	12909	FUR4	YBR021W	matched	gene_4541	scaffold_3	416972	420038	-	jgi.p|Rhoto_IFO0880_4|12909
+rt4544	12912	SAH1	YER043C	matched	gene_4544	scaffold_3	424792	427173	+	jgi.p|Rhoto_IFO0880_4|12912
+rt4548	12916			matched	gene_4548	scaffold_3	433580	435269	-	jgi.p|Rhoto_IFO0880_4|12916
+rt4555	12923			matched	gene_4555	scaffold_3	452183	455115	+	jgi.p|Rhoto_IFO0880_4|12923
+rt4558	12926	MEP2	YNL142W	matched	gene_4558	scaffold_3	457914	459915	-	jgi.p|Rhoto_IFO0880_4|12926
+rt4559	12927	AUR1	YKL004W	matched	gene_4559	scaffold_3	460775	462862	-	jgi.p|Rhoto_IFO0880_4|12927
+rt4576	12944	ERG20	YJL167W	matched	gene_4576	scaffold_3	502452	503977	+	jgi.p|Rhoto_IFO0880_4|12944
+rt4593	12961	GPI10	YGL142C	matched	gene_4593	scaffold_3	546000	548270	+	jgi.p|Rhoto_IFO0880_4|12961
+rt4597	12965	PCM1	YEL058W	matched	gene_4597	scaffold_3	551838	553839	+	jgi.p|Rhoto_IFO0880_4|12965
+rt4598	12966	QCR8	YJL166W	matched	gene_4598	scaffold_3	554165	554985	+	jgi.p|Rhoto_IFO0880_4|12966
+rt4606	12974	SOR1	YJR159W	matched	gene_4606	scaffold_3	569895	571183	-	jgi.p|Rhoto_IFO0880_4|12974
+rt4609	12977	XYL2	YLR070C	matched	gene_4609	scaffold_3	575731	577281	+	jgi.p|Rhoto_IFO0880_4|12977
+rt4634	13002	CDC19	YAL038W	matched	gene_4634	scaffold_3	656729	659482	+	jgi.p|Rhoto_IFO0880_4|13002
+rt4639	13007	COX13	YGL191W	matched	gene_4639	scaffold_3	664980	666575	+	jgi.p|Rhoto_IFO0880_4|13007
+rt4649	13017	NUAM_rt		matched	gene_4649	scaffold_3	691959	694834	-	jgi.p|Rhoto_IFO0880_4|13017
+rt4673	13041	GLO2	YDR272W	matched	gene_4673	scaffold_3	743886	745346	+	jgi.p|Rhoto_IFO0880_4|13041
+rt4674	13042	STL6_rt	YOL103W	matched	gene_4674	scaffold_3	745872	747839	+	jgi.p|Rhoto_IFO0880_4|13042
+rt4676	13044	PHO13	YDL236W	matched	gene_4676	scaffold_3	749588	750888	-	jgi.p|Rhoto_IFO0880_4|13044
+rt4680	13048			matched	gene_4680	scaffold_3	756608	758345	-	jgi.p|Rhoto_IFO0880_4|13048
+rt4692	13060	ERG6	YML008C	matched	gene_4692	scaffold_3	788429	789828	+	jgi.p|Rhoto_IFO0880_4|13060
+rt4701	13069		YIR030C	matched	gene_4701	scaffold_3	805185	806327	+	jgi.p|Rhoto_IFO0880_4|13069
+rt4714	13082	CTS2	YDR371W	matched	gene_4714	scaffold_3	838315	840474	-	jgi.p|Rhoto_IFO0880_4|13082
+rt4719	13087	DPP1	YDR284C	matched	gene_4719	scaffold_3	849292	851045	+	jgi.p|Rhoto_IFO0880_4|13087
+rt4722	13090			matched	gene_4722	scaffold_3	858324	860970	-	jgi.p|Rhoto_IFO0880_4|13090
+rt4736	13104		YDL125C	matched	gene_4736	scaffold_3	888664	889665	-	jgi.p|Rhoto_IFO0880_4|13104
+rt4763	13131	FET5	YFL041W	matched	gene_4763	scaffold_3	948670	952404	-	jgi.p|Rhoto_IFO0880_4|13131
+rt4767	13135		YFL041W	matched	gene_4767	scaffold_3	963483	966203	-	jgi.p|Rhoto_IFO0880_4|13135
+rt4769	13137	MSY1	YPL097W	matched	gene_4769	scaffold_3	969625	971504	-	jgi.p|Rhoto_IFO0880_4|13137
+rt4772	13140	MES1	YGR264C	matched	gene_4772	scaffold_3	981109	984145	+	jgi.p|Rhoto_IFO0880_4|13140
+rt4793	13161	CCP1	YKR066C	matched	gene_4793	scaffold_3	1025868	1027318	+	jgi.p|Rhoto_IFO0880_4|13161
+rt4799	13167	PXA2	YKL188C	matched	gene_4799	scaffold_3	1038729	1042106	-	jgi.p|Rhoto_IFO0880_4|13167
+rt4804	13172	IPT1_rt		matched	gene_4804	scaffold_3	1052140	1054623	-	jgi.p|Rhoto_IFO0880_4|13172
+rt4822	13190	URA6	YKL024C	matched	gene_4822	scaffold_3	1091752	1093540	-	jgi.p|Rhoto_IFO0880_4|13190
+rt4846	13214	NUHM_rt		matched	gene_4846	scaffold_3	1132079	1133444	-	jgi.p|Rhoto_IFO0880_4|13214
+rt4860	13228	SPS19	YNL202W	matched	gene_4860	scaffold_3	1164016	1165564	+	jgi.p|Rhoto_IFO0880_4|13228
+rt4862	13230	HIS5	YIL116W	matched	gene_4862	scaffold_3	1167102	1168784	-	jgi.p|Rhoto_IFO0880_4|13230
+rt4871	13239		YDL174C	matched	gene_4871	scaffold_3	1185921	1188048	+	jgi.p|Rhoto_IFO0880_4|13239
+rt4881	13249	FRS1	YLR060W	matched	gene_4881	scaffold_3	1212662	1215264	-	jgi.p|Rhoto_IFO0880_4|13249
+rt4892	13260	ARG82	YDR173C	matched	gene_4892	scaffold_3	1237840	1239201	-	jgi.p|Rhoto_IFO0880_4|13260
+rt4894	13262	AHP1	YLR109W	matched	gene_4894	scaffold_3	1240411	1241487	-	jgi.p|Rhoto_IFO0880_4|13262
+rt4896	13264	YCF1	YDR135C	matched	gene_4896	scaffold_3	1246200	1251399	+	jgi.p|Rhoto_IFO0880_4|13264
+rt4897	13265	GLO1	YML004C	matched	gene_4897	scaffold_3	1252287	1253304	-	jgi.p|Rhoto_IFO0880_4|13265
+rt4907	13275	COX8	YLR395C	matched	gene_4907	scaffold_3	1274398	1275105	+	jgi.p|Rhoto_IFO0880_4|13275
+rt4913	13281		YLR146C	matched	gene_4913	scaffold_3	1291669	1293879	+	jgi.p|Rhoto_IFO0880_4|13281
+rt4914	13282			matched	gene_4914	scaffold_3	1294670	1297098	-	jgi.p|Rhoto_IFO0880_4|13282
+rt4917	13285		YLR285W	matched	gene_4917	scaffold_3	1299767	1301144	+	jgi.p|Rhoto_IFO0880_4|13285
+rt4918	13286	NCP1	YHR042W	matched	gene_4918	scaffold_3	1301145	1304041	-	jgi.p|Rhoto_IFO0880_4|13286
+rt4919	13287	CYR1	YJL005W	matched	gene_4919	scaffold_3	1304232	1310691	-	jgi.p|Rhoto_IFO0880_4|13287
+rt4920	13288	RKI1	YOR095C	matched	gene_4920	scaffold_3	1311202	1313200	+	jgi.p|Rhoto_IFO0880_4|13288
+rt4929	13297	CPA1	YOR303W	matched	gene_4929	scaffold_3	1340673	1342809	-	jgi.p|Rhoto_IFO0880_4|13297
+rt4934	13302	ARG3	YJL088W	matched	gene_4934	scaffold_3	1354445	1355871	+	jgi.p|Rhoto_IFO0880_4|13302
+rt4951	13319	ORT1	YOR130C	matched	gene_4951	scaffold_3	1386177	1387405	+	jgi.p|Rhoto_IFO0880_4|13319
+rt4960	13328	DLD1	YDL174C	matched	gene_4960	scaffold_3	1410527	1413389	-	jgi.p|Rhoto_IFO0880_4|13328
+rt4980	13348	ALG13	YGL047W	matched	gene_4980	scaffold_3	1468626	1469938	-	jgi.p|Rhoto_IFO0880_4|13348
+rt5001	13369	GNPAT_rt		matched	gene_5001	scaffold_3	1508431	1511895	-	jgi.p|Rhoto_IFO0880_4|13369
+rt5012	13380	GLN4	YOR168W	matched	gene_5012	scaffold_3	1542746	1545688	+	jgi.p|Rhoto_IFO0880_4|13380
+rt5014	13382			matched	gene_5014	scaffold_3	1549117	1553322	-	jgi.p|Rhoto_IFO0880_4|13382
+rt5015	13383			matched	gene_5015	scaffold_3	1553559	1555008	-	jgi.p|Rhoto_IFO0880_4|13383
+rt5017	13385	MRI1	YPR118W	matched	gene_5017	scaffold_3	1557007	1558590	+	jgi.p|Rhoto_IFO0880_4|13385
+rt5026	13394	HEM2	YGL040C	matched	gene_5026	scaffold_3	1583217	1584881	+	jgi.p|Rhoto_IFO0880_4|13394
+rt5030	13398	MSF1	YPR047W	matched	gene_5030	scaffold_3	1592734	1594516	+	jgi.p|Rhoto_IFO0880_4|13398
+rt5040	13408			matched	gene_5040	scaffold_3	1615086	1617129	-	jgi.p|Rhoto_IFO0880_4|13408
+rt5041	13409	PHO8	YDR481C	matched	gene_5041	scaffold_3	1617289	1619999	+	jgi.p|Rhoto_IFO0880_4|13409
+rt5044	13412	YSR3	YKR053C	matched	gene_5044	scaffold_3	1626185	1628118	-	jgi.p|Rhoto_IFO0880_4|13412
+rt5045	13413	DOG1,GPP1	YHR044C,YIL053W	matched	gene_5045	scaffold_3	1628554	1629804	+	jgi.p|Rhoto_IFO0880_4|13413
+rt5051	13419	PHO11	YAR071W	matched	gene_5051	scaffold_3	1635864	1637915	+	jgi.p|Rhoto_IFO0880_4|13419
+rt5056	13424	ATP5	YDR298C	matched	gene_5056	scaffold_3	1645472	1646699	-	jgi.p|Rhoto_IFO0880_4|13424
+rt5058	13426		YER073W	matched	gene_5058	scaffold_3	1650116	1652596	-	jgi.p|Rhoto_IFO0880_4|13426
+rt5064	13432	PRO3	YER023W	matched	gene_5064	scaffold_3	1665955	1667428	-	jgi.p|Rhoto_IFO0880_4|13432
+rt5075	13443	MET3	YJR010W	matched	gene_5075	scaffold_3	1688021	1690315	-	jgi.p|Rhoto_IFO0880_4|13443
+rt5076	13444			matched	gene_5076	scaffold_3	1690405	1691967	-	jgi.p|Rhoto_IFO0880_4|13444
+rt5077	13445			matched	gene_5077	scaffold_3	1692035	1693349	-	jgi.p|Rhoto_IFO0880_4|13445
+rt5078	13446	ILS1	YBL076C	matched	gene_5078	scaffold_3	1694035	1697967	+	jgi.p|Rhoto_IFO0880_4|13446
+rt5116	13484	DPM1	YPR183W	matched	gene_5116	scaffold_3	1796200	1797488	+	jgi.p|Rhoto_IFO0880_4|13484
+rt5118	13486			matched	gene_5118	scaffold_3	1800635	1803494	-	jgi.p|Rhoto_IFO0880_4|13486
+rt5121	13489			matched	gene_5121	scaffold_3	1809071	1811738	-	jgi.p|Rhoto_IFO0880_4|13489
+rt5142	13510	DIC1	YLR348C	matched	gene_5142	scaffold_4	1705	3095	-	jgi.p|Rhoto_IFO0880_4|13510
+rt5171	13539	OPT1	YJL212C	matched	gene_5171	scaffold_4	65762	68577	-	jgi.p|Rhoto_IFO0880_4|13539
+rt5185	13553	EXG1	YLR300W	matched	gene_5185	scaffold_4	97438	100447	+	jgi.p|Rhoto_IFO0880_4|13553
+rt5186	13554		YMR318C	matched	gene_5186	scaffold_4	101538	103195	+	jgi.p|Rhoto_IFO0880_4|13554
+rt5191	13559			matched	gene_5191	scaffold_4	116281	117673	-	jgi.p|Rhoto_IFO0880_4|13559
+rt5194	13562	ADH7	YCR105W	matched	gene_5194	scaffold_4	122774	124635	-	jgi.p|Rhoto_IFO0880_4|13562
+rt5195	13563			matched	gene_5195	scaffold_4	125333	126456	-	jgi.p|Rhoto_IFO0880_4|13563
+rt5198	13566			matched	gene_5198	scaffold_4	131412	133498	+	jgi.p|Rhoto_IFO0880_4|13566
+rt5201	13569	MET8	YBR213W	matched	gene_5201	scaffold_4	138620	140024	+	jgi.p|Rhoto_IFO0880_4|13569
+rt5212	13580	YAT1	YAR035W	matched	gene_5212	scaffold_4	159251	162690	-	jgi.p|Rhoto_IFO0880_4|13580
+rt5214	13582	ALG3	YBL082C	matched	gene_5214	scaffold_4	164360	166542	-	jgi.p|Rhoto_IFO0880_4|13582
+rt5227	13595	ADE8	YDR408C	matched	gene_5227	scaffold_4	201490	202888	+	jgi.p|Rhoto_IFO0880_4|13595
+rt5240	13608	QCR10	YHR001W-A	matched	gene_5240	scaffold_4	238020	238702	+	jgi.p|Rhoto_IFO0880_4|13608
+rt5246	13614	RIP1	YEL024W	matched	gene_5246	scaffold_4	254990	256786	+	jgi.p|Rhoto_IFO0880_4|13614
+rt5249	13617	PMA2	YPL036W	matched	gene_5249	scaffold_4	260410	264848	-	jgi.p|Rhoto_IFO0880_4|13617
+rt5258	13626		YML054C	matched	gene_5258	scaffold_4	297693	299983	-	jgi.p|Rhoto_IFO0880_4|13626
+rt5259	13627	ASP3-4,ASP3-1	YLR160C,YLR155C	matched	gene_5259	scaffold_4	300162	301995	-	jgi.p|Rhoto_IFO0880_4|13627
+rt5260	13628	COX5B	YIL111W	matched	gene_5260	scaffold_4	302706	304291	+	jgi.p|Rhoto_IFO0880_4|13628
+rt5262	13630	PDA1	YER178W	matched	gene_5262	scaffold_4	306568	308881	-	jgi.p|Rhoto_IFO0880_4|13630
+rt5273	13641	BDH1	YAL060W	matched	gene_5273	scaffold_4	332252	334485	-	jgi.p|Rhoto_IFO0880_4|13641
+rt5285	13653		YBL098W	matched	gene_5285	scaffold_4	357844	359729	+	jgi.p|Rhoto_IFO0880_4|13653
+rt5301	13669	ABZ1	YNR033W	matched	gene_5301	scaffold_4	394506	397519	-	jgi.p|Rhoto_IFO0880_4|13669
+rt5309	13677			matched	gene_5309	scaffold_4	423093	425321	-	jgi.p|Rhoto_IFO0880_4|13677
+rt5312	13680	COX16	YJL003W	matched	gene_5312	scaffold_4	428764	430152	-	jgi.p|Rhoto_IFO0880_4|13680
+rt5322	13690	PDE1	YGL248W	matched	gene_5322	scaffold_4	452779	455749	-	jgi.p|Rhoto_IFO0880_4|13690
+rt5326	13694			matched	gene_5326	scaffold_4	461748	463291	-	jgi.p|Rhoto_IFO0880_4|13694
+rt5328	13696		YDR530C	matched	gene_5328	scaffold_4	465460	466962	+	jgi.p|Rhoto_IFO0880_4|13696
+rt5332	13700	PCS60	YBR222C	matched	gene_5332	scaffold_4	475424	477955	+	jgi.p|Rhoto_IFO0880_4|13700
+rt5340	13708	INM1	YHR046C	matched	gene_5340	scaffold_4	492965	494804	-	jgi.p|Rhoto_IFO0880_4|13708
+rt5341	13709		YDR127W	matched	gene_5341	scaffold_4	494836	496702	+	jgi.p|Rhoto_IFO0880_4|13709
+rt5343	13711	PGM3_rt	YMR278W	matched	gene_5343	scaffold_4	499539	502087	+	jgi.p|Rhoto_IFO0880_4|13711
+rt5354	13722	PDX1	YGR193C	matched	gene_5354	scaffold_4	527129	528814	+	jgi.p|Rhoto_IFO0880_4|13722
+rt5356	13724	ERG26_2_rt		matched	gene_5356	scaffold_4	531177	533794	+	jgi.p|Rhoto_IFO0880_4|13724
+rt5359	13727	QUINP1_rt		matched	gene_5359	scaffold_4	536376	539032	-	jgi.p|Rhoto_IFO0880_4|13727
+rt5360	13728			matched	gene_5360	scaffold_4	538955	540870	+	jgi.p|Rhoto_IFO0880_4|13728
+rt5361	13729	ERG1	YGR175C	matched	gene_5361	scaffold_4	540890	543054	-	jgi.p|Rhoto_IFO0880_4|13729
+rt5363	13731	QUINP3_rt		matched	gene_5363	scaffold_4	544330	546394	+	jgi.p|Rhoto_IFO0880_4|13731
+rt5365	13733	ALO1	YML086C	matched	gene_5365	scaffold_4	548244	550278	-	jgi.p|Rhoto_IFO0880_4|13733
+rt5371	13739	GPI2		matched	gene_5371	scaffold_4	565561	567309	+	jgi.p|Rhoto_IFO0880_4|13739
+rt5389	13757	GGC1	YDL198C	matched	gene_5389	scaffold_4	629145	631256	+	jgi.p|Rhoto_IFO0880_4|13757
+rt5391	13759	ATP18	YML081C-A	matched	gene_5391	scaffold_4	634280	634996	+	jgi.p|Rhoto_IFO0880_4|13759
+rt5395	13763	GPI15		matched	gene_5395	scaffold_5	1115	2013	+	jgi.p|Rhoto_IFO0880_4|13763
+rt5398	13766	NDE2	YDL085W	matched	gene_5398	scaffold_5	8077	11128	+	jgi.p|Rhoto_IFO0880_4|13766
+rt5402	13770		YDR400W	matched	gene_5402	scaffold_5	16846	18908	+	jgi.p|Rhoto_IFO0880_4|13770
+rt5403	13771	SAM2	YDR502C	matched	gene_5403	scaffold_5	18914	21696	+	jgi.p|Rhoto_IFO0880_4|13771
+rt5407	13775		YDL114W	matched	gene_5407	scaffold_5	28396	30233	-	jgi.p|Rhoto_IFO0880_4|13775
+rt5416	13784		YNL274C	matched	gene_5416	scaffold_5	52502	53852	+	jgi.p|Rhoto_IFO0880_4|13784
+rt5418	13786		YIL164C	matched	gene_5418	scaffold_5	56919	58432	+	jgi.p|Rhoto_IFO0880_4|13786
+rt5429	13797	ACH1	YBL015W	matched	gene_5429	scaffold_5	79463	82526	-	jgi.p|Rhoto_IFO0880_4|13797
+rt5445	13813	POT1	YIL160C	matched	gene_5445	scaffold_5	110647	112713	+	jgi.p|Rhoto_IFO0880_4|13813
+rt5456	13824	ATO2	YNR002C	matched	gene_5456	scaffold_5	129117	130963	+	jgi.p|Rhoto_IFO0880_4|13824
+rt5466	13834	ATG26	YLR189C	matched	gene_5466	scaffold_5	157808	163476	-	jgi.p|Rhoto_IFO0880_4|13834
+rt5472	13840	PMT2	YAL023C	matched	gene_5472	scaffold_5	173073	176858	+	jgi.p|Rhoto_IFO0880_4|13840
+rt5474	13842	ATP_epsilon_rt		matched	gene_5474	scaffold_5	180937	181767	+	jgi.p|Rhoto_IFO0880_4|13842
+rt5489	13857		YMR058W	matched	gene_5489	scaffold_5	217154	219558	+	jgi.p|Rhoto_IFO0880_4|13857
+rt5526	13894	LEU2	YCL018W	matched	gene_5526	scaffold_5	301634	303532	-	jgi.p|Rhoto_IFO0880_4|13894
+rt5532	13900	HAM1	YJR069C	matched	gene_5532	scaffold_5	312608	313852	+	jgi.p|Rhoto_IFO0880_4|13900
+rt5535	13903	VAC14	YLR386W	matched	gene_5535	scaffold_5	318182	322468	+	jgi.p|Rhoto_IFO0880_4|13903
+rt5549	13917	MAE1	YKL029C	matched	gene_5549	scaffold_5	349196	351953	+	jgi.p|Rhoto_IFO0880_4|13917
+rt5558	13926			matched	gene_5558	scaffold_5	376724	377739	+	jgi.p|Rhoto_IFO0880_4|13926
+rt5562	13930		YJL060W	matched	gene_5562	scaffold_5	383654	385294	-	jgi.p|Rhoto_IFO0880_4|13930
+rt5579	13947	ADH6	YMR318C	matched	gene_5579	scaffold_5	422272	423518	+	jgi.p|Rhoto_IFO0880_4|13947
+rt5580	13948	PDB1	YBR221C	matched	gene_5580	scaffold_5	424310	425729	+	jgi.p|Rhoto_IFO0880_4|13948
+rt5596	13964		YDR371W	matched	gene_5596	scaffold_5	469041	471762	-	jgi.p|Rhoto_IFO0880_4|13964
+rt5601	13969	FUN26	YAL022C	matched	gene_5601	scaffold_5	481051	483053	-	jgi.p|Rhoto_IFO0880_4|13969
+rt5611	13979			matched	gene_5611	scaffold_5	507584	510597	+	jgi.p|Rhoto_IFO0880_4|13979
+rt5618	13986	AQY1	YPR192W	matched	gene_5618	scaffold_5	524423	526190	+	jgi.p|Rhoto_IFO0880_4|13986
+rt5622	13990	GAL1	YBR020W	matched	gene_5622	scaffold_5	531599	534206	+	jgi.p|Rhoto_IFO0880_4|13990
+rt5633	14001	FUM1	YPL262W	matched	gene_5633	scaffold_5	558102	560375	+	jgi.p|Rhoto_IFO0880_4|14001
+rt5634	14002	GLG1	YKR058W	matched	gene_5634	scaffold_5	560613	563450	+	jgi.p|Rhoto_IFO0880_4|14002
+rt5646	14014	BAT2	YJR148W	matched	gene_5646	scaffold_5	586349	588423	-	jgi.p|Rhoto_IFO0880_4|14014
+rt5654	14022	ICL1	YER065C	matched	gene_5654	scaffold_5	605026	607671	-	jgi.p|Rhoto_IFO0880_4|14022
+rt5655	14023	SPO14	YKR031C	matched	gene_5655	scaffold_5	607672	615474	-	jgi.p|Rhoto_IFO0880_4|14023
+rt5669	14037	ARO2	YGL148W	matched	gene_5669	scaffold_5	650877	652853	-	jgi.p|Rhoto_IFO0880_4|14037
+rt5672	14040		YLR285W	matched	gene_5672	scaffold_5	661581	662502	+	jgi.p|Rhoto_IFO0880_4|14040
+rt5681	14049	CAX4	YGR036C	matched	gene_5681	scaffold_5	678561	679797	+	jgi.p|Rhoto_IFO0880_4|14049
+rt5684	14052			matched	gene_5684	scaffold_5	687952	689465	-	jgi.p|Rhoto_IFO0880_4|14052
+rt5693	14061	PEX11	YOL147C	matched	gene_5693	scaffold_5	704825	706207	-	jgi.p|Rhoto_IFO0880_4|14061
+rt5702	14070	ACADSB_rt		matched	gene_5702	scaffold_5	721729	724211	+	jgi.p|Rhoto_IFO0880_4|14070
+rt5713	14081			matched	gene_5713	scaffold_5	754752	755900	+	jgi.p|Rhoto_IFO0880_4|14081
+rt5719	14087	LYS1	YIR034C	matched	gene_5719	scaffold_5	765691	767240	+	jgi.p|Rhoto_IFO0880_4|14087
+rt5724	14092	LAS21	YJL062W	matched	gene_5724	scaffold_5	776159	779515	-	jgi.p|Rhoto_IFO0880_4|14092
+rt5734	14102		YDR371W	matched	gene_5734	scaffold_5	805175	807034	-	jgi.p|Rhoto_IFO0880_4|14102
+rt5740	14108	SFA1	YDL168W	matched	gene_5740	scaffold_5	820833	822719	+	jgi.p|Rhoto_IFO0880_4|14108
+rt5751	14119	SUL1	YBR294W	matched	gene_5751	scaffold_5	855445	858586	-	jgi.p|Rhoto_IFO0880_4|14119
+rt5758	14126	LAT1	YNL071W	matched	gene_5758	scaffold_5	874325	876018	-	jgi.p|Rhoto_IFO0880_4|14126
+rt5764	14132			matched	gene_5764	scaffold_5	886394	887852	-	jgi.p|Rhoto_IFO0880_4|14132
+rt5771	14139	FAB1	YFR019W	matched	gene_5771	scaffold_5	905062	913450	+	jgi.p|Rhoto_IFO0880_4|14139
+rt5790	14158		YKL094W	matched	gene_5790	scaffold_5	945871	947624	-	jgi.p|Rhoto_IFO0880_4|14158
+rt5791	14159	FLX1	YIL134W	matched	gene_5791	scaffold_5	947625	949408	+	jgi.p|Rhoto_IFO0880_4|14159
+rt5794	14162	ICL2	YPR006C	matched	gene_5794	scaffold_5	955408	957602	+	jgi.p|Rhoto_IFO0880_4|14162
+rt5802	14170	ALG14	YBR070C	matched	gene_5802	scaffold_5	974820	975968	-	jgi.p|Rhoto_IFO0880_4|14170
+rt5811	14179	HEM12	YDR047W	matched	gene_5811	scaffold_5	992127	993649	+	jgi.p|Rhoto_IFO0880_4|14179
+rt5813	14181	PSO2	YMR137C	matched	gene_5813	scaffold_5	996895	1000734	-	jgi.p|Rhoto_IFO0880_4|14181
+rt5815	14183			matched	gene_5815	scaffold_5	1005978	1008263	+	jgi.p|Rhoto_IFO0880_4|14183
+rt5817	14185	CAB1	YDR531W	matched	gene_5817	scaffold_5	1013045	1015703	-	jgi.p|Rhoto_IFO0880_4|14185
+rt5827	14195	PHA2	YNL316C	matched	gene_5827	scaffold_5	1035270	1036452	-	jgi.p|Rhoto_IFO0880_4|14195
+rt5828	14196		YKR009C	matched	gene_5828	scaffold_5	1036503	1038002	+	jgi.p|Rhoto_IFO0880_4|14196
+rt5829	14197	HEM13	YDR044W	matched	gene_5829	scaffold_5	1037989	1039932	-	jgi.p|Rhoto_IFO0880_4|14197
+rt5845	14213		YJR096W	matched	gene_5845	scaffold_5	1072070	1073590	+	jgi.p|Rhoto_IFO0880_4|14213
+rt5857	14225	DIA4	YHR011W	matched	gene_5857	scaffold_5	1099938	1101615	+	jgi.p|Rhoto_IFO0880_4|14225
+rt5861	14229	GAP1	YKR039W	matched	gene_5861	scaffold_5	1105736	1108814	-	jgi.p|Rhoto_IFO0880_4|14229
+rt5869	14237	RNR2	YJL026W	matched	gene_5869	scaffold_5	1124623	1126644	-	jgi.p|Rhoto_IFO0880_4|14237
+rt5873	14241	FUR1	YHR128W	matched	gene_5873	scaffold_5	1135919	1137430	+	jgi.p|Rhoto_IFO0880_4|14241
+rt5877	14245	CAT2	YML042W	matched	gene_5877	scaffold_5	1144379	1146733	+	jgi.p|Rhoto_IFO0880_4|14245
+rt5879	14247	YEH2	YLR020C	matched	gene_5879	scaffold_5	1149162	1152280	+	jgi.p|Rhoto_IFO0880_4|14247
+rt5884	14252	ARO1	YDR127W	matched	gene_5884	scaffold_5	1160484	1165962	-	jgi.p|Rhoto_IFO0880_4|14252
+rt5888	14256	GPH1	YPR160W	matched	gene_5888	scaffold_5	1171890	1175723	+	jgi.p|Rhoto_IFO0880_4|14256
+rt5890	14258	DPS1	YLL018C	matched	gene_5890	scaffold_5	1177471	1180182	-	jgi.p|Rhoto_IFO0880_4|14258
+rt5891	14259	ADE5,7	YGL234W	matched	gene_5891	scaffold_5	1182304	1185279	+	jgi.p|Rhoto_IFO0880_4|14259
+rt5893	14261	ACP1	YKL192C	matched	gene_5893	scaffold_5	1185852	1186834	+	jgi.p|Rhoto_IFO0880_4|14261
+rt5909	14277	PAN5	YHR063C	matched	gene_5909	scaffold_5	1220334	1222837	-	jgi.p|Rhoto_IFO0880_4|14277
+rt5913	14281	AAT1	YLR027C	matched	gene_5913	scaffold_5	1230072	1231795	-	jgi.p|Rhoto_IFO0880_4|14281
+rt5934	14302	MRS4,YEA6	YKR052C,YEL006W	matched	gene_5934	scaffold_5	1268889	1270479	-	jgi.p|Rhoto_IFO0880_4|14302
+rt5941	14309	NTE1	YML059C	matched	gene_5941	scaffold_5	1283983	1289739	+	jgi.p|Rhoto_IFO0880_4|14309
+rt5949	14317	TGL2	YDR058C	matched	gene_5949	scaffold_5	1307472	1308620	-	jgi.p|Rhoto_IFO0880_4|14317
+rt5966	14334			matched	gene_5966	scaffold_5	1346683	1347941	+	jgi.p|Rhoto_IFO0880_4|14334
+rt5972	14340	FUN12	YAL035W	matched	gene_5972	scaffold_5	1354953	1359561	-	jgi.p|Rhoto_IFO0880_4|14340
+rt6000	14368		YDR109C	matched	gene_6000	scaffold_5	1422881	1426049	+	jgi.p|Rhoto_IFO0880_4|14368
+rt6001	14369		YPR127W	matched	gene_6001	scaffold_5	1426118	1427755	-	jgi.p|Rhoto_IFO0880_4|14369
+rt6009	14377	FOL1	YNL256W	matched	gene_6009	scaffold_5	1442140	1444838	-	jgi.p|Rhoto_IFO0880_4|14377
+rt6050	14418	NUBM_rt		matched	gene_6050	scaffold_5	1521456	1523743	-	jgi.p|Rhoto_IFO0880_4|14418
+rt6068	14436	DEG1	YFL001W	matched	gene_6068	scaffold_5	1565061	1567411	+	jgi.p|Rhoto_IFO0880_4|14436
+rt6091	14459			matched	gene_6091	scaffold_5	1626072	1627990	-	jgi.p|Rhoto_IFO0880_4|14459
+rt6095	14463	YBT4_rt		matched	gene_6095	scaffold_5	1636793	1643699	+	jgi.p|Rhoto_IFO0880_4|14463
+rt6112	14480		YBR019C	matched	gene_6112	scaffold_6	17714	19844	-	jgi.p|Rhoto_IFO0880_4|14480
+rt6131	14499	PGL1_rt		matched	gene_6131	scaffold_6	78652	80154	+	jgi.p|Rhoto_IFO0880_4|14499
+rt6162	14530	DOT1	YDR440W	matched	gene_6162	scaffold_6	145500	148477	+	jgi.p|Rhoto_IFO0880_4|14530
+rt6173	14541	CHS3	YBR023C	matched	gene_6173	scaffold_6	172279	176176	-	jgi.p|Rhoto_IFO0880_4|14541
+rt6177	14545	BUD16	YEL029C	matched	gene_6177	scaffold_6	183334	184793	+	jgi.p|Rhoto_IFO0880_4|14545
+rt6186	14554	PSD1	YNL169C	matched	gene_6186	scaffold_6	205020	207367	-	jgi.p|Rhoto_IFO0880_4|14554
+rt6190	14558	FCY2	YER056C	matched	gene_6190	scaffold_6	215040	217246	-	jgi.p|Rhoto_IFO0880_4|14558
+rt6191	14559	FCY1	YPR062W	matched	gene_6191	scaffold_6	218019	218832	+	jgi.p|Rhoto_IFO0880_4|14559
+rt6197	14565	MSE1	YOL033W	matched	gene_6197	scaffold_6	227158	229573	-	jgi.p|Rhoto_IFO0880_4|14565
+rt6199	14567	ACAD11_Nterm_rt		matched	gene_6199	scaffold_6	230911	232731	-	jgi.p|Rhoto_IFO0880_4|14567
+rt6206	14574	NRK1	YNL129W	matched	gene_6206	scaffold_6	246466	247996	-	jgi.p|Rhoto_IFO0880_4|14574
+rt6208	14576	GPD2	YOL059W	matched	gene_6208	scaffold_6	249566	251082	-	jgi.p|Rhoto_IFO0880_4|14576
+rt6217	14585			matched	gene_6217	scaffold_6	275731	276667	-	jgi.p|Rhoto_IFO0880_4|14585
+rt6229	14597	ACS2,ACS1	YLR153C,YAL054C	matched	gene_6229	scaffold_6	302311	305531	-	jgi.p|Rhoto_IFO0880_4|14597
+rt6232	14600	ACO2	YJL200C	matched	gene_6232	scaffold_6	308771	312121	+	jgi.p|Rhoto_IFO0880_4|14600
+rt6234	14602	PUT1	YLR142W	matched	gene_6234	scaffold_6	315698	317882	+	jgi.p|Rhoto_IFO0880_4|14602
+rt6242	14610	BAT1	YHR208W	matched	gene_6242	scaffold_6	335352	337546	+	jgi.p|Rhoto_IFO0880_4|14610
+rt6247	14615	GET3	YDL100C	matched	gene_6247	scaffold_6	348140	350089	+	jgi.p|Rhoto_IFO0880_4|14615
+rt6249	14617		YLR020C	matched	gene_6249	scaffold_6	351854	354817	+	jgi.p|Rhoto_IFO0880_4|14617
+rt6255	14623		YLR307W	matched	gene_6255	scaffold_6	365616	367386	-	jgi.p|Rhoto_IFO0880_4|14623
+rt6258	14626	ILV3	YJR016C	matched	gene_6258	scaffold_6	371903	374480	-	jgi.p|Rhoto_IFO0880_4|14626
+rt6259	14627	CDA2	YLR308W	matched	gene_6259	scaffold_6	374935	377492	+	jgi.p|Rhoto_IFO0880_4|14627
+rt6294	14662	HOM3	YER052C	matched	gene_6294	scaffold_6	460272	462518	+	jgi.p|Rhoto_IFO0880_4|14662
+rt6298	14666	ALG1	YBR110W	matched	gene_6298	scaffold_6	471918	473952	-	jgi.p|Rhoto_IFO0880_4|14666
+rt6341	14709	WRS1	YOL097C	matched	gene_6341	scaffold_6	587053	588639	+	jgi.p|Rhoto_IFO0880_4|14709
+rt6350	14718	HEM3	YDL205C	matched	gene_6350	scaffold_6	608103	610706	+	jgi.p|Rhoto_IFO0880_4|14718
+rt6356	14724	DAL2	YIR029W	matched	gene_6356	scaffold_6	622394	625268	-	jgi.p|Rhoto_IFO0880_4|14724
+rt6375	14743	SGA1	YIL099W	matched	gene_6375	scaffold_6	666439	669094	-	jgi.p|Rhoto_IFO0880_4|14743
+rt6386	14754		YAL049C	matched	gene_6386	scaffold_6	690422	691856	+	jgi.p|Rhoto_IFO0880_4|14754
+rt6406	14774	TPO2	YGR138C	matched	gene_6406	scaffold_6	736897	739297	+	jgi.p|Rhoto_IFO0880_4|14774
+rt6409	14777		YDR371W	matched	gene_6409	scaffold_6	741683	744141	-	jgi.p|Rhoto_IFO0880_4|14777
+rt6418	14786	ATP4	YPL078C	matched	gene_6418	scaffold_6	760341	761286	+	jgi.p|Rhoto_IFO0880_4|14786
+rt6420	14788	BNA7	YDR428C	matched	gene_6420	scaffold_6	764002	765243	-	jgi.p|Rhoto_IFO0880_4|14788
+rt6434	14802		YBR222C	matched	gene_6434	scaffold_6	791617	794117	+	jgi.p|Rhoto_IFO0880_4|14802
+rt6435	14803	MET7	YOR241W	matched	gene_6435	scaffold_6	794091	796323	-	jgi.p|Rhoto_IFO0880_4|14803
+rt6437	14805	ECHm_rt		matched	gene_6437	scaffold_6	797846	799494	-	jgi.p|Rhoto_IFO0880_4|14805
+rt6458	14826	SUC2	YIL162W	matched	gene_6458	scaffold_6	835023	837288	-	jgi.p|Rhoto_IFO0880_4|14826
+rt6468	14836	GEF1	YJR040W	matched	gene_6468	scaffold_6	853650	857972	+	jgi.p|Rhoto_IFO0880_4|14836
+rt6471	14839		YJL126W	matched	gene_6471	scaffold_6	865988	867949	+	jgi.p|Rhoto_IFO0880_4|14839
+rt6476	14844	YBT3_rt		matched	gene_6476	scaffold_6	874196	881716	-	jgi.p|Rhoto_IFO0880_4|14844
+rt6481	14849	CAB4	YGR277C	matched	gene_6481	scaffold_6	891946	893385	+	jgi.p|Rhoto_IFO0880_4|14849
+rt6485	14853		YJR148W	matched	gene_6485	scaffold_6	898441	899753	+	jgi.p|Rhoto_IFO0880_4|14853
+rt6488	14856	LYS20,LYS21	YDL182W,YDL131W	matched	gene_6488	scaffold_6	905056	907628	+	jgi.p|Rhoto_IFO0880_4|14856
+rt6498	14866	URA1	YKL216W	matched	gene_6498	scaffold_6	929510	931075	+	jgi.p|Rhoto_IFO0880_4|14866
+rt6500	14868	TEF1,TEF2	YPR080W,YBR118W	matched	gene_6500	scaffold_6	933472	935504	+	jgi.p|Rhoto_IFO0880_4|14868
+rt6501	14869	ATG22	YCL038C	matched	gene_6501	scaffold_6	935425	937792	-	jgi.p|Rhoto_IFO0880_4|14869
+rt6510	14878	ARG8	YOL140W	matched	gene_6510	scaffold_6	955376	957395	-	jgi.p|Rhoto_IFO0880_4|14878
+rt6512	14880	YMR1	YJR110W	matched	gene_6512	scaffold_6	960935	963520	+	jgi.p|Rhoto_IFO0880_4|14880
+rt6518	14886			matched	gene_6518	scaffold_6	982365	985122	-	jgi.p|Rhoto_IFO0880_4|14886
+rt6543	14911	SNQ2	YDR011W	matched	gene_6543	scaffold_6	1039510	1046576	-	jgi.p|Rhoto_IFO0880_4|14911
+rt6544	14912	ATP7	YKL016C	matched	gene_6544	scaffold_6	1046577	1048185	-	jgi.p|Rhoto_IFO0880_4|14912
+rt6546	14914	LEU1	YGL009C	matched	gene_6546	scaffold_6	1050492	1053453	-	jgi.p|Rhoto_IFO0880_4|14914
+rt6557	14925	NIT3	YLR351C	matched	gene_6557	scaffold_6	1088789	1090275	-	jgi.p|Rhoto_IFO0880_4|14925
+rt6574	14942		YGL159W	matched	gene_6574	scaffold_6	1137954	1139326	-	jgi.p|Rhoto_IFO0880_4|14942
+rt6582	14950		YML054C	matched	gene_6582	scaffold_6	1153444	1155862	+	jgi.p|Rhoto_IFO0880_4|14950
+rt6588	14956	PSA1	YDL055C	matched	gene_6588	scaffold_6	1167601	1169928	-	jgi.p|Rhoto_IFO0880_4|14956
+rt6589	14957	ERS1	YCR075C	matched	gene_6589	scaffold_6	1169937	1171490	-	jgi.p|Rhoto_IFO0880_4|14957
+rt6592	14960		YBR038W	matched	gene_6592	scaffold_6	1176865	1181556	+	jgi.p|Rhoto_IFO0880_4|14960
+rt6603	14971	VMA8	YEL051W	matched	gene_6603	scaffold_6	1208619	1210350	+	jgi.p|Rhoto_IFO0880_4|14971
+rt6611	14979	ALG8	YOR067C	matched	gene_6611	scaffold_6	1240892	1243255	+	jgi.p|Rhoto_IFO0880_4|14979
+rt6640	15008	PGA3	YML125C	matched	gene_6640	scaffold_6	1322487	1325707	+	jgi.p|Rhoto_IFO0880_4|15008
+rt6644	15012	FCY21,FCY2	YER060W,YER056C	matched	gene_6644	scaffold_6	1332034	1334144	+	jgi.p|Rhoto_IFO0880_4|15012
+rt6665	15033	ADE6	YGR061C	matched	gene_6665	scaffold_6	1389385	1393556	+	jgi.p|Rhoto_IFO0880_4|15033
+rt6669	15037	DOT5	YIL010W	matched	gene_6669	scaffold_6	1407006	1408136	+	jgi.p|Rhoto_IFO0880_4|15037
+rt6691	15059	TMT1	YER175C	matched	gene_6691	scaffold_6	1454596	1456252	-	jgi.p|Rhoto_IFO0880_4|15059
+rt6692	15060	AIM17	YHL021C	matched	gene_6692	scaffold_6	1456937	1457982	+	jgi.p|Rhoto_IFO0880_4|15060
+rt6698	15066	CAR2	YLR438W	matched	gene_6698	scaffold_6	1476138	1478780	-	jgi.p|Rhoto_IFO0880_4|15066
+rt6702	15070	DAL5	YJR152W	matched	gene_6702	scaffold_6	1485635	1488081	+	jgi.p|Rhoto_IFO0880_4|15070
+rt6718	15086	LSB6	YJL100W	matched	gene_6718	scaffold_6	1526282	1529015	-	jgi.p|Rhoto_IFO0880_4|15086
+rt6727	15095		YHR128W	matched	gene_6727	scaffold_7	3524	4996	-	jgi.p|Rhoto_IFO0880_4|15095
+rt6741	15109	TRP2	YER090W	matched	gene_6741	scaffold_7	38371	40741	+	jgi.p|Rhoto_IFO0880_4|15109
+rt6753	15121	PIS1	YPR113W	matched	gene_6753	scaffold_7	60649	62607	-	jgi.p|Rhoto_IFO0880_4|15121
+rt6761	15129	ADK2	YER170W	matched	gene_6761	scaffold_7	78850	80260	+	jgi.p|Rhoto_IFO0880_4|15129
+rt6769	15137	ASN2	YGR124W	matched	gene_6769	scaffold_7	94351	96715	-	jgi.p|Rhoto_IFO0880_4|15137
+rt6785	15153	GPI1	YGR216C	matched	gene_6785	scaffold_7	123273	125638	-	jgi.p|Rhoto_IFO0880_4|15153
+rt6791	15159	STT4	YLR305C	matched	gene_6791	scaffold_7	136109	143352	+	jgi.p|Rhoto_IFO0880_4|15159
+rt6799	15167	GND2	YGR256W	matched	gene_6799	scaffold_7	163189	165797	-	jgi.p|Rhoto_IFO0880_4|15167
+rt6800	15168	CERS2_rt		matched	gene_6800	scaffold_7	165859	167905	-	jgi.p|Rhoto_IFO0880_4|15168
+rt6811	15179	NUEM_rt		matched	gene_6811	scaffold_7	194452	196158	+	jgi.p|Rhoto_IFO0880_4|15179
+rt6812	15180			matched	gene_6812	scaffold_7	196368	197656	-	jgi.p|Rhoto_IFO0880_4|15180
+rt6816	15184	GCV3	YAL044C	matched	gene_6816	scaffold_7	202014	202846	-	jgi.p|Rhoto_IFO0880_4|15184
+rt6820	15188	PRO1	YDR300C	matched	gene_6820	scaffold_7	207707	209492	+	jgi.p|Rhoto_IFO0880_4|15188
+rt6827	15195	FBP26	YJL155C	matched	gene_6827	scaffold_7	220677	223668	-	jgi.p|Rhoto_IFO0880_4|15195
+rt6850	15218	EHD3	YDR036C	matched	gene_6850	scaffold_7	271975	274105	+	jgi.p|Rhoto_IFO0880_4|15218
+rt6860	15228	POTx2_rt		matched	gene_6860	scaffold_7	299437	301407	+	jgi.p|Rhoto_IFO0880_4|15228
+rt6863	15231	QCR9	YGR183C	matched	gene_6863	scaffold_7	305501	306023	-	jgi.p|Rhoto_IFO0880_4|15231
+rt6869	15237	COQ2	YNR041C	matched	gene_6869	scaffold_7	314323	315416	+	jgi.p|Rhoto_IFO0880_4|15237
+rt6872	15240	IAH1	YOR126C	matched	gene_6872	scaffold_7	325558	326894	+	jgi.p|Rhoto_IFO0880_4|15240
+rt6880	15248		YNL277W	matched	gene_6880	scaffold_7	342593	344205	-	jgi.p|Rhoto_IFO0880_4|15248
+rt6884	15252	CDC8	YJR057W	matched	gene_6884	scaffold_7	350438	351511	+	jgi.p|Rhoto_IFO0880_4|15252
+rt6885	15253	INP52,INP53	YNL106C,YOR109W	matched	gene_6885	scaffold_7	351614	354932	-	jgi.p|Rhoto_IFO0880_4|15253
+rt6899	15267			matched	gene_6899	scaffold_7	384781	387138	-	jgi.p|Rhoto_IFO0880_4|15267
+rt6908	15276	AACS_rt		matched	gene_6908	scaffold_7	405479	408297	-	jgi.p|Rhoto_IFO0880_4|15276
+rt6915	15283			matched	gene_6915	scaffold_7	424136	426200	+	jgi.p|Rhoto_IFO0880_4|15283
+rt6932	15300	ADE4	YMR300C	matched	gene_6932	scaffold_7	463755	466281	+	jgi.p|Rhoto_IFO0880_4|15300
+rt6937	15305	CTA1	YDR256C	matched	gene_6937	scaffold_7	476107	478851	+	jgi.p|Rhoto_IFO0880_4|15305
+rt6941	15309	VPH1,STV1	YOR270C,YMR054W	matched	gene_6941	scaffold_7	487240	491070	-	jgi.p|Rhoto_IFO0880_4|15309
+rt6946	15314	SUR2	YDR297W	matched	gene_6946	scaffold_7	499049	500700	-	jgi.p|Rhoto_IFO0880_4|15314
+rt6960	15328	OXP1	YKL215C	matched	gene_6960	scaffold_7	540479	543927	+	jgi.p|Rhoto_IFO0880_4|15328
+rt6971	15339	TRX2	YGR209C	matched	gene_6971	scaffold_7	567242	568041	-	jgi.p|Rhoto_IFO0880_4|15339
+rt6972	15340	INP53,INP52	YOR109W,YNL106C	matched	gene_6972	scaffold_7	568176	572419	+	jgi.p|Rhoto_IFO0880_4|15340
+rt6980	15348			matched	gene_6980	scaffold_7	588566	590751	+	jgi.p|Rhoto_IFO0880_4|15348
+rt6983	15351	VMA1	YDL185W	matched	gene_6983	scaffold_7	596681	599574	+	jgi.p|Rhoto_IFO0880_4|15351
+rt6998	15366	MIS1	YBR084W	matched	gene_6998	scaffold_7	632045	636153	+	jgi.p|Rhoto_IFO0880_4|15366
+rt7001	15369	INP53	YOR109W	matched	gene_7001	scaffold_7	642201	644311	-	jgi.p|Rhoto_IFO0880_4|15369
+rt7036	15404	SER1	YOR184W	matched	gene_7036	scaffold_7	720775	722475	+	jgi.p|Rhoto_IFO0880_4|15404
+rt7041	15409		YDL124W	matched	gene_7041	scaffold_7	733533	735248	+	jgi.p|Rhoto_IFO0880_4|15409
+rt7049	15417	INP52	YNL106C	matched	gene_7049	scaffold_7	758628	760981	+	jgi.p|Rhoto_IFO0880_4|15417
+rt7050	15418		YBR019C	matched	gene_7050	scaffold_7	761012	763011	-	jgi.p|Rhoto_IFO0880_4|15418
+rt7052	15420	FBA1	YKL060C	matched	gene_7052	scaffold_7	764364	766391	+	jgi.p|Rhoto_IFO0880_4|15420
+rt7055	15423	FBP1	YLR377C	matched	gene_7055	scaffold_7	774065	776036	-	jgi.p|Rhoto_IFO0880_4|15423
+rt7056	15424	FMP41	YNL168C	matched	gene_7056	scaffold_7	776208	777852	+	jgi.p|Rhoto_IFO0880_4|15424
+rt7057	15425		YOR283W	matched	gene_7057	scaffold_7	777696	779207	+	jgi.p|Rhoto_IFO0880_4|15425
+rt7067	15435	SCT1	YBL011W	matched	gene_7067	scaffold_7	800533	803766	-	jgi.p|Rhoto_IFO0880_4|15435
+rt7068	15436		YBR221C	matched	gene_7068	scaffold_7	804244	806337	+	jgi.p|Rhoto_IFO0880_4|15436
+rt7070	15438	ADH3	YMR083W	matched	gene_7070	scaffold_7	812673	814209	+	jgi.p|Rhoto_IFO0880_4|15438
+rt7081	15449			matched	gene_7081	scaffold_7	836359	838045	-	jgi.p|Rhoto_IFO0880_4|15449
+rt7110	15478	ADH5	YBR145W	matched	gene_7110	scaffold_7	906529	908168	-	jgi.p|Rhoto_IFO0880_4|15478
+rt7114	15482	GLR1	YPL091W	matched	gene_7114	scaffold_7	912924	915354	-	jgi.p|Rhoto_IFO0880_4|15482
+rt7115	15483	MET12	YGL125W	matched	gene_7115	scaffold_7	915418	918163	-	jgi.p|Rhoto_IFO0880_4|15483
+rt7120	15488	LEU9,LEU4	YOR108W,YNL104C	matched	gene_7120	scaffold_7	925518	928342	-	jgi.p|Rhoto_IFO0880_4|15488
+rt7128	15496	ADK1	YDR226W	matched	gene_7128	scaffold_7	944052	945587	-	jgi.p|Rhoto_IFO0880_4|15496
+rt7131	15499	YLH47	YPR125W	matched	gene_7131	scaffold_7	949725	952668	+	jgi.p|Rhoto_IFO0880_4|15499
+rt7136	15504	GRS1	YBR121C	matched	gene_7136	scaffold_7	961109	964008	+	jgi.p|Rhoto_IFO0880_4|15504
+rt7138	15506	RIB2	YOL066C	matched	gene_7138	scaffold_7	968699	969330	+	jgi.p|Rhoto_IFO0880_4|15506
+rt7150	15518	MSM1	YGR171C	matched	gene_7150	scaffold_7	999141	1001312	+	jgi.p|Rhoto_IFO0880_4|15518
+rt7165	15533	MSW1	YDR268W	matched	gene_7165	scaffold_7	1031482	1033004	+	jgi.p|Rhoto_IFO0880_4|15533
+rt7177	15545	INP51	YIL002C	matched	gene_7177	scaffold_7	1057155	1058710	+	jgi.p|Rhoto_IFO0880_4|15545
+rt7188	15556	ISM1	YPL040C	matched	gene_7188	scaffold_7	1079330	1083639	-	jgi.p|Rhoto_IFO0880_4|15556
+rt7201	15569	KRE2	YDR483W	matched	gene_7201	scaffold_7	1111640	1113832	-	jgi.p|Rhoto_IFO0880_4|15569
+rt7207	15575	AYR1_rt		matched	gene_7207	scaffold_7	1122049	1123916	-	jgi.p|Rhoto_IFO0880_4|15575
+rt7216	15584	PMA1	YGL008C	matched	gene_7216	scaffold_7	1150429	1154847	-	jgi.p|Rhoto_IFO0880_4|15584
+rt7217	15585	YAH1	YPL252C	matched	gene_7217	scaffold_7	1155308	1156514	-	jgi.p|Rhoto_IFO0880_4|15585
+rt7221	15589	ATP2	YJR121W	matched	gene_7221	scaffold_7	1162980	1165433	+	jgi.p|Rhoto_IFO0880_4|15589
+rt7226	15594	YER010C		matched	gene_7226	scaffold_7	1175154	1176749	-	jgi.p|Rhoto_IFO0880_4|15594
+rt7263	15631	TKL1_rt		matched	gene_7263	scaffold_7	1251489	1254335	+	jgi.p|Rhoto_IFO0880_4|15631
+rt7285	15653	ATO2,ADY2	YNR002C,YCR010C	matched	gene_7285	scaffold_7	1296567	1298156	+	jgi.p|Rhoto_IFO0880_4|15653
+rt7295	15663		YOR099W	matched	gene_7295	scaffold_7	1324982	1326744	+	jgi.p|Rhoto_IFO0880_4|15663
+rt7311	15679	YNK1	YKL067W	matched	gene_7311	scaffold_7	1372308	1373678	+	jgi.p|Rhoto_IFO0880_4|15679
+rt7313	15681	QCR7	YDR529C	matched	gene_7313	scaffold_7	1375991	1377128	-	jgi.p|Rhoto_IFO0880_4|15681
+rt7317	15685	ILV2	YMR108W	matched	gene_7317	scaffold_7	1382254	1385199	-	jgi.p|Rhoto_IFO0880_4|15685
+rt7325	15693	PYC1	YGL062W	matched	gene_7325	scaffold_8	10926	12349	-	jgi.p|Rhoto_IFO0880_4|15693
+rt7326	15694			matched	gene_7326	scaffold_8	12445	14992	-	jgi.p|Rhoto_IFO0880_4|15694
+rt7329	15697	FRE7,FRE6	YOL152W,YLL051C	matched	gene_7329	scaffold_8	19651	22039	-	jgi.p|Rhoto_IFO0880_4|15697
+rt7337	15705			matched	gene_7337	scaffold_8	32836	35183	-	jgi.p|Rhoto_IFO0880_4|15705
+rt7338	15706			matched	gene_7338	scaffold_8	35529	37856	-	jgi.p|Rhoto_IFO0880_4|15706
+rt7344	15712	CYS4	YGR155W	matched	gene_7344	scaffold_8	46677	48862	-	jgi.p|Rhoto_IFO0880_4|15712
+rt7345	15713	GLT1	YDL171C	matched	gene_7345	scaffold_8	49119	56418	-	jgi.p|Rhoto_IFO0880_4|15713
+rt7353	15721	PGK1	YCR012W	matched	gene_7353	scaffold_8	75021	77277	+	jgi.p|Rhoto_IFO0880_4|15721
+rt7368	15736	SUL2,SUL1	YLR092W,YBR294W	matched	gene_7368	scaffold_8	107309	110902	-	jgi.p|Rhoto_IFO0880_4|15736
+rt7373	15741			matched	gene_7373	scaffold_8	119813	122438	-	jgi.p|Rhoto_IFO0880_4|15741
+rt7376	15744		YLR345W	matched	gene_7376	scaffold_8	128141	130355	-	jgi.p|Rhoto_IFO0880_4|15744
+rt7380	15748	FAA3	YOR317W	matched	gene_7380	scaffold_8	136989	140179	-	jgi.p|Rhoto_IFO0880_4|15748
+rt7383	15751			matched	gene_7383	scaffold_8	149650	152622	-	jgi.p|Rhoto_IFO0880_4|15751
+rt7388	15756	GUA1	YMR217W	matched	gene_7388	scaffold_8	161059	163298	-	jgi.p|Rhoto_IFO0880_4|15756
+rt7390	15758	QCR6	YFR033C	matched	gene_7390	scaffold_8	168735	169746	-	jgi.p|Rhoto_IFO0880_4|15758
+rt7391	15759	MHT1	YLL062C	matched	gene_7391	scaffold_8	169814	171234	+	jgi.p|Rhoto_IFO0880_4|15759
+rt7394	15762		YBR241C	matched	gene_7394	scaffold_8	174793	177818	-	jgi.p|Rhoto_IFO0880_4|15762
+rt7405	15773	MPC3	YGR243W	matched	gene_7405	scaffold_8	198816	200047	-	jgi.p|Rhoto_IFO0880_4|15773
+rt7415	15783		YML042W	matched	gene_7415	scaffold_8	224669	227280	-	jgi.p|Rhoto_IFO0880_4|15783
+rt7423	15791	PDC1	YLR044C	matched	gene_7423	scaffold_8	241752	244702	-	jgi.p|Rhoto_IFO0880_4|15791
+rt7437	15805	ADE13	YLR359W	matched	gene_7437	scaffold_8	276324	278607	-	jgi.p|Rhoto_IFO0880_4|15805
+rt7438	15806			matched	gene_7438	scaffold_8	278765	280421	-	jgi.p|Rhoto_IFO0880_4|15806
+rt7439	15807	DUR3	YHL016C	matched	gene_7439	scaffold_8	281348	284451	+	jgi.p|Rhoto_IFO0880_4|15807
+rt7460	15828		YBR023C	matched	gene_7460	scaffold_8	327293	332682	-	jgi.p|Rhoto_IFO0880_4|15828
+rt7461	15829	MDE1	YJR024C	matched	gene_7461	scaffold_8	332723	334762	-	jgi.p|Rhoto_IFO0880_4|15829
+rt7471	15839	ARO8	YGL202W	matched	gene_7471	scaffold_8	361417	364152	-	jgi.p|Rhoto_IFO0880_4|15839
+rt7477	15845	FTR1	YER145C	matched	gene_7477	scaffold_8	380262	382463	+	jgi.p|Rhoto_IFO0880_4|15845
+rt7480	15848	THS1	YIL078W	matched	gene_7480	scaffold_8	384553	387613	+	jgi.p|Rhoto_IFO0880_4|15848
+rt7489	15857	ISC1	YER019W	matched	gene_7489	scaffold_8	407979	409638	-	jgi.p|Rhoto_IFO0880_4|15857
+rt7496	15864	NUCM_rt		matched	gene_7496	scaffold_8	427695	430484	+	jgi.p|Rhoto_IFO0880_4|15864
+rt7506	15874	MIR1	YJR077C	matched	gene_7506	scaffold_8	452583	454480	+	jgi.p|Rhoto_IFO0880_4|15874
+rt7511	15879	IPP1	YBR011C	matched	gene_7511	scaffold_8	466994	468563	+	jgi.p|Rhoto_IFO0880_4|15879
+rt7512	15880	TIM11	YDR322C-A	matched	gene_7512	scaffold_8	468704	469780	-	jgi.p|Rhoto_IFO0880_4|15880
+rt7532	15900	MACS_rt		matched	gene_7532	scaffold_8	505603	507822	+	jgi.p|Rhoto_IFO0880_4|15900
+rt7537	15905	UGA1	YGR019W	matched	gene_7537	scaffold_8	514769	517121	+	jgi.p|Rhoto_IFO0880_4|15905
+rt7540	15908	BIO2	YGR286C	matched	gene_7540	scaffold_8	522577	524719	-	jgi.p|Rhoto_IFO0880_4|15908
+rt7555	15923	BNA2	YJR078W	matched	gene_7555	scaffold_8	552676	554845	-	jgi.p|Rhoto_IFO0880_4|15923
+rt7571	15939	FMS1	YMR020W	matched	gene_7571	scaffold_8	593980	595712	+	jgi.p|Rhoto_IFO0880_4|15939
+rt7574	15942	HUT1	YPL244C	matched	gene_7574	scaffold_8	600261	601984	-	jgi.p|Rhoto_IFO0880_4|15942
+rt7579	15947	NUPM_rt		matched	gene_7579	scaffold_8	608229	609631	+	jgi.p|Rhoto_IFO0880_4|15947
+rt7589	15957	POF1	YCL047C	matched	gene_7589	scaffold_8	629512	630543	+	jgi.p|Rhoto_IFO0880_4|15957
+rt7594	15962			matched	gene_7594	scaffold_8	640991	646168	+	jgi.p|Rhoto_IFO0880_4|15962
+rt7595	15963	VMA7	YGR020C	matched	gene_7595	scaffold_8	646302	647211	-	jgi.p|Rhoto_IFO0880_4|15963
+rt7599	15967	LSC2	YGR244C	matched	gene_7599	scaffold_8	652389	654524	-	jgi.p|Rhoto_IFO0880_4|15967
+rt7605	15973	NUIM_rt		matched	gene_7605	scaffold_8	662391	663965	+	jgi.p|Rhoto_IFO0880_4|15973
+rt7614	15982	CKI1	YLR133W	matched	gene_7614	scaffold_8	677486	680218	+	jgi.p|Rhoto_IFO0880_4|15982
+rt7616	15984	GSC2	YGR032W	matched	gene_7616	scaffold_8	684881	690807	+	jgi.p|Rhoto_IFO0880_4|15984
+rt7623	15991	HNM1	YGL077C	matched	gene_7623	scaffold_8	704159	706103	-	jgi.p|Rhoto_IFO0880_4|15991
+rt7624	15992		YNL168C	matched	gene_7624	scaffold_8	706675	708100	+	jgi.p|Rhoto_IFO0880_4|15992
+rt7626	15994			matched	gene_7626	scaffold_8	709338	711029	-	jgi.p|Rhoto_IFO0880_4|15994
+rt7643	16011		YKL215C	matched	gene_7643	scaffold_8	750756	753824	-	jgi.p|Rhoto_IFO0880_4|16011
+rt7648	16016	LYS4	YDR234W	matched	gene_7648	scaffold_8	760988	763693	+	jgi.p|Rhoto_IFO0880_4|16016
+rt7651	16019	TRX1	YLR043C	matched	gene_7651	scaffold_8	769234	769814	+	jgi.p|Rhoto_IFO0880_4|16019
+rt7662	16030	ALE1	YOR175C	matched	gene_7662	scaffold_8	788706	791047	-	jgi.p|Rhoto_IFO0880_4|16030
+rt7669	16037	CAT5	YOR125C	matched	gene_7669	scaffold_8	804596	805711	-	jgi.p|Rhoto_IFO0880_4|16037
+rt7678	16046	HPA2	YPR193C	matched	gene_7678	scaffold_8	821386	822078	+	jgi.p|Rhoto_IFO0880_4|16046
+rt7680	16048	TES1	YJR019C	matched	gene_7680	scaffold_8	823985	826180	+	jgi.p|Rhoto_IFO0880_4|16048
+rt7697	16065	BNA3,ALT2	YJL060W,YDR111C	matched	gene_7697	scaffold_8	862467	863875	-	jgi.p|Rhoto_IFO0880_4|16065
+rt7720	16088	PUS4	YNL292W	matched	gene_7720	scaffold_8	923899	925432	-	jgi.p|Rhoto_IFO0880_4|16088
+rt7726	16094		YDL174C	matched	gene_7726	scaffold_8	937338	939835	+	jgi.p|Rhoto_IFO0880_4|16094
+rt7760	16128		YDR036C	matched	gene_7760	scaffold_8	1005315	1006804	-	jgi.p|Rhoto_IFO0880_4|16128
+rt7761	16129	FAA5_rt		matched	gene_7761	scaffold_8	1006948	1009515	+	jgi.p|Rhoto_IFO0880_4|16129
+rt7776	16144	LSC1	YOR142W	matched	gene_7776	scaffold_8	1037504	1039464	+	jgi.p|Rhoto_IFO0880_4|16144
+rt7777	16145	ANT1	YPR128C	matched	gene_7777	scaffold_8	1039465	1041384	-	jgi.p|Rhoto_IFO0880_4|16145
+rt7813	16181	CAR1	YPL111W	matched	gene_7813	scaffold_8	1128546	1130717	+	jgi.p|Rhoto_IFO0880_4|16181
+rt7814	16182		YEL046C	matched	gene_7814	scaffold_8	1131255	1133156	+	jgi.p|Rhoto_IFO0880_4|16182
+rt7817	16185	STL5_rt		matched	gene_7817	scaffold_8	1135377	1138585	+	jgi.p|Rhoto_IFO0880_4|16185
+rt7819	16187	AVT1	YJR001W	matched	gene_7819	scaffold_8	1141998	1144705	+	jgi.p|Rhoto_IFO0880_4|16187
+rt7825	16193	APT1	YML022W	matched	gene_7825	scaffold_8	1153360	1154712	+	jgi.p|Rhoto_IFO0880_4|16193
+rt7828	16196	ARG1	YOL058W	matched	gene_7828	scaffold_8	1159151	1161238	-	jgi.p|Rhoto_IFO0880_4|16196
+rt7829	16197	COQ6	YGR255C	matched	gene_7829	scaffold_8	1161374	1163565	+	jgi.p|Rhoto_IFO0880_4|16197
+rt7835	16203	IDI1	YPL117C	matched	gene_7835	scaffold_8	1175352	1176737	-	jgi.p|Rhoto_IFO0880_4|16203
+rt7838	16206	TUM1	YOR251C	matched	gene_7838	scaffold_8	1179136	1180563	+	jgi.p|Rhoto_IFO0880_4|16206
+rt7840	16208	ARG7	YMR062C	matched	gene_7840	scaffold_8	1182545	1184451	-	jgi.p|Rhoto_IFO0880_4|16208
+rt7845	16213	THI6	YPL214C	matched	gene_7845	scaffold_8	1199840	1202125	+	jgi.p|Rhoto_IFO0880_4|16213
+rt7857	16225	TYR1	YBR166C	matched	gene_7857	scaffold_8	1232276	1233897	+	jgi.p|Rhoto_IFO0880_4|16225
+rt7872	16240	SIR2	YDL042C	matched	gene_7872	scaffold_8	1269732	1272370	+	jgi.p|Rhoto_IFO0880_4|16240
+rt7873	16241	TSC13	YDL015C	matched	gene_7873	scaffold_8	1272347	1274105	-	jgi.p|Rhoto_IFO0880_4|16241
+rt7877	16245	AAD14	YNL331C	matched	gene_7877	scaffold_8	1280772	1282226	+	jgi.p|Rhoto_IFO0880_4|16245
+rt7896	16264	RPE1	YJL121C	matched	gene_7896	scaffold_8	1324164	1325324	+	jgi.p|Rhoto_IFO0880_4|16264
+rt7899	16267	ARG2	YJL071W	matched	gene_7899	scaffold_8	1329365	1331583	-	jgi.p|Rhoto_IFO0880_4|16267
+rt7905	16273	PRO2	YOR323C	matched	gene_7905	scaffold_8	1344206	1345846	+	jgi.p|Rhoto_IFO0880_4|16273
+rt7907	16275	YPK9	YOR291W	matched	gene_7907	scaffold_8	1348898	1356379	-	jgi.p|Rhoto_IFO0880_4|16275
+rt7908	16276	PNP1	YLR209C	matched	gene_7908	scaffold_8	1356846	1359100	+	jgi.p|Rhoto_IFO0880_4|16276
+rt7910	16278	FSF1	YOR271C	matched	gene_7910	scaffold_8	1360031	1362386	+	jgi.p|Rhoto_IFO0880_4|16278
+rt7912	16280	HMT1	YBR034C	matched	gene_7912	scaffold_9	2661	4840	+	jgi.p|Rhoto_IFO0880_4|16280
+rt7913	16281	SDH1	YKL148C,YJL045W	matched	gene_7913	scaffold_9	4859	7651	-	jgi.p|Rhoto_IFO0880_4|16281
+rt7916	16284	HACDx_rt		matched	gene_7916	scaffold_9	14548	16356	-	jgi.p|Rhoto_IFO0880_4|16284
+rt7917	16285	RMT2	YDR465C	matched	gene_7917	scaffold_9	16142	18307	+	jgi.p|Rhoto_IFO0880_4|16285
+rt7919	16287	CDD1	YLR245C	matched	gene_7919	scaffold_9	21932	23726	-	jgi.p|Rhoto_IFO0880_4|16287
+rt7922	16290	DNM1	YLL001W	matched	gene_7922	scaffold_9	27039	30180	+	jgi.p|Rhoto_IFO0880_4|16290
+rt7955	16323	HFD1	YMR110C	matched	gene_7955	scaffold_9	93373	96355	+	jgi.p|Rhoto_IFO0880_4|16323
+rt7962	16330	ADI1	YMR009W	matched	gene_7962	scaffold_9	105517	106511	-	jgi.p|Rhoto_IFO0880_4|16330
+rt7991	16359	ATP1	YBL099W	matched	gene_7991	scaffold_9	160863	163732	+	jgi.p|Rhoto_IFO0880_4|16359
+rt8001	16369	INM2	YDR287W	matched	gene_8001	scaffold_9	183994	185593	+	jgi.p|Rhoto_IFO0880_4|16369
+rt8029	16397	VMA10	YHR039C-A	matched	gene_8029	scaffold_9	248612	249712	+	jgi.p|Rhoto_IFO0880_4|16397
+rt8036	16404	BPL1	YDL141W	matched	gene_8036	scaffold_9	279404	281646	+	jgi.p|Rhoto_IFO0880_4|16404
+rt8047	16415	CRD1	YDL142C	matched	gene_8047	scaffold_9	297613	298874	+	jgi.p|Rhoto_IFO0880_4|16415
+rt8055	16423	PUS1	YPL212C	matched	gene_8055	scaffold_9	312753	315203	-	jgi.p|Rhoto_IFO0880_4|16423
+rt8084	16452	SOR2,SOR1	YDL246C,YJR159W	matched	gene_8084	scaffold_9	381389	383609	-	jgi.p|Rhoto_IFO0880_4|16452
+rt8085	16453	SUR1	YPL057C	matched	gene_8085	scaffold_9	384174	386638	-	jgi.p|Rhoto_IFO0880_4|16453
+rt8092	16460	DGA1	YOR245C	matched	gene_8092	scaffold_9	399667	401929	+	jgi.p|Rhoto_IFO0880_4|16460
+rt8106	16474	TAZ1	YPR140W	matched	gene_8106	scaffold_9	425543	426745	-	jgi.p|Rhoto_IFO0880_4|16474
+rt8107	16475	URA7	YBL039C	matched	gene_8107	scaffold_9	426901	429746	-	jgi.p|Rhoto_IFO0880_4|16475
+rt8109	16477	LRO1	YNR008W	matched	gene_8109	scaffold_9	434477	437050	+	jgi.p|Rhoto_IFO0880_4|16477
+rt8116	16484	THI80	YOR143C	matched	gene_8116	scaffold_9	453489	454977	-	jgi.p|Rhoto_IFO0880_4|16484
+rt8131	16499		YJR131W	matched	gene_8131	scaffold_9	491788	495772	-	jgi.p|Rhoto_IFO0880_4|16499
+rt8135	16503	BTS1	YPL069C	matched	gene_8135	scaffold_9	500801	502496	+	jgi.p|Rhoto_IFO0880_4|16503
+rt8137	16505	DPH5	YLR172C	matched	gene_8137	scaffold_9	504927	506273	+	jgi.p|Rhoto_IFO0880_4|16505
+rt8139	16507			matched	gene_8139	scaffold_9	509232	510324	+	jgi.p|Rhoto_IFO0880_4|16507
+rt8143	16511	YSA1	YBR111C	matched	gene_8143	scaffold_9	514438	515697	-	jgi.p|Rhoto_IFO0880_4|16511
+rt8147	16515	ECHx_rt		matched	gene_8147	scaffold_9	525448	526970	-	jgi.p|Rhoto_IFO0880_4|16515
+rt8149	16517	ADH1	YOL086C	matched	gene_8149	scaffold_9	528792	530469	+	jgi.p|Rhoto_IFO0880_4|16517
+rt8152	16520		YML004C	matched	gene_8152	scaffold_9	536236	537504	-	jgi.p|Rhoto_IFO0880_4|16520
+rt8154	16522		YDL144C	matched	gene_8154	scaffold_9	539125	541090	+	jgi.p|Rhoto_IFO0880_4|16522
+rt8160	16528	VAS1	YGR094W	matched	gene_8160	scaffold_9	555073	559432	-	jgi.p|Rhoto_IFO0880_4|16528
+rt8174	16542		YKL182W	matched	gene_8174	scaffold_9	598532	600827	+	jgi.p|Rhoto_IFO0880_4|16542
+rt8181	16549	GRX2	YDR513W	matched	gene_8181	scaffold_9	614458	615266	-	jgi.p|Rhoto_IFO0880_4|16549
+rt8184	16552	APA2	YDR530C	matched	gene_8184	scaffold_9	616400	618387	-	jgi.p|Rhoto_IFO0880_4|16552
+rt8196	16564	TRP3	YKL211C	matched	gene_8196	scaffold_9	648467	651168	-	jgi.p|Rhoto_IFO0880_4|16564
+rt8212	16580	NNT1	YLR285W	matched	gene_8212	scaffold_9	680731	682087	-	jgi.p|Rhoto_IFO0880_4|16580
+rt8213	16581	MPC1	YGL080W	matched	gene_8213	scaffold_9	682088	683154	+	jgi.p|Rhoto_IFO0880_4|16581
+rt8214	16582	NI9M_rt		matched	gene_8214	scaffold_9	683243	684244	-	jgi.p|Rhoto_IFO0880_4|16582
+rt8223	16591	ERG9	YHR190W	matched	gene_8223	scaffold_9	707140	708844	+	jgi.p|Rhoto_IFO0880_4|16591
+rt8224	16592	PRS2	YER099C	matched	gene_8224	scaffold_9	709310	711523	+	jgi.p|Rhoto_IFO0880_4|16592
+rt8239	16607	CYB2	YML054C	matched	gene_8239	scaffold_9	738028	740752	+	jgi.p|Rhoto_IFO0880_4|16607
+rt8250	16618	MET17	YLR303W	matched	gene_8250	scaffold_9	764232	766227	-	jgi.p|Rhoto_IFO0880_4|16618
+rt8251	16619	FIG4	YNL325C	matched	gene_8251	scaffold_9	766880	770400	+	jgi.p|Rhoto_IFO0880_4|16619
+rt8255	16623		YMR099C	matched	gene_8255	scaffold_9	777622	779126	-	jgi.p|Rhoto_IFO0880_4|16623
+rt8262	16630	PYC2	YBR218C	matched	gene_8262	scaffold_9	792254	797377	-	jgi.p|Rhoto_IFO0880_4|16630
+rt8267	16635		YBR222C	matched	gene_8267	scaffold_9	806575	809428	+	jgi.p|Rhoto_IFO0880_4|16635
+rt8268	16636			matched	gene_8268	scaffold_9	809376	810893	+	jgi.p|Rhoto_IFO0880_4|16636
+rt8272	16640	ERG25	YGR060W	matched	gene_8272	scaffold_9	815203	817351	+	jgi.p|Rhoto_IFO0880_4|16640
+rt8273	16641	TYS1	YGR185C	matched	gene_8273	scaffold_9	817376	819252	+	jgi.p|Rhoto_IFO0880_4|16641
+rt8275	16643	DLD2	YDL178W	matched	gene_8275	scaffold_9	820196	822819	-	jgi.p|Rhoto_IFO0880_4|16643
+rt8287	16655	ELO3	YLR372W	matched	gene_8287	scaffold_9	850550	853344	+	jgi.p|Rhoto_IFO0880_4|16655
+rt8291	16659		YDR248C	matched	gene_8291	scaffold_9	863152	864425	-	jgi.p|Rhoto_IFO0880_4|16659
+rt8298	16666	RIB3	YDR487C	matched	gene_8298	scaffold_9	877941	878924	-	jgi.p|Rhoto_IFO0880_4|16666
+rt8313	16681	URA2	YJL130C	matched	gene_8313	scaffold_9	909559	916766	-	jgi.p|Rhoto_IFO0880_4|16681
+rt8327	16695	IFA38	YBR159W	matched	gene_8327	scaffold_9	948369	949936	+	jgi.p|Rhoto_IFO0880_4|16695
+rt8345	16713	ARA2	YMR041C	matched	gene_8345	scaffold_9	989093	990892	+	jgi.p|Rhoto_IFO0880_4|16713
+rt8348	16716			matched	gene_8348	scaffold_9	995447	998474	+	jgi.p|Rhoto_IFO0880_4|16716
+rt8349	16717			matched	gene_8349	scaffold_9	999167	1002495	+	jgi.p|Rhoto_IFO0880_4|16717
+rt8357	16725		YHR112C	matched	gene_8357	scaffold_9	1021277	1023018	+	jgi.p|Rhoto_IFO0880_4|16725
+rt8364	16732	AAH1	YNL141W	matched	gene_8364	scaffold_9	1043494	1045053	-	jgi.p|Rhoto_IFO0880_4|16732
+rt8370	16738		YJR139C	matched	gene_8370	scaffold_9	1054146	1055894	+	jgi.p|Rhoto_IFO0880_4|16738
+rt8374	16742		YHR112C	matched	gene_8374	scaffold_9	1061726	1063499	+	jgi.p|Rhoto_IFO0880_4|16742
+rt8378	16746	YHM2	YMR241W	matched	gene_8378	scaffold_9	1070259	1072205	-	jgi.p|Rhoto_IFO0880_4|16746
+rt8390	16758			matched	gene_8390	scaffold_9	1099792	1101469	-	jgi.p|Rhoto_IFO0880_4|16758
+rt8393	16761	NCR1	YPL006W	matched	gene_8393	scaffold_9	1108544	1114101	-	jgi.p|Rhoto_IFO0880_4|16761
+rt8407	16775	ARH1	YDR376W	matched	gene_8407	scaffold_9	1144436	1146110	-	jgi.p|Rhoto_IFO0880_4|16775
+rt8421	16789	MCD4	YKL165C	matched	gene_8421	scaffold_9	1183615	1187180	-	jgi.p|Rhoto_IFO0880_4|16789
+rt8431	16799	AGC1	YPR021C	matched	gene_8431	scaffold_9	1212231	1215205	-	jgi.p|Rhoto_IFO0880_4|16799
+rt8446	16814		YKR031C	matched	gene_8446	scaffold_9	1249988	1254417	-	jgi.p|Rhoto_IFO0880_4|16814
+rt8465	16833	LYS9	YNR050C	matched	gene_8465	scaffold_9	1297390	1300419	-	jgi.p|Rhoto_IFO0880_4|16833
+rt8468	16836		YOR374W	matched	gene_8468	scaffold_9	1304608	1306909	-	jgi.p|Rhoto_IFO0880_4|16836
+rt8469	16837	RIB7	YBR153W	matched	gene_8469	scaffold_9	1306886	1308157	+	jgi.p|Rhoto_IFO0880_4|16837
+rt8482	16850	XKS1	YGR194C	matched	gene_8482	scaffold_9	1328338	1332033	+	jgi.p|Rhoto_IFO0880_4|16850
+rtmATP6		ATP6		no_protein_id_in_model						
+rtmATP8		ATP8		no_protein_id_in_model						
+rtmATP9		ATP9		no_protein_id_in_model						
+rtmCOB		COB		no_protein_id_in_model						
+rtmCOX1		COX1		no_protein_id_in_model						
+rtmCOX2		COX2		no_protein_id_in_model						
+rtmCOX3		COX3		no_protein_id_in_model						
+rtmNAD1		NAD1		no_protein_id_in_model						
+rtmNAD2		NAD2		no_protein_id_in_model						
+rtmNAD3		NAD3		no_protein_id_in_model						
+rtmNAD4		NAD4		no_protein_id_in_model						
+rtmNAD4L		NAD4L		no_protein_id_in_model						
+rtmNAD5		NAD5		no_protein_id_in_model						
+rtmNAD6		NAD6		no_protein_id_in_model						

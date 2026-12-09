@@ -1,0 +1,64 @@
+gene_id	name_in_database	published_name	paper	pmid	why_not_automatic	decision (rename/keep)
+PID_8382	sip2	sip2 / gal 83	Jagtap 2021 Key Genes	34491401	published label is not a gene symbol	
+PID_8867	PFK4_rt	PFK1/2	Jagtap 2021 Key Genes	34491401	published label is not a gene symbol	
+PID_8885	POTm_rt	ACAA2	Jagtap 2021 Key Genes	34491401	conflicts with existing name POTm_rt	
+PID_8963	LCAD_rt	ACAD3	Jagtap 2021 Key Genes	34491401	conflicts with existing name LCAD_rt	
+PID_9000	ATG15	TGL2	Jagtap 2021 Key Genes	34491401	conflicts with existing name ATG15	
+PID_9065	POTx3_rt	POT1	Jagtap 2021 Key Genes	34491401	conflicts with existing name POTx3_rt	
+PID_9165	COX4	COX5b	Jagtap 2021 Key Genes	34491401	conflicts with existing name COX4	
+PID_9588	Snf3	Snf3 / Rgt2	Jagtap 2021 Key Genes	34491401	published label is not a gene symbol	
+PID_9700	POX1	ACOX2	Jagtap 2021 Key Genes	34491401	conflicts with existing name POX1	
+PID_10040	LPD1	PDH-E3	Cao 2022 Table S1a	35701887	conflicts with existing name LPD1	
+PID_10264	HXK3_rt	HXK2	Jagtap 2021 Key Genes	34491401	conflicts with existing name HXK3_rt	
+PID_10408	ACAD11_rt	ACAD1	Jagtap 2021 Key Genes	34491401	conflicts with existing name ACAD11_rt	
+PID_10613	TDH1	GAPDH/TDH2	Jagtap 2021 Key Genes	34491401	published label is not a gene symbol	
+PID_10614	MDH2	MDH1	Jagtap 2021 Key Genes	34491401	conflicts with existing name MDH2	
+PID_10685	COX6	COX5a	Jagtap 2021 Key Genes	34491401	conflicts with existing name COX6	
+PID_10761	jgi.p|Rhoto_IFO0880_4|10761	TGL5	Jagtap 2021 Key Genes	34491401	name already used by PID_9746	
+PID_11124	ALD4	ALD1	Jagtap 2021 Key Genes	34491401	conflicts with existing name ALD4	
+PID_11178	MDH1	MDH2	Jagtap 2021 Key Genes	34491401	conflicts with existing name MDH1	
+PID_11203	HACDm_rt	HADH1	Jagtap 2021 Key Genes	34491401	conflicts with existing name HACDm_rt	
+PID_11317	COX12	COX6b	Jagtap 2021 Key Genes	34491401	conflicts with existing name COX12	
+PID_11331	CIT1	CIT2	Cao 2022 Table S1b	35701887	conflicts with existing name CIT1	
+PID_11469	AMD1	AMPD1	Cao 2022 Table S1a	35701887	conflicts with existing name AMD1	
+PID_11629	SHH3	SDH3	Jagtap 2021 Key Genes	34491401	conflicts with existing name SHH3	
+PID_11679	TDH4_rt	GAPDH/TDH1	Jagtap 2021 Key Genes	34491401	published label is not a gene symbol	
+PID_11802	SHH4	SDH4	Jagtap 2021 Key Genes	34491401	conflicts with existing name SHH4	
+PID_11844	GLN1	GLN2	Jagtap 2021 Key Genes	34491401	conflicts with existing name GLN1	
+PID_11893	GAL2,HXT7	HXT	Jagtap 2021 Key Genes	34491401	conflicts with existing name GAL2,HXT7	
+PID_11924	STL4_rt	Snf3 / Rgt2	Jagtap 2021 Key Genes	34491401	published label is not a gene symbol	
+PID_11982	HXK2	HXK1	Jagtap 2021 Key Genes	34491401	conflicts with existing name HXK2	
+PID_12002	jgi.p|Rhoto_IFO0880_4|12002	ALD5	Jagtap 2021 Key Genes	34491401	name already used by PID_12042	
+PID_12154	GPD1	GPD2	Jagtap 2021 Key Genes	34491401	conflicts with existing name GPD1	
+PID_12248	GDH3	GDH1	Jagtap 2021 Key Genes	34491401	conflicts with existing name GDH3	
+PID_12570	MCAD_rt	ACADM	Jagtap 2021 Key Genes	34491401	conflicts with existing name MCAD_rt	
+PID_12637	SHB17	GPM4	Jagtap 2021 Key Genes	34491401	conflicts with existing name SHB17	
+PID_12742	POX2_rt	ACOX1	Jagtap 2021 Key Genes	34491401	conflicts with existing name POX2_rt	
+PID_12752	POX3_rt	ACOX3	Jagtap 2021 Key Genes	34491401	conflicts with existing name POX3_rt	
+PID_12977	XYL2	XDH	Jagtap 2021 Key Genes	34491401	conflicts with existing name XYL2	
+PID_13002	CDC19	PYK1	Jagtap 2021 Key Genes	34491401	conflicts with existing name CDC19	
+PID_13369	GNPAT_rt	GNPAT1	Jagtap 2021 Key Genes	34491401	conflicts with existing name GNPAT_rt	
+PID_13426	jgi.p|Rhoto_IFO0880_4|13426	ALD4	Jagtap 2021 Key Genes	34491401	name already used by PID_11124	
+PID_13628	COX5B	COX4	Jagtap 2021 Key Genes	34491401	conflicts with existing name COX5B	
+PID_13630	PDA1	PDH-E1	Cao 2022 Table S1a	35701887	conflicts with existing name PDA1	
+PID_13813	POT1	POT2	Jagtap 2021 Key Genes	34491401	conflicts with existing name POT1	
+PID_14070	ACADSB_rt	ACADSB	Jagtap 2021 Key Genes	34491401	conflicts with existing name ACADSB_rt	
+PID_14317	TGL2	TGL6	Jagtap 2021 Key Genes	34491401	conflicts with existing name TGL2	
+PID_14499	PGL1_rt	SOL3	Jagtap 2021 Key Genes	34491401	conflicts with existing name PGL1_rt	
+PID_14567	ACAD11_Nterm_rt	ACAD2	Jagtap 2021 Key Genes	34491401	conflicts with existing name ACAD11_Nterm_rt	
+PID_14576	GPD2	GPD1	Jagtap 2021 Key Genes	34491401	conflicts with existing name GPD2	
+PID_14805	ECHm_rt	ECHS1	Jagtap 2021 Key Genes	34491401	conflicts with existing name ECHm_rt	
+PID_15228	POTx2_rt	ACAA1	Jagtap 2021 Key Genes	34491401	conflicts with existing name POTx2_rt	
+PID_15306	jgi.p|Rhoto_IFO0880_4|15306	FAA3	Jagtap 2021 Key Genes	34491401	name already used by PID_15748	
+PID_15435	SCT1	GAT2	Jagtap 2021 Key Genes	34491401	conflicts with existing name SCT1	
+PID_15442	jgi.p|Rhoto_IFO0880_4|15442	YCK1 / YCK2	Jagtap 2021 Key Genes	34491401	published label is not a gene symbol	
+PID_15575	AYR1_rt	AYR2	Jagtap 2021 Key Genes	34491401	conflicts with existing name AYR1_rt	
+PID_15631	TKL1_rt	TKL1	Jagtap 2021 Key Genes	34491401	conflicts with existing name TKL1_rt	
+PID_15748	FAA3	FAA5	Jagtap 2021 Key Genes	34491401	conflicts with existing name FAA3	
+PID_15883	jgi.p|Rhoto_IFO0880_4|15883	Ras 1 / Ras 2	Jagtap 2021 Key Genes	34491401	published label is not a gene symbol	
+PID_16284	HACDx_rt	HADH_pex1	Jagtap 2021 Key Genes	34491401	conflicts with existing name HACDx_rt	
+PID_16323	HFD1	ALD2	Jagtap 2021 Key Genes	34491401	conflicts with existing name HFD1	
+PID_16452	SOR2,SOR1	ARD	Jagtap 2021 Key Genes	34491401	conflicts with existing name SOR2,SOR1	
+PID_16515	ECHx_rt	ECH1	Jagtap 2021 Key Genes	34491401	conflicts with existing name ECHx_rt	
+PID_16605	jgi.p|Rhoto_IFO0880_4|16605	PKA subunits (TPK)	Jagtap 2021 Key Genes	34491401	published label is not a gene symbol	
+PID_16630	PYC2	PYC1	Jagtap 2021 Key Genes	34491401	conflicts with existing name PYC2	

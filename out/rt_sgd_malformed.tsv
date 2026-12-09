@@ -1,0 +1,5 @@
+frame	db_common_name	db_sgd	model_sc_id	curator	protein_id
+G2QM0-110649	URA4	YLF420W	YLR420W	krhodges	12291
+G2QM0-118440	ATH1	PR026W	YPR026W	lensor	8376
+G2QM0-102080	ERG9	YHR90W	YHR190W	krhodges	16591
+G2QM0-102228	ADH1	YOL0086C		krhodges	
