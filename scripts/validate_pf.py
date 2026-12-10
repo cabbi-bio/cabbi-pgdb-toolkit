@@ -1,7 +1,11 @@
 import glob, os, re, collections
 import sys
 D = sys.argv[1] if len(sys.argv) > 1 else "build/rtifo0880"
-G = "/Users/jesspb/CODE/BIOCYC/ptools-local/pgdbs/registry/ifo0880cyc/29.5/input/Rhoto_IFO0880_4_GeneCatalog_20170509.gff3"
+# Reference GFF the package is checked against. Pass it as the second argument, or set
+# CABBI_REF_GFF. The default is where it sits in a Pathway Tools install on the server.
+G = (sys.argv[2] if len(sys.argv) > 2 else os.environ.get(
+    "CABBI_REF_GFF",
+    "ptools-local/pgdbs/registry/ifo0880cyc/29.5/input/Rhoto_IFO0880_4_GeneCatalog_20170509.gff3"))
 ALLOWED = {"ID","NAME","SYNONYM","STARTBASE","ENDBASE","PRODUCT-TYPE","FUNCTION",
            "FUNCTION-COMMENT","EC","DBLINK","GENE-COMMENT","CODING-SEGMENT"}
 EC = re.compile(r"^\d+\.\d+\.\d+\.n?\d+$")

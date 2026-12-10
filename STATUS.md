@@ -101,7 +101,7 @@ screen. Package carries `organism-params.dat` so no dialogs are needed. Package 
 
 ## 1b. Trial build `RTIFO0880`: PASSED (9 Dec)
 
-Built on the server by jesspb. Trial Parse was clean apart from EC warnings. All five checks pass:
+Built on the server. Trial Parse was clean apart from EC warnings. All five checks pass:
 30 replicons (18 listed + 12 small "undisplayed"), `scaffold_4` present with 253 genes,
 **8,490 genes**, 20,683,845 bp, **316 pathways** (live DB: 1), 1,745 enzymatic and 62 transport reactions,
 860 enzymes. `ATH1` = SGD:YPR026W, EC 3.2.1.28, 939 aa, matching JGI, so the exon structure was read correctly.
@@ -157,7 +157,7 @@ Rt first, in this order:
   - **Names and SGD links:** every curated name and SGD link is in the rebuild, or is a synonym from edit batch v1. The 16 old records with no protein ID all match rebuilt genes by position.
   - **Old SGD values not reloaded:** the 17 that differ are typos the rebuild fixed (e.g. PR026W, YDR483W for VMA3).
   - **History notes not reloaded:** the old 'Please Edit This' placeholder history notes were deliberately left out.
-- **Engineered-strain generator** -- scope answered 9 Dec: (1) a **separate PGDB per strain**, decided at an earlier meeting; (2) **every engineered CABBI strain**, not just Cao's TAL producers; (3) **full detail** (plasmids, promoters, copy number, integration site); (4) **jesspb maintains it**.
+- **Engineered-strain generator** -- scope answered 9 Dec: (1) a **separate PGDB per strain**, decided at an earlier meeting; (2) **every engineered CABBI strain**, not just Cao's TAL producers; (3) **full detail** (plasmids, promoters, copy number, integration site); (4) **maintained by the data manager**.
   **Blocker: the genotypes do not exist in the repo.** `ref/cao2022_tal/` has target genes, protein IDs, primers and N20 sgRNA sequences, but not which strain carries which edits. Someone must supply a strain list before any strain database can be generated.
   Given (4), the generator must make adding a strain **one manifest row**, not hand curation.
   **Manifest designed 9 Dec: see STRAINS.md** -- `registry/strains.tsv` + `registry/strain_edits.tsv`, validated by `scripts/strains.py` (cross-checks gene IDs against the build and integration sites against the Xu 2025 data). Seeded with 18 edits from Cao 2022: 6 confirmed knockouts, 10 inferred overexpressions, 2 cassettes. **0 strains buildable** until someone says which strain carries which edit.
