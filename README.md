@@ -74,6 +74,41 @@ build/       generated PathoLogic input packages — NOT in git
 | `strains.py` | Validates the engineered-strain manifest |
 | `make_omics_files.py` | Omics Viewer files from Jagtap 2021 and Li 2026 |
 
+## Omics Viewer data files
+
+Ready to load into the Pathway Tools Omics Viewer and paint onto the metabolic maps. Numbers are
+checked against each paper's own published values. [`omics/README.md`](omics/README.md) explains
+loading and the spot checks.
+
+**Jagtap 2021 RNA-seq** — *R. toruloides* IFO 0880, 8,072 genes, for `IFO0880Cyc`:
+
+| File | What it holds |
+|---|---|
+| [`rt_jagtap2021_rnaseq_log2fc_vs_glucose.tsv`](omics/rt_jagtap2021_rnaseq_log2fc_vs_glucose.tsv) | log2 fold-change of each carbon source against glucose |
+| [`rt_jagtap2021_rnaseq_log2fc_vs_yp.tsv`](omics/rt_jagtap2021_rnaseq_log2fc_vs_yp.tsv) | log2 fold-change against the YP base medium |
+| [`rt_jagtap2021_rnaseq_log2cpm_means.tsv`](omics/rt_jagtap2021_rnaseq_log2cpm_means.tsv) | mean expression per condition |
+| [`rt_jagtap2021_rnaseq_log2cpm_samples.tsv`](omics/rt_jagtap2021_rnaseq_log2cpm_samples.tsv) | per-sample expression |
+| [`rt_jagtap2021_rnaseq_limma_stats.tsv`](omics/rt_jagtap2021_rnaseq_limma_stats.tsv) | full differential-expression statistics |
+
+**Li 2026 proteomics, *R. toruloides*** — 2,383 genes, for `IFO0880Cyc`:
+
+| File | What it holds |
+|---|---|
+| [`rt_li2026_proteomics_log2fc_vs_replete.tsv`](omics/rt_li2026_proteomics_log2fc_vs_replete.tsv) | log2 fold-change, N- and P-limited against replete |
+| [`rt_li2026_proteomics_abs_means.tsv`](omics/rt_li2026_proteomics_abs_means.tsv) | mean absolute abundance per condition |
+| [`rt_li2026_proteomics_abs_samples.tsv`](omics/rt_li2026_proteomics_abs_samples.tsv) | per-sample absolute abundance |
+
+**Li 2026 proteomics, *Y. lipolytica*** — 2,295 genes, for `YARLIY64008Cyc`. W29 measurements mapped
+onto the Y-64008 database through confident reciprocal best hits:
+
+| File | What it holds |
+|---|---|
+| [`yl_li2026_proteomics_log2fc_vs_replete.tsv`](omics/yl_li2026_proteomics_log2fc_vs_replete.tsv) | log2 fold-change against replete |
+| [`yl_li2026_proteomics_abs_means.tsv`](omics/yl_li2026_proteomics_abs_means.tsv) | mean absolute abundance per condition |
+| [`yl_li2026_proteomics_abs_samples.tsv`](omics/yl_li2026_proteomics_abs_samples.tsv) | per-sample absolute abundance |
+
+Column headings are condition IDs from [`registry/conditions.tsv`](registry/conditions.tsv).
+
 ## Getting set up
 
 ```bash
