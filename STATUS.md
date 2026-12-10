@@ -54,6 +54,20 @@ external-format); SRI support email drafted. 85 TIP transporter proposals are le
 Old live database: `~/ifo0880cyc-live-2026-12-09` plus a tarball. Registry metadata renamed to `*.stale-2026-12-09`.
 Details and rollback: `FINAL-BUILD-IFO0880.md`. **LIVE on the public site** (IT restart 9 Dec; public-site checks passed).
 
+## Action: confirm the PGDBs are in IGB CNRG's backups
+
+**Ask IGB CNRG whether their backups of `cabbi-biocyc.igb.illinois.edu` include the Pathway Tools
+database directory (`ptools-local/pgdbs/`), and ask for it to be added if not.**
+
+The file system is backed up often. Whether that backup reaches the PGDBs specifically has not
+been checked, and they are the actual work product -- a rebuilt database is days of compute plus
+every curation edit applied since. The no-hand-edits rule exists because hand edits are lost at the
+next rebuild; a missing backup would make a bad command unrecoverable too.
+
+This matters beyond housekeeping: the recommendation to grant researchers write access is partly
+grounded on the databases being recoverable. Until this is answered, that recommendation rests on
+an assumption.
+
 ## 1a-ter. Omics Viewer files for SD108 -- Dubinkina 2024 (9 Dec)
 
 Three files in `omics/`, built by `scripts/dubinkina_omics.py` from Table S2 of the paper:
