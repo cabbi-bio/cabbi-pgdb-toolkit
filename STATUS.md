@@ -189,17 +189,36 @@ back at the repository.
 
 ## Action: confirm the PGDBs are in IGB CNRG's backups
 
-**Ask IGB CNRG whether their backups of `cabbi-biocyc.igb.illinois.edu` include the Pathway Tools
-database directory (`ptools-local/pgdbs/`), and ask for it to be added if not.**
+**What to ask for.** Two directories on `cabbi-biocyc.igb.illinois.edu`:
 
-The file system is backed up often. Whether that backup reaches the PGDBs specifically has not
-been checked, and they are the actual work product -- a rebuilt database is days of compute plus
-every curation edit applied since. The no-hand-edits rule exists because hand edits are lost at the
-next rebuild; a missing backup would make a bad command unrecoverable too.
+```
+/opt/pathway-data/ptools-local/pgdbs/user/
+/opt/pathway-data/ptools-local/pgdbs/registry/
+```
 
-This matters beyond housekeeping: the recommendation to grant researchers write access is partly
-grounded on the databases being recoverable. Until this is answered, that recommendation rests on
-an assumption.
+`user/` holds the databases themselves -- one directory per database (`ifo0880cyc/`, `sd108cyc/`),
+each with a version subdirectory containing `kb/`, `input/`, `reports/` and a `default-version`
+file. `registry/` holds the registry metadata and the source files each build was made from.
+
+The irreplaceable file is the knowledge base itself, e.g.
+`pgdbs/user/sd108cyc/29.5/kb/sd108base.ocelot`. Every curated name, synonym, note and link lives
+there.
+
+Do **not** ask for all of `pgdbs/` -- it also contains the bundled MetaCyc and EcoCyc databases,
+which are large and reinstallable from SRI.
+
+**Why it matters, in one line for the ticket:** most of this is reproducible from the public
+repository, but edits made through the Pathway Tools interface are not. The "Experimental data
+files" note now on three organism summary pages exists only in those `.ocelot` files; there is no
+script to replay it.
+
+**Worth asking them:** whether a backup taken while the service is running could catch a database
+mid-write. Pathway Tools writes the knowledge base when `save-kb` is called, which is occasional
+rather than continuous, so the window is small -- but they will know whether their snapshots
+handle it.
+
+This also underpins the recommendation to grant researchers write access, which assumes the
+databases are recoverable.
 
 ## 1a-quater. Omics Viewer files for SD108 -- Shen 2024 (9 Dec)
 
