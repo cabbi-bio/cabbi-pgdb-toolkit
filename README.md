@@ -4,6 +4,7 @@ Tooling and records for CABBI's Pathway Tools databases (PGDBs) — building the
 data into them, and tracking the decisions that need a researcher.
 
 **Start here:** [`STATUS.md`](STATUS.md) is the current state of everything.
+**Working with an agent?** Read [`AGENTS.md`](AGENTS.md) before changing any database.
 [`MEETING-2026-12-10.md`](MEETING-2026-12-10.md) is the open questions in one place.
 
 ## The databases
@@ -66,6 +67,16 @@ build/       generated PathoLogic input packages — NOT in git
 | `map_ncbi_to_jgi.py` | NCBI ↔ JGI identifier mapping, by sequence |
 | `review_queue.py`, `transport_review.py` | Build the researcher decision queues |
 
+**Inspecting an existing database**
+
+| Script | Does |
+|---|---|
+| `ptools_dump_to_sqlite.py` | Loads a Pathway Tools MySQL (Ocelot) dump into SQLite so it can be queried |
+| `pgdb_gene_table.py` | Exports every gene record in a PGDB to a TSV — the "what is in there now" snapshot |
+| `compare_db_to_model.py` | Compares a PGDB's gene records against the model they were loaded from |
+| `genome_model_crosswalk.py` | Matches a model's genes to the JGI annotation the PGDB was built from |
+| `check_model_uniprot.py` | Checks which UniProt accessions in an SBML model are still live |
+
 **Registries**
 
 | Script | Does |
@@ -73,6 +84,7 @@ build/       generated PathoLogic input packages — NOT in git
 | `conditions.py` | Validates the growth-condition registry; renames media files |
 | `strains.py` | Validates the engineered-strain manifest |
 | `make_omics_files.py` | Omics Viewer files from Jagtap 2021 and Li 2026 |
+| `media_to_fba.py` | Turns a media definition into a MetaFlux `nutrients:` block |
 
 ## Omics Viewer data files
 

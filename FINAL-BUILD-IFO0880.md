@@ -27,7 +27,7 @@ Checked offline: 8,490 unique IDs, format clean, proteins identical to the trial
 
 1. **Copy up and unpack** (on your Mac, then on the server):
    ```
-   scp ~/CODE/BIOCYC/cabbi_biocyc/out/ifo0880_final_pathologic_input_2026-12-09.tar.gz jesspb@biocyc.igb.illinois.edu:~
+   scp out/ifo0880_final_pathologic_input_2026-12-09.tar.gz YOUR-NETID@cabbi-biocyc.igb.illinois.edu:~
    ```
    ```
    cd ~ && tar xzf ifo0880_final_pathologic_input_2026-12-09.tar.gz

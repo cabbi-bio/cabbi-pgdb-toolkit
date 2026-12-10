@@ -154,7 +154,7 @@ way SRI's own PythonCyc does it. Slot behaviour in the real PGDB is checked by t
 
 1. **Copy the file to the server** (from the Mac, in `cabbi_biocyc/`):
    ```bash
-   scp out/ifo0880_gene_edits_2026-12-09.lisp YOUR-NETID@biocyc.igb.illinois.edu:~/
+   scp out/ifo0880_gene_edits_2026-12-09.lisp YOUR-NETID@cabbi-biocyc.igb.illinois.edu:~/
    ```
 
 2. **Back up the database** (on the server):
