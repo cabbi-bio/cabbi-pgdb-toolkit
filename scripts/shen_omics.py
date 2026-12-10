@@ -3,6 +3,7 @@
 
     python3 scripts/shen_omics.py inspect    report what is in ref/shen2024/ and how it is keyed
     python3 scripts/shen_omics.py build      map protein IDs onto SD108 genes, write the omics files
+    python3 scripts/shen_omics.py build --upper      same, but upper-case the gene IDs
 
 Shen measured absolute protein abundance in *I. orientalis* SD108 across respiratory and
 fermentative growth, alongside 13C flux. The *I. orientalis* database has no experimental data
@@ -130,6 +131,13 @@ def condition_id(code):
 
 def build():
     import csv
+    upper = "--upper" in sys.argv
+    if upper:
+        print("  writing gene IDs upper-cased (JL09_G1), to match PathoLogic frame IDs")
+
+    def gid(g):
+        return g.upper() if upper else g
+
     abs_p = os.path.join(REF, "TableS10c_AbsProtIoSC108.csv")
     rel_p = os.path.join(REF, "TableS11b_RelProtIo.csv")
     for f in (abs_p, rel_p):
@@ -155,7 +163,7 @@ def build():
         vals = [r.get(c, "") or "" for c in reps] + [r.get("mean", "") or ""]
         if not any(vals):
             continue
-        rows.append([g] + vals)
+        rows.append([gid(g)] + vals)
     cid_b = condition_id("B")
     hdr = ["gene"] + ["%s_rep-%d" % (cid_b, i + 1) for i in range(len(reps))] + [cid_b]
     out = os.path.join(OMICS, "io_shen2024_proteomics_abs_batch.tsv")
@@ -177,7 +185,7 @@ def build():
         if not g:
             dropped.append(r["Entry"])
             continue
-        rows.append([g] + [(r.get(c, "") or "") for c in codes])
+        rows.append([gid(g)] + [(r.get(c, "") or "") for c in codes])
     out2 = os.path.join(OMICS, "io_shen2024_proteomics_relative.tsv")
     with open(out2, "w") as fh:
         fh.write("\t".join(["gene"] + [condition_id(c) for c in codes]) + "\n")
@@ -196,4 +204,6 @@ def build():
 
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "inspect"
+    if cmd.startswith("-"):
+        cmd = "inspect"
     {"inspect": inspect, "build": build}.get(cmd, lambda: sys.exit(__doc__))()

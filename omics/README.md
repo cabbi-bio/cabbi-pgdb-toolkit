@@ -1,6 +1,6 @@
 # Omics Viewer files for CABBI PGDBs
 
-The SD108 files from Dubinkina 2024 have not been loaded yet; see
+The SD108 files from Dubinkina 2024 and Shen 2024 have not been loaded yet; see
 [`TEST-LOAD-SD108.md`](TEST-LOAD-SD108.md).
 
 Most files are for *R. toruloides* IFO0880 (IFO0880Cyc). The `yl_` files are for *Y. lipolytica* (YARLIY64008Cyc); see the end.
