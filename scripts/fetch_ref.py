@@ -85,7 +85,7 @@ GITHUB_FILES = [
 MANUAL = [
     ("li2026", "Li_et_al_Protein_Abundance_2026.xlsx",
      "Li et al. 2026 proteomics supplement (R. toruloides and Y. lipolytica)",
-     "the journal's supplementary files for the paper"),
+     "Metab Eng 93 (Jan 2026), PMID 40850368, doi:10.1016/j.ymben.2025.08.010 -- supplementary files"),
     ("cao2022_tal", "TableS1a_TargetsDNASeqPrimers.txt",
      "Cao 2022 TAL target genes and primers",
      "Cao et al. 2022, Biotechnol Bioeng, doi:10.1002/bit.28159 -- supplementary Table S1a, saved as text"),

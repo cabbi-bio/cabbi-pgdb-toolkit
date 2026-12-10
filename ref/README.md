@@ -23,7 +23,7 @@ need a browser. The script names each one and where to get it. The table below i
 | `uniprot_rt/` | *R. toruloides* reference proteome UP000199069 (7,496 proteins) + cross-references | UniProt REST |
 | `uniprot_io/` | *P. kudriavzevii* UP000249293 and *S. cerevisiae* UP000002311 proteomes | UniProt REST |
 | `iisor850/` | iIsor850 genome-scale metabolic model (SBML) | `github.com/maranasgroup/iIsor_memote` |
-| `li2026/` | Li et al. 2026 proteomics supplement (Rt and Yl) | journal supplementary files |
+| `li2026/` | Li et al. 2026 proteomics supplement (Rt and Yl) | journal supplementary files — PMID 40850368, doi:10.1016/j.ymben.2025.08.010 |
 | `rt88_growth/` | Jagtap/Rao RNA-seq counts and growth data | `github.com/raogroupuiuc/rt88_growth` |
 | `zhao_sites/` | Xu et al. 2025 integration sites, Tables S2–S4 | Illinois Data Bank IDB-4854964 |
 | `jagtap2021_idb/` | Jagtap 2021 supporting data | Illinois Data Bank |
