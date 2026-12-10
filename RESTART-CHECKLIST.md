@@ -14,6 +14,10 @@ botched restart takes it down for longer. That is the main risk here, not SD108.
 
 ## Step 1 — Clear the trial databases out of the way
 
+**Sudo is partial on this server.** Stopping and starting the service works; much else does not, so a
+`sudo mv` under `/opt/pathway-data/` may be refused. If it is, the moves need IT — the restart itself
+does not.
+
 A restart publishes **everything** sitting in the PGDB folder. Two leftovers from the 9 Dec work
 should not go live: a trial build and a half-made database. Either would appear on the public site
 next to the real ones, with no sign that it is not meant to be there.
@@ -24,7 +28,9 @@ List what is actually there before moving anything:
 ls -d /opt/pathway-data/ptools-local/pgdbs/user/*/
 ```
 
-Expect `ifo0880cyc` and `sd108cyc` to stay. Anything matching `*trial*` or `*halfmade*` should be
+Expect `ifo0880cyc` and `sd108cyc` to stay. `sd108cyc-prenames-2026-12-09` is the pre-name-fix
+backup — move it out too, but keep it until SD108 is verified live on the site, because it is the
+only route back. Anything matching `*trial*` or `*halfmade*` should also be
 moved out of that folder — move it somewhere outside `pgdbs/`, do not delete it yet, in case a
 check later needs it.
 
@@ -32,54 +38,39 @@ If the listing shows only the two real databases, this step is already done.
 
 ---
 
-## Step 2 — Apply the SD108 name fixes
+## Step 2 — Confirm the name fixes are in (they are)
+
+**This was already done on 9 Dec and needs no action.** It is here so the check is on record.
 
 `out/sd108_name_fixes_2026-12-09.lisp` holds 259 edits across 127 genes: 127 name changes and 132
-synonyms. Of those, **86 reset a gene's name back to its locus tag** — these are the contested
-cases where two different names had been matched to one gene, and dropping the name is deliberate
-rather than a loss. The batch was mock-tested and has not been applied.
+synonyms. Of those, 86 reset a gene's name back to its locus tag — the contested cases where two
+different names had been matched to one gene, so dropping the name is deliberate rather than a loss.
+That is why the named-gene count falls, from 1,783 to about 1,697.
 
-Copy the file to the server, then back up the database before changing it:
+Two independent things confirm it ran and saved:
 
-```bash
-tar -czf ~/sd108cyc-before-name-fixes.tgz -C /opt/pathway-data/ptools-local/pgdbs/user sd108cyc/29.5
-```
+- The run reported **NAME-CHANGED 127, SYNONYM-ADDED 51, SYNONYM-ALREADY 81, 0 not found**, and
+  51 + 81 = 132. Those are this batch's exact counts.
+- The live database differs from the pre-edit copy `sd108cyc-prenames-2026-12-09` **only** in
+  `29.5/kb/sd108base.ocelot` and its rotation backup. Every other file in the two trees is
+  identical, which is the fingerprint of a Lisp batch followed by `save-kb`.
 
-Start Pathway Tools without the interface:
-
-```bash
-export LANG=en_US.UTF-8 LC_ALL=en_US.UTF-8 && pathway-tools -lisp
-```
-
-At the Lisp prompt, one line at a time. The first call is a **dry run and changes nothing**:
+To re-check at any time, the dry run is read-only and changes nothing:
 
 ```lisp
 (load "~/sd108_name_fixes_2026-12-09.lisp")
 (cabbi-edits)
-(cabbi-show "JL09_g20")
-```
-
-**Stop here if** the output reports any genes not found or ambiguous, or says Error. `:exit` leaves
-without saving anything. Gene lookup goes through an index over frame name, accession and synonyms,
-so the mixed-case `JL09_g20` in the file resolves against the upper-case `JL09_G20` in the
-database — if lookups are failing, something else is wrong.
-
-If the dry run looks right, apply and save:
-
-```lisp
-(cabbi-edits :apply t)
-(cabbi-show "JL09_g20")
-(with-organism (:org-id 'SD108) (save-kb))
 :exit
 ```
 
-**Nothing is written to disk until `save-kb` returns.** If the session ends before that, the edits
-are gone and nothing is damaged.
+Run on 10 Dec, it reported **NAME-ALREADY 127, SYNONYM-ALREADY 132, 0 not found or ambiguous** —
+every edit already in place, nothing to do. If it ever reports NAME-CHANGED 127 instead, the save
+did not take and the batch needs applying; see the rollback section for the backup.
 
-Afterwards the database should hold about **1,697 named genes**, down from 1,783, with no
-duplicates — fewer, because the contested names were dropped rather than guessed at.
-
----
+Worth noting from that run: all 127 genes were found by their **mixed-case** locus tags against
+upper-case frame IDs, so those spellings are retrievable in the knowledge base. That is a good
+sign for loading the omics files, which are keyed the same way, though not proof — the Omics
+Viewer does its own lookup, and whether it consults synonyms is what the test load settles.
 
 ## Step 3 — Restart the web server
 
@@ -136,10 +127,11 @@ is the one thing worth confirming before walking away.
 
 ## If it goes wrong
 
-The name fixes can be undone from the backup made in step 2, followed by another restart:
+The name fixes can be undone by restoring the pre-edit copy over the live database, followed by
+another restart. Stop Pathway Tools first, and work from wherever the copy was archived to:
 
 ```bash
-tar -xzf ~/sd108cyc-before-name-fixes.tgz -C /opt/pathway-data/ptools-local/pgdbs/user
+sudo cp -a /opt/pathway-data/pgdb-archive/sd108cyc-prenames-2026-12-09/29.5/kb/sd108base.ocelot /opt/pathway-data/ptools-local/pgdbs/user/sd108cyc/29.5/kb/sd108base.ocelot
 ```
 
 If SD108 does not appear at all but IFO0880 still works, the restart succeeded and the problem is

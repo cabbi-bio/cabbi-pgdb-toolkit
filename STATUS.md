@@ -54,6 +54,36 @@ external-format); SRI support email drafted. 85 TIP transporter proposals are le
 Old live database: `~/ifo0880cyc-live-2026-12-09` plus a tarball. Registry metadata renamed to `*.stale-2026-12-09`.
 Details and rollback: `FINAL-BUILD-IFO0880.md`. **LIVE on the public site** (IT restart 9 Dec; public-site checks passed).
 
+## The organism chooser shows the wrong I. orientalis database
+
+**Confirmed 10 Dec by fetching both summary pages:**
+
+| Database | Name it reports | In the chooser? |
+|---|---|---|
+| `ISORI2BASE` | `Pichia kudriavzevii` | **yes** -- this is the entry people see |
+| `SD108Cyc` | `Pichia kudriavzevii SD108` | **no** |
+
+So the only *I. orientalis* entry in the chooser is the old JGI database, the one with no gene
+names, synonyms or links at all. Anyone picking "Pichia kudriavzevii" from that menu lands on the
+uncurated one.
+
+This is not the web-server restart. SD108 is live and served
+(https://cabbi-biocyc.igb.illinois.edu/SD108/organism-summary returns 200, titled "Summary of
+Pichia kudriavzevii SD108"). The screenshot is the **desktop GUI** chooser, which reads its own
+`ptools-local` and caches the list when it starts. Two things to check, cheapest first:
+
+1. Quit and relaunch the GUI. A session started before SD108Cyc was built will not list it.
+2. If that does not do it, the GUI is reading a different `ptools-local` than the service:
+   ```
+   sudo find / -maxdepth 6 -type d -name "sd108cyc" 2>/dev/null
+   ```
+   and compare against where the GUI looks.
+
+**Once it does appear there will be two near-identical entries**, `Pichia kudriavzevii` and
+`Pichia kudriavzevii SD108`, one of them uncurated. Renaming or unpublishing `ISORI2BASE` is worth
+deciding before researchers are pointed at the chooser -- it is the same confusion that item K
+raises for the two *L. tetrasporus* builds.
+
 ## Open gap: the databases do not point at the omics files
 
 Item H decided that people get the omics files **through the GitHub repository**, and the
@@ -157,10 +187,29 @@ terminal residue). **Key finding: ISORI2 has no names or links at all, so the pl
 ISORI2-to-SD108 annotation transfer is dead; SD108's own UniProt proteome is withdrawn.**
 **BUILT AND VERIFIED on the server 9 Dec** (batch mode, PGDB at version 29.5): 7,107 genes,
 2,324 replicons, 333 pathways, 2,724 enzymatic reactions, 1,783 named genes, organism resolved as
-Pichia kudriavzevii. Cellular Overview generated and saved. **Needs an IT web-server restart to appear on the public site.** Gene frame IDs are UPPERCASED (`JL09_G50`).
+Pichia kudriavzevii. Cellular Overview generated and saved. **LIVE on the public site** (service restarted 10 Dec 08:16; verified same day). It is published at
+`/SD108/` -- https://cabbi-biocyc.igb.illinois.edu/SD108/organism-summary -- and the name fixes are
+confirmed in the served copy, checked in both directions: `JL09_G20` shows as **ARO10** with `PDC6`
+among its synonyms, and `JL09_G72` shows the bare locus tag **`JL09_g72`** with `ERG5` demoted to a
+synonym, which is what the contested-name rule was supposed to do.
+
+**Usability hazard found 10 Dec -- worth raising with the researchers.** The organism selector lists
+SD108 under **P** for *Pichia kudriavzevii*, not under *Issatchenkia* or SD108, and it sits directly
+below a second entry named plain **`Pichia kudriavzevii`** -- the old uncurated JGI build ISORI2BASE,
+which has no gene names, synonyms or links at all. The two differ only by the strain suffix. Searching
+a `JL09_` locus tag in the wrong one returns no results, which reads as an empty or broken database
+rather than as the wrong database. This already caught us once. Renaming or retiring ISORI2BASE would
+remove the trap. Gene frame IDs are UPPERCASED (`JL09_G50`).
 Name fixes ready and mock-tested: `out/sd108_name_fixes_2026-12-09.lisp` (259 edits) resolves the
 46 comma-joined and 70 contested names the IFO0880 way, leaving 1,697 named genes and no duplicates.
-**Not yet applied.** Run it before asking IT for the restart, so one restart brings everything live.
+**Applied and saved on the server 9 Dec 2026.** Confirmed 10 Dec: the live `sd108cyc` differs from the
+pre-edit copy `sd108cyc-prenames-2026-12-09` in the knowledge-base files only (`kb/sd108base.ocelot`
+and its rotation backup), which is what an edit batch followed by `save-kb` changes and nothing else.
+The run reported NAME-CHANGED 127, SYNONYM-ADDED 51, SYNONYM-ALREADY 81, 0 not found -- matching this
+batch's 127 name and 132 synonym edits exactly. A read-only dry run on 10 Dec closed it out:
+**NAME-ALREADY 127, SYNONYM-ALREADY 132, 0 not found or ambiguous** -- every edit already in place. `sd108cyc-prenames-2026-12-09` is therefore the
+rollback copy: keep it until SD108 is verified live, and move it out of `pgdbs/user/` before any
+web-server restart so it is not published alongside the real databases.
 Instructions and results: `BUILD-SD108.md`. **Was not built via the GUI.** Builds via PathoLogic **batch
 mode** (`-patho`), not the GUI: with 2,324 replicons the wizard dialogs run off the bottom of the
 screen. Package carries `organism-params.dat` so no dialogs are needed. Package renamed
@@ -184,6 +233,34 @@ The build ran **without BLAST** (not installed on the server), so the Pathway Ho
 - add UniProt links (6,522 genes)
 
 **Before the final build:** get BLAST+ installed on the server (ask IT), so the hole filler runs.
+
+## Server access (as of 10 Dec 2026)
+
+The data manager has sudo on `cabbi-biocyc.igb.illinois.edu`, but **only some of it works**. These two
+are confirmed working and are enough to bring a newly built or edited PGDB live:
+
+```bash
+sudo systemctl stop pathway-tools
+sudo systemctl start pathway-tools
+```
+
+Much else under sudo does not. `journalctl -u pathway-tools` was refused, so the service's own startup
+log is not readable this way. **Assume a sudo command fails until it is tried**, including file
+operations under `/opt/pathway-data/` -- anything that needs to move or delete a PGDB directory there
+may need IT after all.
+
+The service is a normal systemd unit, `pathway-tools.service`, enabled, running as user `pathway+`
+under `xvfb-run` (it needs a virtual X display), started as:
+
+```
+/opt/pathway-tools/pathway-tools -www -www-publish all
+```
+
+`-www-publish all` publishes **every** PGDB in `ptools-local/pgdbs/user/`, which is why leftover trial
+or backup copies must be moved out of that folder before a restart, not merely ignored.
+
+No restart is needed to *edit* a live PGDB -- a Lisp batch plus `save-kb` writes to disk -- but the
+running web server keeps serving its in-memory copy until it is restarted.
 
 ## 2. Still needs you
 
