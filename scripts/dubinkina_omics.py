@@ -3,6 +3,11 @@
 
     python3 scripts/dubinkina_omics.py extract    stage 1 -- pull the SD108 columns out of Table S2
     python3 scripts/dubinkina_omics.py build      stage 2 -- map gene IDs and write the omics files
+    python3 scripts/dubinkina_omics.py build --upper     same, but upper-case the gene IDs
+
+PathoLogic upper-cases gene frame IDs when it builds, keeping the mixed-case spelling as a
+synonym, so `JL09_g1` should resolve in the Omics Viewer. If a test load shows it does not,
+re-run with --upper.
 
 Dubinkina profiled 12 I. orientalis strains across acid stress. SD108 is one of them, and carries
 the most samples of any strain: 27, being nine conditions in triplicate.
@@ -254,7 +259,13 @@ def build():
     os.makedirs(OMICS, exist_ok=True)
     written = []
 
+    upper = "--upper" in sys.argv
+    if upper:
+        print("  writing gene IDs upper-cased (JL09_G1), to match PathoLogic frame IDs")
+
     def write(path, header, rows):
+        if upper:
+            rows = [[r[0].upper()] + r[1:] for r in rows]
         with open(path, "w") as fh:
             fh.write("\t".join(header) + "\n")
             for r in rows:
@@ -320,4 +331,6 @@ def build():
 
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "extract"
+    if cmd.startswith("-"):
+        cmd = "extract"
     {"extract": extract, "build": build}.get(cmd, lambda: sys.exit(__doc__))()
