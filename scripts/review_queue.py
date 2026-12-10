@@ -21,8 +21,8 @@ LI = "out/rt_li2026_to_jgi.tsv"
 IO = "out/io_iisor850_to_isori2cyc.tsv"
 XLSX = "ref/li2026/Li_et_al_Protein_Abundance_2026.xlsx"
 RBH = "out/rt_jgi_uniprot_rbh.tsv"
-LI_OUT = "out/rt_li2026_id_review.tsv"
-IO_OUT = "out/io_iisor850_pair_review.tsv"
+LI_OUT = "review/rt_li2026_id_review.tsv"
+IO_OUT = "review/io_iisor850_pair_review.tsv"
 
 DECISION, NOTES = "DECISION", "RESEARCHER NOTES"
 

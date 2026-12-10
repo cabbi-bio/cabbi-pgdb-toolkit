@@ -10,7 +10,7 @@ registry/gene_edits_ifo0880.tsv      <- source of truth; edit status to apply/re
         |  python3 scripts/gene_edits.py lisp    (table -> Lisp; only status=apply rows)
         v
 out/ifo0880_gene_edits_2026-12-09.lisp   -> run on the server (below)
-out/ifo0880_gene_names_review.tsv        -> 63 name changes for researchers to decide
+review/ifo0880_gene_names_review.tsv        -> 63 name changes for researchers to decide
 ```
 
 ## What this first batch contains (8,904 edits)
@@ -28,7 +28,7 @@ out/ifo0880_gene_names_review.tsv        -> 63 name changes for researchers to d
 Every renamed gene keeps its old name as a synonym. Each note is a separate paragraph ending in
 `|CITS: [PMID]|`, and the PMID also goes in the gene's Citations slot.
 
-**Not automatic: 63 name changes** (`out/ifo0880_gene_names_review.tsv`). The published name either
+**Not automatic: 63 name changes** (`review/ifo0880_gene_names_review.tsv`). The published name either
 conflicts with an existing real name, is a label rather than a gene symbol ("Snf3 / Rgt2",
 "PKA subunits (TPK)"), or is already used by another gene. Several are swaps: Jagtap's HXK1/HXK2,
 MDH1/MDH2 and GPD1/GPD2 are the reverse of the SGD-based names in the database, so renaming one of a

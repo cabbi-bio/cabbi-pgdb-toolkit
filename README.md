@@ -31,7 +31,8 @@ Every batch is dry-run first, tested against a mock database offline, and backed
 ```
 scripts/     everything that generates or checks something
 registry/    hand-maintained source of truth (conditions, gene edits, strains)
-out/         generated tables, review queues and Lisp edit batches
+review/      decisions waiting on a researcher -- see review/README.md
+out/         generated tables and Lisp edit batches
 omics/       Omics Viewer data files, ready to load
 media/       nutrient definitions, named by condition ID
 ref/         downloaded source data — NOT in git; see ref/README.md
@@ -64,7 +65,7 @@ build/       generated PathoLogic input packages — NOT in git
 |---|---|
 | `rbh_pair.py` | Reciprocal-best-hit pairing of two proteomes (needs DIAMOND) |
 | `map_ncbi_to_jgi.py` | NCBI ↔ JGI identifier mapping, by sequence |
-| `review_queue.py`, `transport_review.py` | Build the researcher decision queues |
+| `review_queue.py`, `transport_review.py` | Build the researcher decision queues in `review/` |
 
 **Inspecting an existing database**
 

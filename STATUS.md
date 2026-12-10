@@ -76,7 +76,7 @@ server. The first batch has 8,904 edits:
 - old-database synonyms restored;
 - `mRNA_N` synonyms for all genes.
 
-63 name conflicts are in `out/ifo0880_gene_names_review.tsv` for researchers. The Lisp is tested
+63 name conflicts are in `review/ifo0880_gene_names_review.tsv` for researchers. The Lisp is tested
 against a mock database in SBCL. **Applied and saved on the server 9 Dec** (ACC1 verified in `pathway-tools -lisp`; gene frame IDs are `PID_N`). Backup: `~/ifo0880cyc-before-edits-2026-12-09.tgz`. Gene page verified: |CITS: [PMID]| renders as numbered references [1], [2]. The References tab is EMPTY (no Publication records for the PMIDs). The probe ran; the fix is `out/ifo0880_gene_edits_2026-12-09-v2.lisp`, which creates PUB-35701887 and PUB-34491401 (mock-tested; **not yet run on the server**).
 
 ## 1c. NEW PGDB `SD108` (Io): package ready (9 Dec)
@@ -139,18 +139,18 @@ rescued by it, 1 disagrees, 70 are paper-ID-only, 303 unresolved (most are the 2
 
 Rt first, in this order:
 - ~~**Final Rt package (`IFO0880`)**~~ done 9 Dec: built with UniProt links and **LIVE on the server** (8,490 genes, 316 pathways). See FINAL-BUILD-IFO0880.md.
-- ~~**Rt gene notes**~~ done 9 Dec: Cao 2022 TAL targets + Jagtap Key Genes, cited, newest-name rule; applied in edit batch v1. 63 name conflicts await researcher review (`out/ifo0880_gene_names_review.tsv`).
+- ~~**Rt gene notes**~~ done 9 Dec: Cao 2022 TAL targets + Jagtap Key Genes, cited, newest-name rule; applied in edit batch v1. 63 name conflicts await researcher review (`review/ifo0880_gene_names_review.tsv`).
 - ~~**Both Maranas versions**~~ ready 9 Dec in edit file v3 (organism note and 6 gene notes; see GENE-EDITS-IFO0880.md). Model differences beyond biomass = the 2023 update missing from iRhtoN (tell the Maranas group).
 - ~~**Omics Viewer files**~~ built 9 Dec: `scripts/make_omics_files.py` -> 11 files in `omics/` (8 Rt, 3 Yl), verified against the papers' own numbers. **Not yet test-loaded in the viewer, and no decided route for researchers to get them.**
 - ~~**Integration-site loader**~~ done 9 Dec: `scripts/integration_sites.py` -> `out/rt_integration_sites.{tsv,gff3}` (1,937 sites, 21 characterized) + 34 gene notes in edit file v4. Data came from Illinois Data Bank IDB-4854964, not the GitHub repo (which holds only code).
 - ~~**Growth-observation and essentiality loader**~~ done 9 Dec: `scripts/growth_essentiality.py` -> `out/rt_gene_essentiality.tsv` + 1,080 notes in edit file v5 (1,079 gene essentiality + 1 organism growth note). All experimental observations, clearly labelled; model predictions deliberately not loaded.
-- ~~**TIP transporter review table**~~ done 9 Dec: `out/ifo0880_transport_review.tsv` (85 proposals).
+- ~~**TIP transporter review table**~~ done 9 Dec: `review/ifo0880_transport_review.tsv` (85 proposals).
   The proposals were **never in the database** -- only 9 transport reactions exist there. They survive only in PathoLogic's own report, `<pgdb>/29.5/reports/transport-summary_2026-12-09.txt`, now copied to `out/`. `scripts/transport_review.py` parses it; `out/ifo0880_probe_transporters.lisp` (read-only) separately dumped the 9 real reactions to `out/ifo0880_transport_dump.tsv`.
   **85 proposals reduce to 10 real decisions.** 75 are mechanically rejectable: 67 use `periplasm` or `chloroplast stroma` (neither exists in yeast), 8 have no equation, 6 no substrate, 3 a substrate misparsed out of a protein name. The 10 left are 8 hexose transporters, ATG22 (L-isoleucine) and OAC1 (oxaloacetate).
   **Two need domain judgement the flags cannot give:** ATG22 is a vacuolar amino-acid effluxer in yeast, so `extracellular space -> cytosol` is probably the wrong membrane; and OAC1 imports oxaloacetate *into* mitochondria, so the proposed direction may be reversed.
 - ~~**Review queue**~~ done 9 Dec: `scripts/review_queue.py` -> two TSVs, same shape as the transporter table (evidence, then empty DECISION / NOTES).
-  - `out/io_iisor850_pair_review.tsv` **151 rows**, all of them real decisions: 14 model genes with no SD108 counterpart, 72 non-reciprocal matches where a paralogue may have been picked, 65 reciprocal hits whose alignment covers too little.
-  - `out/rt_li2026_id_review.tsv` **529 rows**, of which **275 change anything**: 70 paper-only IDs and 95 unresolved accessions that carry measurements, plus 109 rescued by our pairing that deserve a spot check. The remaining 254 carry no measurements, so leaving them unresolved costs nothing. Rows are sorted by consequence, not by uncertainty.
+  - `review/io_iisor850_pair_review.tsv` **151 rows**, all of them real decisions: 14 model genes with no SD108 counterpart, 72 non-reciprocal matches where a paralogue may have been picked, 65 reciprocal hits whose alignment covers too little.
+  - `review/rt_li2026_id_review.tsv` **529 rows**, of which **275 change anything**: 70 paper-only IDs and 95 unresolved accessions that carry measurements, plus 109 rescued by our pairing that deserve a spot check. The remaining 254 carry no measurements, so leaving them unresolved costs nothing. Rows are sorted by consequence, not by uncertainty.
   - **Applied to the omics files 9 Dec**: `make_omics_files.py` now prefers a full-length identical sequence match over the paper's Gene ID. It fires on 12 Li Rt rows and changes one: A0A0K3CCU2's measurements moved from TNA1 to STL4_rt. The other 11 are `9176|9177`-style double IDs where the outcome was already right.
   - **The one outright disagreement is settled**: Li's A0A0K3CCU2 is JGI **11924** (STL4_rt), a 100% identity reciprocal best hit over the full length of both proteins; the paper's ID 12221 is TNA1, a different gene that pairs cleanly with A0A0K3C9C4. No researcher needed.
 - ~~Reload the ~38 old-database curation items~~ **complete (checked 9 Dec).**

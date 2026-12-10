@@ -29,7 +29,7 @@ registry -> gene_edits.py -> Lisp route.
 """
 import csv, glob, os, re, sys
 
-OUT = "out/ifo0880_transport_review.tsv"
+OUT = "review/ifo0880_transport_review.tsv"
 # Compartments that do not exist in a yeast cell. PathoLogic's parser defaults to gram-negative
 # bacteria (periplasm) and in places to plants (chloroplast).
 BAD_COMPARTMENT = re.compile(r"periplasm|chloroplast|thylakoid|outer membrane", re.I)

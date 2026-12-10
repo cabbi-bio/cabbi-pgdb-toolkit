@@ -250,11 +250,11 @@ def build():
         w.writeheader()
         w.writerows(rows)
     rev = [r for r in rows if r["action"] == "name" and r["status"] == "review"]
-    with open("out/ifo0880_gene_names_review.tsv", "w") as o:
+    with open("review/ifo0880_gene_names_review.tsv", "w") as o:
         o.write("gene_id\tname_in_database\tpublished_name\tpaper\tpmid\twhy_not_automatic\tdecision (rename/keep)\n")
         for r in rev:
             o.write("\t".join([r["gene_id"], r["current_name"], r["value"], r["source"], r["pmid"], r["why"], ""]) + "\n")
-    print("out/ifo0880_gene_names_review.tsv", len(rev), "names for researcher review")
+    print("review/ifo0880_gene_names_review.tsv", len(rev), "names for researcher review")
     from collections import Counter
     print(TSV, len(rows), "rows")
     for k, v in sorted(Counter((r["action"], r["status"]) for r in rows).items()):

@@ -163,7 +163,8 @@ not found is useful information. A run reported as "done" when it was not costs 
 
 ## Where a researcher's judgement is required
 
-These are open and cannot be resolved by an agent.
+These are open and cannot be resolved by an agent. The queues themselves are in
+[`review/`](review/README.md), one spreadsheet each.
 
 - 63 *R. toruloides* gene-name conflicts where published names disagree
 - 10 transporter predictions needing a membrane or direction confirmed

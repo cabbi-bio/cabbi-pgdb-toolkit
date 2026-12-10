@@ -98,4 +98,4 @@ It fires on 12 Li Rt rows and changes the outcome for exactly one:
   one. The output is unchanged for these -- the old code reached the same gene -- but the reason is
   now explicit rather than a fallback.
 
-Found while building `out/rt_li2026_id_review.tsv` (see `scripts/review_queue.py`).
+Found while building `review/rt_li2026_id_review.tsv` (see `scripts/review_queue.py`).
