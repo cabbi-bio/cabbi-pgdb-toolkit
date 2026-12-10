@@ -89,9 +89,28 @@ What does clear it:
   **that URL**, which evicts just that entry
 - clearing the site's cached data
 
+**Confirmed 10 Dec.** Safari showed the full list of seven; Chrome showed six until the cached entry
+was cleared by the steps above, then showed seven. So whether someone sees SD108 depends entirely on
+whether their browser happened to cache the list before it went live.
+
 **This affects other people, not just one browser.** Anyone who visited the site in the week before
-SD108 went live has the same stale list and will not see it. Worth saying out loud before anyone is
-told to go and look.
+SD108 went live has the same stale list and will not see it. Researchers need telling -- text to
+send is below.
+
+### Text to send the researchers
+
+> The *Issatchenkia orientalis* SD108 database is live at
+> https://cabbi-biocyc.igb.illinois.edu/SD108/organism-summary
+>
+> If you open the organism chooser and do not see it listed, your browser is holding a week-old
+> copy of the organism list. Opening the site in a private or incognito window will show it. To fix
+> it in your normal window, visit
+> https://cabbi-biocyc.igb.illinois.edu/get-organisms-json
+> and reload that page with Cmd-Shift-R (Ctrl-Shift-R on Windows), then go back to the database.
+>
+> Note that it is listed as **Pichia kudriavzevii SD108** -- the same organism as *Issatchenkia
+> orientalis*, under the other accepted name. Searching "Issatchenkia" in the chooser will not find
+> it yet.
 
 **Separately, SD108 carries no synonyms.** It is the only one of the seven whose entry has no
 `synonyms` key at all; every other database has one. The chooser searches synonyms, so typing
