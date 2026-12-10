@@ -5,7 +5,6 @@ data into them, and tracking the decisions that need a researcher.
 
 **Start here:** [`STATUS.md`](STATUS.md) is the current state of everything.
 **Working with an agent?** Read [`AGENTS.md`](AGENTS.md) before changing any database.
-[`MEETING-2026-12-10.md`](MEETING-2026-12-10.md) is the open questions in one place.
 
 ## The databases
 
