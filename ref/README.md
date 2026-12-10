@@ -27,6 +27,7 @@ need a browser. The script names each one and where to get it. The table below i
 | `rt88_growth/` | Jagtap/Rao RNA-seq counts and growth data | `github.com/raogroupuiuc/rt88_growth` |
 | `zhao_sites/` | Xu et al. 2025 integration sites, Tables S2–S4 | Illinois Data Bank IDB-4854964 |
 | `jagtap2021_idb/` | Jagtap 2021 supporting data | Illinois Data Bank |
+| `dubinkina2024/` | Dubinkina 2024 supplementary tables — Table S2 is the TPM matrix (5,142 genes x 123 samples, 27 of them SD108) | PMC10783018 supplementary files; PMID 38018981 |
 | `cao2022_tal/` | Cao 2022 TAL target genes, primers, sgRNA sequences | journal supplementary files |
 
 Two things worth knowing before re-downloading:
