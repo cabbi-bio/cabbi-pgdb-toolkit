@@ -119,21 +119,24 @@ old uncurated `ISORI2` and not the curated database. Both belong in the menu; th
 SD108 its synonyms, on the same organism frame the omics-link note needs, so one Lisp batch covers
 both. `out/probe_organism_frame.lisp` reports what that frame holds now.
 
-## Open gap: the databases do not point at the omics files
+## Item H is complete, both halves
 
-Item H decided that people get the omics files **through the GitHub repository**, and the
-repository's README lists and links all of them. That half is done.
+**Done and verified live 10 Dec.** Every database that has omics files now carries an
+"Experimental data files" note on its organism summary page, describing the repository and linking
+to it, with the right file count for that organism:
 
-**The other half is not.** Nothing inside any database points at the repository. A researcher
-looking at IFO0880Cyc in a browser has no way to discover that the omics files exist. Searched the
-edit batches: 1,321 comments were written to gene pages, and not one carries a repository or omics
-URL.
+| Database | Note says | Repository has |
+|---|---|---|
+| `SD108` | 5 Omics Viewer files | 5 |
+| `IFO0880` | 8 Omics Viewer files | 8 |
+| `YARLIY64008` | 3 Omics Viewer files | 3 |
 
-Next step is `out/probe_organism_frame.lisp` -- a read-only probe that finds the frame whose
-comment shows on each database's organism page and reports whether a link is already there. The
-edit batch gets written against what it reports rather than against a guess.
+16 in total, matching `omics/` exactly. The note names the papers each file comes from, points at
+the README for what each one holds and how to load it, and flags that one file's column headings
+are provisional pending the growth-condition naming decision.
 
-Three databases need it: `IFO0880Cyc` (8 files), `SD108Cyc` (5), `YARLIY64008BASE` (3).
+So both directions work now: the repository lists and links the files, and each database points
+back at the repository.
 
 ## Action: confirm the PGDBs are in IGB CNRG's backups
 
