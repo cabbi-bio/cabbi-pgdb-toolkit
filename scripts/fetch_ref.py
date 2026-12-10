@@ -83,6 +83,19 @@ GITHUB_FILES = [
 ]
 
 MANUAL = [
+    ("shen2024", "TableS10c_AbsProtIoSC108.csv",
+     "Shen 2024 absolute protein abundance in I. orientalis SD108",
+     "Illinois Data Bank doi:10.13012/B2IDB-7981190_V1 (CC BY). The site serves files to a browser "
+     "only, so these are downloaded by hand; see scripts/shen_omics.py"),
+    ("shen2024", "TableS11b_RelProtIo.csv",
+     "Shen 2024 relative protein, I. orientalis",
+     "the same deposit"),
+    ("shen2024", "TableS11d_RelProtIoResp.csv",
+     "Shen 2024 relative protein, respiratory",
+     "the same deposit"),
+    ("shen2024", "Fig3a_MetabolicFluxYeasts.csv",
+     "Shen 2024 central-carbon flux",
+     "the same deposit"),
     ("dubinkina2024", "TableS2_TPM.xlsx",
      "Dubinkina 2024 Table S2 -- TPM expression, 5,142 genes x 123 samples (27 of them SD108)",
      "PMC10783018 supplementary files; also fetchable from the Europe PMC supplementaryFiles endpoint"),
