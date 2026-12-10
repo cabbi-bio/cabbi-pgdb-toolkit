@@ -155,6 +155,20 @@ The Pathway Tools steps need the server (`cabbi-biocyc.igb.illinois.edu`) and ar
 - **A genome with thousands of scaffolds cannot be built through the GUI** — the wizard's dialogs
   run off the screen. Use batch mode (`pathway-tools -patho`), as in `BUILD-SD108.md`.
 
+### *Issatchenkia orientalis* SD108 — Shen 2024, proteomics across 16 growth conditions
+
+| File | What it holds |
+|---|---|
+| [`io_shen2024_proteomics_abs_batch.tsv`](omics/io_shen2024_proteomics_abs_batch.tsv) | absolute protein abundance in batch growth, four replicates and their mean |
+| [`io_shen2024_proteomics_relative.tsv`](omics/io_shen2024_proteomics_relative.tsv) | relative abundance across all 16 conditions: batch, plus carbon-, nitrogen- and phosphorus-limited chemostats at five dilution rates each |
+
+4,746 proteins in the absolute table, 1,871 in the relative one. No sequence matching was needed:
+the authors published their own UniProt-to-`JL09_g####` assignment in Table S10c, and it is used in
+preference to our reciprocal-best-hit pairing, which disagrees with it on 25 proteins.
+
+Source: Illinois Data Bank [doi:10.13012/B2IDB-7981190_V1](https://doi.org/10.13012/B2IDB-7981190_V1)
+(CC BY). Built by [`scripts/shen_omics.py`](scripts/shen_omics.py).
+
 ### *Issatchenkia orientalis* SD108 — Dubinkina 2024, acid-stress RNA-seq
 
 | File | What it holds |

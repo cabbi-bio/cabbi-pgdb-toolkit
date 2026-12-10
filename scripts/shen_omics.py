@@ -111,9 +111,87 @@ def inspect():
     print("\nThe pairing to SD108 genes is at %s" % os.path.relpath(PAIRS, HERE))
 
 
+# Shen's own column codes for SD108, from TableS1_GrowthCondition.txt. B is batch; C/N/P are
+# carbon-, nitrogen- and phosphorus-limited chemostats at five dilution rates.
+RATES = {"1": "0.12", "2": "0.18", "3": "0.23", "4": "0.34", "5": "0.45"}
+LIMS = {"C": "c", "N": "n", "P": "p"}
+
+
+def condition_id(code):
+    """Shen's column code -> a growth-condition identifier under the project convention."""
+    if code == "B":
+        return "io-sd108_batch_cs-glucose_lim-none_tea-oxygen_medium-ynb"
+    m = re.fullmatch(r"([CNP])([1-5])", code)
+    if not m:
+        return None
+    return "io-sd108_chemo-d%s_cs-glucose_lim-%s_tea-oxygen_medium-ynb" % (
+        RATES[m.group(2)], LIMS[m.group(1)])
+
+
 def build():
-    sys.exit("run `inspect` first and report what it says -- build is shaped to the real layout, "
-             "which has not been seen yet")
+    import csv
+    abs_p = os.path.join(REF, "TableS10c_AbsProtIoSC108.csv")
+    rel_p = os.path.join(REF, "TableS11b_RelProtIo.csv")
+    for f in (abs_p, rel_p):
+        if not os.path.exists(f):
+            sys.exit("missing %s -- see this script's docstring" % os.path.relpath(f, HERE))
+
+    absr = list(csv.DictReader(open(abs_p, encoding="utf-8-sig")))
+    # The authors published their own UniProt-to-locus-tag assignment. Prefer it over our
+    # sequence-based pairing, which disagrees with it on 25 proteins.
+    ent2gene = {r["Entry"]: r["geneID"] for r in absr
+                if r.get("geneID", "").startswith("JL09_g")}
+
+    os.makedirs(OMICS, exist_ok=True)
+    written = []
+
+    # --- absolute abundance, the batch condition, four replicates and their mean
+    reps = [c for c in absr[0] if c and c.startswith("replicate")]
+    rows = []
+    for r in absr:
+        g = r.get("geneID", "")
+        if not g.startswith("JL09_g"):
+            continue
+        vals = [r.get(c, "") or "" for c in reps] + [r.get("mean", "") or ""]
+        if not any(vals):
+            continue
+        rows.append([g] + vals)
+    cid_b = condition_id("B")
+    hdr = ["gene"] + ["%s_rep-%d" % (cid_b, i + 1) for i in range(len(reps))] + [cid_b]
+    out = os.path.join(OMICS, "io_shen2024_proteomics_abs_batch.tsv")
+    with open(out, "w") as fh:
+        fh.write("\t".join(hdr) + "\n")
+        for r in rows:
+            fh.write("\t".join(r) + "\n")
+    written.append((out, len(rows), len(hdr) - 1))
+
+    # --- relative abundance across all sixteen conditions
+    relr = list(csv.DictReader(open(rel_p, encoding="utf-8-sig")))
+    codes = [c for c in relr[0] if c and c != "Entry"]
+    unknown = [c for c in codes if not condition_id(c)]
+    if unknown:
+        sys.exit("unrecognised condition codes in TableS11b: %s" % unknown)
+    rows, dropped = [], []
+    for r in relr:
+        g = ent2gene.get(r["Entry"])
+        if not g:
+            dropped.append(r["Entry"])
+            continue
+        rows.append([g] + [(r.get(c, "") or "") for c in codes])
+    out2 = os.path.join(OMICS, "io_shen2024_proteomics_relative.tsv")
+    with open(out2, "w") as fh:
+        fh.write("\t".join(["gene"] + [condition_id(c) for c in codes]) + "\n")
+        for r in rows:
+            fh.write("\t".join(r) + "\n")
+    written.append((out2, len(rows), len(codes)))
+
+    for path, n, ncol in written:
+        print("  %-54s %5d genes x %d columns" % (os.path.relpath(path, HERE), n, ncol))
+    if dropped:
+        print("\n  %d rows dropped from the relative table: no locus tag in the authors' own"
+              % len(dropped))
+        print("  assignment. Mostly mass-spectrometry contaminants -- %s are human keratins."
+              % ", ".join(d for d in dropped[:3] if d.startswith("P")) or "several")
 
 
 if __name__ == "__main__":

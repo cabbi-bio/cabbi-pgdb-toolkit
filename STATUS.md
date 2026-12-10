@@ -68,6 +68,26 @@ This matters beyond housekeeping: the recommendation to grant researchers write 
 grounded on the databases being recoverable. Until this is answered, that recommendation rests on
 an assumption.
 
+## 1a-quater. Omics Viewer files for SD108 -- Shen 2024 (9 Dec)
+
+Two files in `omics/`, built by `scripts/shen_omics.py` from the paper's Illinois Data Bank deposit
+(doi:10.13012/B2IDB-7981190_V1, CC BY): absolute protein abundance in batch growth (4,746 proteins,
+four replicates) and relative abundance across all 16 growth conditions (1,871 proteins).
+
+**No gene mapping was needed.** The authors published their own UniProt-to-`JL09_g####` assignment
+in Table S10c. Where it overlaps our reciprocal-best-hit pairing the two agree on 1,046 proteins and
+disagree on 25; the authors' own assignment is used throughout.
+
+All 16 conditions are registered: batch, plus carbon-, nitrogen- and phosphorus-limited chemostats
+at dilution rates 0.12, 0.18, 0.23, 0.34 and 0.45 per hour. Table S1 of the deposit confirms the
+rates corrected earlier.
+
+**Not yet test-loaded**, same as the Dubinkina files.
+
+Still unused from the deposit: `TableS7_FluxIo.csv` (reaction-level flux, 328 KB) and
+`TableS15_FunctionAssignment.txt`. Flux is per reaction rather than per gene, so it would load
+differently.
+
 ## 1a-ter. Omics Viewer files for SD108 -- Dubinkina 2024 (9 Dec)
 
 Three files in `omics/`, built by `scripts/dubinkina_omics.py` from Table S2 of the paper:
