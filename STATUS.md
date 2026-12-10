@@ -54,35 +54,38 @@ external-format); SRI support email drafted. 85 TIP transporter proposals are le
 Old live database: `~/ifo0880cyc-live-2026-12-09` plus a tarball. Registry metadata renamed to `*.stale-2026-12-09`.
 Details and rollback: `FINAL-BUILD-IFO0880.md`. **LIVE on the public site** (IT restart 9 Dec; public-site checks passed).
 
-## The organism chooser shows the wrong I. orientalis database
+## The organism chooser: stale browser cache, and SD108 has no synonyms
 
-**Confirmed 10 Dec by fetching both summary pages:**
+**The server is correct.** `https://cabbi-biocyc.igb.illinois.edu/get-organisms.js` reports **7**
+organisms, SD108 among them:
 
-| Database | Name it reports | In the chooser? |
-|---|---|---|
-| `ISORI2BASE` | `Pichia kudriavzevii` | **yes** -- this is the entry people see |
-| `SD108Cyc` | `Pichia kudriavzevii SD108` | **no** |
+```
+ECOLI           Escherichia coli K-12 substr. MG1655 reference genome
+GCF_029532465   Lipomyces tetrasporus NRRL Y-64009
+ISORI2          Pichia kudriavzevii
+SD108           Pichia kudriavzevii SD108
+IFO0880         Rhodotorula toruloides
+YARLIY64008     Yarrowia lipolytica
+ZYGROU1         Zygosaccharomyces rouxii
+```
 
-So the only *I. orientalis* entry in the chooser is the old JGI database, the one with no gene
-names, synonyms or links at all. Anyone picking "Pichia kudriavzevii" from that menu lands on the
-uncurated one.
+A chooser showing 6 is serving a **cached copy of that file from before SD108 existed**. The page
+pulls it as plain `/get-organisms.js` with no `?v=` cache-busting string, unlike the CSS and other
+scripts, so browsers hold on to it. Closing a tab does not clear it; a hard reload does
+(**Cmd-Shift-R**), or clear the site's cached files.
 
-This is not the web-server restart. SD108 is live and served
-(https://cabbi-biocyc.igb.illinois.edu/SD108/organism-summary returns 200, titled "Summary of
-Pichia kudriavzevii SD108"). The screenshot is the **desktop GUI** chooser, which reads its own
-`ptools-local` and caches the list when it starts. Two things to check, cheapest first:
+**Separate and worth fixing: SD108 has no synonyms.** Compare the two entries the server sends:
 
-1. Quit and relaunch the GUI. A session started before SD108Cyc was built will not list it.
-2. If that does not do it, the GUI is reading a different `ptools-local` than the service:
-   ```
-   sudo find / -maxdepth 6 -type d -name "sd108cyc" 2>/dev/null
-   ```
-   and compare against where the GUI looks.
+| Entry | Synonyms it carries |
+|---|---|
+| `ISORI2` | Issatchenkia orientalis, Candida krusei, Saccharomyces krusei, and four more |
+| `SD108` | **none** |
 
-**Once it does appear there will be two near-identical entries**, `Pichia kudriavzevii` and
-`Pichia kudriavzevii SD108`, one of them uncurated. Renaming or unpublishing `ISORI2BASE` is worth
-deciding before researchers are pointed at the chooser -- it is the same confusion that item K
-raises for the two *L. tetrasporus* builds.
+The chooser searches synonyms. So typing "Issatchenkia orientalis" -- the name the researchers
+actually use, and the name used throughout the project -- finds the old uncurated database and
+**not** the curated one. Adding synonyms to SD108Cyc's organism frame fixes that, and it is the same
+frame the omics-link note needs, so one Lisp batch can do both. `out/probe_organism_frame.lisp`
+already reports what that frame holds.
 
 ## Open gap: the databases do not point at the omics files
 
