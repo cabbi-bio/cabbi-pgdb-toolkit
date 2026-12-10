@@ -163,8 +163,7 @@ not found is useful information. A run reported as "done" when it was not costs 
 
 ## Where a researcher's judgement is required
 
-These are open and cannot be resolved by an agent. See
-[`MEETING-2026-12-10.md`](MEETING-2026-12-10.md) for the full list.
+These are open and cannot be resolved by an agent.
 
 - 63 *R. toruloides* gene-name conflicts where published names disagree
 - 10 transporter predictions needing a membrane or direction confirmed

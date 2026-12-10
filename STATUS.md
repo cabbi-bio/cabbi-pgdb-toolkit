@@ -6,11 +6,12 @@ trial-build instructions.* Working folder from now on: `cabbi_biocyc/`.
 
 ## Meeting, 10 Dec 2026
 
-Agenda, notes and the decisions needed from researchers: **`MEETING-2026-12-10.md`**. It carries the
-four review queues (63 Rt name conflicts, 10 real transporter decisions, 151 Io pair rows, 275
-consequential Li 2026 rows), the condition-convention ratification, the missing DOIs, and the
-engineered-strain blocker. It also contains an addendum on what it would take for the researchers to
-do this work themselves with Claude: access, conventions, and a suggested one-hour pilot.
+Agenda and notes are kept **outside this repository**, alongside it as `MEETING-2026-12-10.md`.
+They cover the four review queues (63 Rt name conflicts, 10 real transporter decisions, 151 Io pair
+rows, 275 consequential Li 2026 rows), the condition-convention ratification, the engineered-strain
+blocker, and the steps needed for researchers to do this work themselves with Claude.
+
+The queues themselves are in `out/` and are part of this repository.
 
 ## 0. Researcher answers (from an earlier meeting; relayed by Jessie 9 Dec)
 
