@@ -84,6 +84,7 @@ build/       generated PathoLogic input packages — NOT in git
 | `conditions.py` | Validates the growth-condition registry; renames media files |
 | `strains.py` | Validates the engineered-strain manifest |
 | `make_omics_files.py` | Omics Viewer files from Jagtap 2021 and Li 2026 |
+| `fetch_ref.py` | Refills `ref/` from public sources |
 | `media_to_fba.py` | Turns a media definition into a MetaFlux `nutrients:` block |
 
 ## Omics Viewer data files
@@ -124,11 +125,15 @@ Column headings are condition IDs from [`registry/conditions.tsv`](registry/cond
 ## Getting set up
 
 ```bash
-brew install diamond        # needed by rbh_pair.py
+brew install diamond                    # needed by rbh_pair.py
+python3 scripts/fetch_ref.py --check    # see what reference data is missing
+python3 scripts/fetch_ref.py            # download it
 ```
 
-Then refill `ref/` from the sources listed in [`ref/README.md`](ref/README.md). Everything else runs
-on the Python standard library.
+`fetch_ref.py` refills `ref/` from public sources — NCBI assemblies, UniProt proteomes, the
+iIsor850 model, the Rao lab RNA-seq. Four sources are journal supplements or data-bank deposits
+that need a browser; the script names them and says where to get each. Everything else runs on the
+Python standard library.
 
 The Pathway Tools steps need the server (`cabbi-biocyc.igb.illinois.edu`) and are written out in
 [`BUILD-SD108.md`](BUILD-SD108.md), [`FINAL-BUILD-IFO0880.md`](FINAL-BUILD-IFO0880.md) and

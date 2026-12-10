@@ -67,6 +67,10 @@ source data  →  reviewable TSV  →  Lisp batch  →  mock test  →  dry run 
 Reference data goes in `ref/<name>/` with a row added to [`ref/README.md`](ref/README.md) saying
 where it came from. `ref/` is gitignored because it is large, so that table is the only record.
 
+If a source has a public download URL, add it to `scripts/fetch_ref.py` rather than downloading it
+by hand, so the next person does not have to. Run `python3 scripts/fetch_ref.py --check` to see
+what is missing.
+
 **Step 2 — Generate a reviewable table.**
 The script writes a TSV to `registry/` with one row per proposed change and a column saying *why*.
 A human must be able to read this file and disagree with it. If the table is not reviewable, the
@@ -129,6 +133,11 @@ off the bottom of the screen. Use batch mode — see [`BUILD-SD108.md`](BUILD-SD
 
 **The Pathway Hole Filler crashes** on this server with a `US-ASCII` encoding error. Reported to
 SRI, unresolved. Build without it.
+
+**UniProt renames its API fields.** The Rhea cross-reference field is `rhea`; both `xref_rhea` and
+`xref_rhea_full` are rejected with a bare HTTP 400 that says nothing useful. When a UniProt query
+returns 400, check the field names against
+`https://rest.uniprot.org/configure/uniprotkb/result-fields` before assuming the data is gone.
 
 **There is no version attribute in `organism-params.dat`.** A PGDB's version is its directory name
 plus the `default-version` file. Renaming the directory is the supported route.

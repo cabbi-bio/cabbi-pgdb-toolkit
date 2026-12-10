@@ -1,8 +1,19 @@
 # Reference data — not in git
 
 This folder holds ~171 MB of downloaded source data. It is **deliberately not tracked**: every file
-is re-downloadable from a public source, and git is the wrong place for assembly FASTAs. This file
-is the record of what belongs here and where each piece came from, so a fresh clone can be refilled.
+is re-downloadable from a public source, and git is the wrong place for assembly FASTAs.
+
+**To refill a fresh clone:**
+```bash
+python3 scripts/fetch_ref.py --check    # what is missing
+python3 scripts/fetch_ref.py            # fetch it
+```
+That script pulls the 11 automatically fetchable sources — the NCBI assemblies, the UniProt
+proteomes, the iIsor850 model and the Rao lab RNA-seq — and reports the rest. It has been checked
+against this folder: the files it produces are byte-identical to the ones here.
+
+The four sources it cannot fetch are journal supplements and Illinois Data Bank deposits, which
+need a browser. The script names each one and where to get it. The table below is the full record.
 
 | Folder | What it is | Source |
 |---|---|---|
