@@ -189,12 +189,14 @@ back at the repository.
 
 ## Action: confirm the PGDBs are in IGB CNRG's backups
 
-**What to ask for.** Two directories on `cabbi-biocyc.igb.illinois.edu`:
+**What to ask for.** One directory on `cabbi-biocyc.igb.illinois.edu`:
 
 ```
-/opt/pathway-data/ptools-local/pgdbs/user/
-/opt/pathway-data/ptools-local/pgdbs/registry/
+/opt/pathway-data/ptools-local/pgdbs/
 ```
+
+**Measured 10 Dec: 1.5 GB in total** -- `user/` is 1.5 GB and `registry/` is 8 KB. It holds nothing
+else; the bundled MetaCyc and EcoCyc databases live elsewhere, so there is nothing to exclude.
 
 `user/` holds the databases themselves -- one directory per database (`ifo0880cyc/`, `sd108cyc/`),
 each with a version subdirectory containing `kb/`, `input/`, `reports/` and a `default-version`
@@ -203,9 +205,6 @@ file. `registry/` holds the registry metadata and the source files each build wa
 The irreplaceable file is the knowledge base itself, e.g.
 `pgdbs/user/sd108cyc/29.5/kb/sd108base.ocelot`. Every curated name, synonym, note and link lives
 there.
-
-Do **not** ask for all of `pgdbs/` -- it also contains the bundled MetaCyc and EcoCyc databases,
-which are large and reinstallable from SRI.
 
 **Why it matters, in one line for the ticket:** most of this is reproducible from the public
 repository, but edits made through the Pathway Tools interface are not. The "Experimental data
