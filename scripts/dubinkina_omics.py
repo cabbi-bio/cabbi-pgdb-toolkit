@@ -26,12 +26,25 @@ Stage 1 needs none of that and runs now.
 
 import os
 import re
+import subprocess
 import sys
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 XLSX = os.path.join(HERE, "ref/dubinkina2024/TableS2_TPM.xlsx")
 TPM = os.path.join(HERE, "out/io_dubinkina_sd108_tpm.tsv")
 PICKUD = os.path.join(HERE, "ref/dubinkina2024/Pickud1_proteins.fasta")
+SD108_FAA = os.path.join(HERE, "ref/ncbi_io/ncbi_dataset/data/GCA_000764455.1/protein.faa")
+PAIRS = os.path.join(HERE, "out/io_sd108_pickud1_rbh.tsv")
+OMICS = os.path.join(HERE, "omics")
+
+# JGI FASTA headers vary by portal and vintage. Table S2 keys on the numeric protein ID in
+# "jgi.p|Pickud1|N", so whichever header form the download uses, we reduce it to that N.
+PICKUD_HEADER_PATTERNS = [
+    r"jgi\.p\|Pickud1\|(\d+)",
+    r"jgi\|Pickud1\|(\d+)",
+    r"^Pickud1\|(\d+)",
+    r"^(\d+)\b",
+]
 
 # Sample-column name -> condition. The acid treatments are deliberately left unnamed: the growth
 # condition convention has no way to record a compound's concentration yet, so 40 g/L and 80 g/L
@@ -99,6 +112,64 @@ def extract():
     print("See this script's docstring for where to get it.")
 
 
+def pick_header_pattern(path):
+    """Work out which header form this FASTA uses, rather than assuming one."""
+    heads = []
+    with open(path) as fh:
+        for line in fh:
+            if line.startswith(">"):
+                heads.append(line[1:].strip())
+                if len(heads) >= 50:
+                    break
+    if not heads:
+        sys.exit("%s has no FASTA headers" % path)
+    for pat in PICKUD_HEADER_PATTERNS:
+        hits = sum(1 for h in heads if re.search(pat, h))
+        if hits >= max(1, len(heads) // 2):
+            return pat, hits, len(heads)
+    sys.exit(
+        "cannot find a Pickud1 protein ID in these headers, so the file cannot be joined to\n"
+        "Table S2. First few headers:\n  %s\n\n"
+        "Expected the numeric ID used by 'jgi.p|Pickud1|N'. If the download uses another form,\n"
+        "add its pattern to PICKUD_HEADER_PATTERNS." % "\n  ".join(heads[:3])
+    )
+
+
+def run_rbh():
+    pat, hits, seen = pick_header_pattern(PICKUD)
+    print("  Pickud1 headers: %d of first %d matched %s" % (hits, seen, pat))
+    cmd = [sys.executable, os.path.join(HERE, "scripts/rbh_pair.py"),
+           "--a", SD108_FAA, "--a-id", r"(JL09_g\d+)",
+           "--b", PICKUD, "--b-id", pat,
+           "-o", PAIRS]
+    print("  running reciprocal best hits (this takes a few minutes)")
+    r = subprocess.run(cmd)
+    if r.returncode != 0:
+        sys.exit("rbh_pair.py failed")
+
+
+def load_pairs():
+    """Pickud1 protein ID -> SD108 locus tag, confident reciprocal best hits only."""
+    m, ambiguous = {}, 0
+    with open(PAIRS) as fh:
+        hdr = fh.readline().rstrip("\n").split("\t")
+        ia, ib = hdr.index("a_id"), hdr.index("b_id")
+        ic, icl = hdr.index("confident"), hdr.index("class")
+        for line in fh:
+            f = line.rstrip("\n").split("\t")
+            if len(f) <= max(ia, ib, ic, icl):
+                continue
+            if f[icl] != "RBH" or f[ic] not in ("yes", "True", "true", "1"):
+                continue
+            if not f[ib]:
+                continue
+            if f[ib] in m:          # two SD108 genes claiming one Pickud1 gene
+                ambiguous += 1
+                continue
+            m[f[ib]] = f[ia]
+    return m, ambiguous
+
+
 def build():
     if not os.path.exists(TPM):
         sys.exit("run `extract` first")
@@ -112,7 +183,107 @@ def build():
             "A JGI account is needed for that download."
             % os.path.relpath(PICKUD, HERE)
         )
-    sys.exit("stage 2 is not written yet -- the mapping input has never been available to test against")
+    if not os.path.exists(SD108_FAA):
+        sys.exit("missing SD108 proteins: %s -- run scripts/fetch_ref.py" % SD108_FAA)
+
+    if not os.path.exists(PAIRS):
+        run_rbh()
+    pairs, ambiguous = load_pairs()
+    print("  %d Pickud1 genes map confidently to an SD108 gene" % len(pairs))
+    if ambiguous:
+        print("  %d dropped: more than one SD108 gene claimed the same Pickud1 gene" % ambiguous)
+
+    # --- read the extracted TPM matrix
+    with open(TPM) as fh:
+        hdr = fh.readline().rstrip("\n").split("\t")
+        samples = hdr[1:]
+        data = {}
+        for line in fh:
+            f = line.rstrip("\n").split("\t")
+            gid = re.sub(r".*\|", "", f[0])          # jgi.p|Pickud1|123 -> 123
+            data[gid] = f[1:]
+
+    hit = {g: v for g, v in data.items() if g in pairs}
+    print("  %d of %d Table S2 genes carried through to SD108" % (len(hit), len(data)))
+    if not hit:
+        sys.exit("nothing mapped -- the ID forms in the two files do not correspond")
+
+    # --- group replicate columns by condition
+    groups = {}
+    for i, sname in enumerate(samples):
+        key = re.sub(r"_rep\d+$", "", re.sub(r"^SD108_", "", sname))
+        groups.setdefault(key, []).append(i)
+
+    def mean(vals):
+        nums = [float(v) for v in vals if v not in ("", None)]
+        return sum(nums) / len(nums) if nums else None
+
+    import math
+    os.makedirs(OMICS, exist_ok=True)
+    written = []
+
+    def write(path, header, rows):
+        with open(path, "w") as fh:
+            fh.write("\t".join(header) + "\n")
+            for r in rows:
+                fh.write("\t".join(r) + "\n")
+        written.append((path, len(rows)))
+
+    named = [k for k in groups if k in CONDITIONS]
+    unnamed = [k for k in groups if k not in CONDITIONS]
+    ctrl = "0h_ctrl"
+
+    # mean TPM per named condition
+    rows = []
+    for g, vals in sorted(hit.items(), key=lambda kv: pairs[kv[0]]):
+        out = [pairs[g]]
+        for k in sorted(named):
+            m = mean([vals[i] for i in groups[k]])
+            out.append("" if m is None else "%.4g" % m)
+        rows.append(out)
+    write(os.path.join(OMICS, "io_dubinkina2024_rnaseq_tpm_means.tsv"),
+          ["gene"] + [CONDITIONS[k][0] for k in sorted(named)], rows)
+
+    # log2 fold change against the pH 5.5 control
+    if ctrl in groups:
+        rows = []
+        for g, vals in sorted(hit.items(), key=lambda kv: pairs[kv[0]]):
+            base = mean([vals[i] for i in groups[ctrl]])
+            if not base:
+                continue
+            out = [pairs[g]]
+            any_val = False
+            for k in sorted(k for k in named if k != ctrl):
+                m = mean([vals[i] for i in groups[k]])
+                if m is None:
+                    out.append("")
+                else:
+                    out.append("%.4f" % math.log2((m + 1.0) / (base + 1.0)))
+                    any_val = True
+            if any_val:
+                rows.append(out)
+        write(os.path.join(OMICS, "io_dubinkina2024_rnaseq_log2fc_vs_ph5.5.tsv"),
+              ["gene"] + [CONDITIONS[k][0] for k in sorted(k for k in named if k != ctrl)], rows)
+
+    # the acid treatments, which the convention cannot name yet -- kept, clearly marked
+    if unnamed:
+        rows = []
+        for g, vals in sorted(hit.items(), key=lambda kv: pairs[kv[0]]):
+            out = [pairs[g]]
+            for k in sorted(unnamed):
+                m = mean([vals[i] for i in groups[k]])
+                out.append("" if m is None else "%.4g" % m)
+            rows.append(out)
+        write(os.path.join(OMICS, "io_dubinkina2024_rnaseq_tpm_acids_PROVISIONAL.tsv"),
+              ["gene"] + ["PROVISIONAL_" + k for k in sorted(unnamed)], rows)
+
+    print()
+    for path, n in written:
+        print("  %-62s %d genes" % (os.path.relpath(path, HERE), n))
+    if unnamed:
+        print("\n  The acid file's column names are PROVISIONAL. The condition convention has no\n"
+              "  concentration modifier, so 40 g/L and 80 g/L collide on one identifier. Rename\n"
+              "  those columns once meeting item E is settled, then this file is loadable too.")
 
 
 if __name__ == "__main__":
