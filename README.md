@@ -154,3 +154,18 @@ The Pathway Tools steps need the server (`cabbi-biocyc.igb.illinois.edu`) and ar
   for it.
 - **A genome with thousands of scaffolds cannot be built through the GUI** — the wizard's dialogs
   run off the screen. Use batch mode (`pathway-tools -patho`), as in `BUILD-SD108.md`.
+
+### *Issatchenkia orientalis* SD108 — Dubinkina 2024, acid-stress RNA-seq
+
+| File | What it holds |
+|---|---|
+| [`io_dubinkina2024_rnaseq_tpm_means.tsv`](omics/io_dubinkina2024_rnaseq_tpm_means.tsv) | mean TPM per condition, pH 5.5 down to pH 1.5 |
+| [`io_dubinkina2024_rnaseq_log2fc_vs_ph5.5.tsv`](omics/io_dubinkina2024_rnaseq_log2fc_vs_ph5.5.tsv) | log2 fold-change of each pH against the pH 5.5 control |
+| [`io_dubinkina2024_rnaseq_tpm_acids_PROVISIONAL.tsv`](omics/io_dubinkina2024_rnaseq_tpm_acids_PROVISIONAL.tsv) | 3-HP and citramalate at 40 and 80 g/L. **Column names are provisional**: the condition convention cannot yet record a concentration, so the two doses would collide on one identifier. See the growth-condition question in the project notes. |
+
+4,220 of the paper's 5,140 genes carry through to SD108 genes. Built by
+[`scripts/dubinkina_omics.py`](scripts/dubinkina_omics.py), which maps JGI Mycocosm Pickud1 gene
+models onto `JL09_g####` locus tags by reciprocal best hits. That mapping was checked against an
+independent route — the `C5L36_` locus tags carried in the JGI FASTA headers, joined through
+UniProt to the SD108 pairing we already had — and the two agree on all 4,213 genes where both give
+an answer.

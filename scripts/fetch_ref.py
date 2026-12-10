@@ -83,6 +83,12 @@ GITHUB_FILES = [
 ]
 
 MANUAL = [
+    ("dubinkina2024", "TableS2_TPM.xlsx",
+     "Dubinkina 2024 Table S2 -- TPM expression, 5,142 genes x 123 samples (27 of them SD108)",
+     "PMC10783018 supplementary files; also fetchable from the Europe PMC supplementaryFiles endpoint"),
+    ("dubinkina2024", "Pickud1_GeneCatalog_proteins_20181128.aa.fasta.gz",
+     "JGI Mycocosm Pickud1 proteins -- the bridge from Table S2's gene IDs to SD108 genes",
+     "https://mycocosm.jgi.doe.gov/Pickud1/ -> Download -> filtered proteins (JGI account needed)"),
     ("li2026", "Li_et_al_Protein_Abundance_2026.xlsx",
      "Li et al. 2026 proteomics supplement (R. toruloides and Y. lipolytica)",
      "Metab Eng 93 (Jan 2026), PMID 40850368, doi:10.1016/j.ymben.2025.08.010 -- supplementary files"),

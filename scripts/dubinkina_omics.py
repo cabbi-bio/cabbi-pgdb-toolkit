@@ -24,8 +24,11 @@ the omics files.
 Stage 1 needs none of that and runs now.
 """
 
+import glob
+import gzip
 import os
 import re
+import shutil
 import subprocess
 import sys
 
@@ -33,6 +36,15 @@ HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 XLSX = os.path.join(HERE, "ref/dubinkina2024/TableS2_TPM.xlsx")
 TPM = os.path.join(HERE, "out/io_dubinkina_sd108_tpm.tsv")
 PICKUD = os.path.join(HERE, "ref/dubinkina2024/Pickud1_proteins.fasta")
+# JGI's download keeps its own name and is gzipped, so take whatever Pickud1 protein file is
+# there rather than making anyone rename it.
+PICKUD_GLOBS = [
+    "ref/dubinkina2024/Pickud1*proteins*.fasta",
+    "ref/dubinkina2024/Pickud1*proteins*.aa.fasta",
+    "ref/dubinkina2024/Pickud1*proteins*.fasta.gz",
+    "ref/dubinkina2024/Pickud1*proteins*.aa.fasta.gz",
+    "ref/dubinkina2024/Pickud1*.aa.fasta.gz",
+]
 SD108_FAA = os.path.join(HERE, "ref/ncbi_io/ncbi_dataset/data/GCA_000764455.1/protein.faa")
 PAIRS = os.path.join(HERE, "out/io_sd108_pickud1_rbh.tsv")
 OMICS = os.path.join(HERE, "omics")
@@ -112,6 +124,23 @@ def extract():
     print("See this script's docstring for where to get it.")
 
 
+def find_pickud():
+    """Locate the Pickud1 protein FASTA, decompressing a .gz copy if that is what was downloaded."""
+    if os.path.exists(PICKUD):
+        return PICKUD
+    for pat in PICKUD_GLOBS:
+        for hit in sorted(glob.glob(os.path.join(HERE, pat))):
+            if not hit.endswith(".gz"):
+                return hit
+            plain = hit[:-3]
+            if not os.path.exists(plain):
+                with gzip.open(hit, "rb") as fi, open(plain, "wb") as fo:
+                    shutil.copyfileobj(fi, fo)
+                print("  decompressed %s" % os.path.relpath(plain, HERE))
+            return plain
+    return None
+
+
 def pick_header_pattern(path):
     """Work out which header form this FASTA uses, rather than assuming one."""
     heads = []
@@ -173,7 +202,8 @@ def load_pairs():
 def build():
     if not os.path.exists(TPM):
         sys.exit("run `extract` first")
-    if not os.path.exists(PICKUD):
+    located = find_pickud()
+    if not located:
         sys.exit(
             "missing %s\n\n"
             "Table S2 is keyed on JGI Mycocosm Pickud1 gene models, and SD108Cyc is keyed on\n"
@@ -183,6 +213,8 @@ def build():
             "A JGI account is needed for that download."
             % os.path.relpath(PICKUD, HERE)
         )
+    globals()["PICKUD"] = located
+    print("  Pickud1 proteins: %s" % os.path.relpath(located, HERE))
     if not os.path.exists(SD108_FAA):
         sys.exit("missing SD108 proteins: %s -- run scripts/fetch_ref.py" % SD108_FAA)
 

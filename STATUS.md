@@ -54,6 +54,23 @@ external-format); SRI support email drafted. 85 TIP transporter proposals are le
 Old live database: `~/ifo0880cyc-live-2026-12-09` plus a tarball. Registry metadata renamed to `*.stale-2026-12-09`.
 Details and rollback: `FINAL-BUILD-IFO0880.md`. **LIVE on the public site** (IT restart 9 Dec; public-site checks passed).
 
+## 1a-ter. Omics Viewer files for SD108 -- Dubinkina 2024 (9 Dec)
+
+Three files in `omics/`, built by `scripts/dubinkina_omics.py` from Table S2 of the paper:
+mean TPM per condition, log2 fold-change against the pH 5.5 control, and the two organic acids
+in a separate provisionally-named file.
+
+4,220 of 5,140 genes carry through. The gene-ID mapping (JGI Mycocosm Pickud1 -> `JL09_g####`)
+was done by reciprocal best hits and then checked against an independent route through the
+`C5L36_` locus tags in the JGI headers: **the two routes agree on all 4,213 genes where both
+give an answer.**
+
+**Not yet test-loaded.** Whether the Omics Viewer resolves mixed-case `JL09_g1` against SD108Cyc's
+upcased frame IDs is a server-side check, the same one the IFO0880 files needed.
+
+The four acid conditions still have no registry identifiers, because the growth-condition
+convention has no concentration modifier and 40 g/L and 80 g/L would collide.
+
 ## 1a-bis. Omics Viewer files for IFO0880 (9 Dec)
 
 `omics/`: 8 files from `scripts/make_omics_files.py`.
