@@ -54,10 +54,10 @@ external-format); SRI support email drafted. 85 TIP transporter proposals are le
 Old live database: `~/ifo0880cyc-live-2026-12-09` plus a tarball. Registry metadata renamed to `*.stale-2026-12-09`.
 Details and rollback: `FINAL-BUILD-IFO0880.md`. **LIVE on the public site** (IT restart 9 Dec; public-site checks passed).
 
-## The organism chooser: stale browser cache, and SD108 has no synonyms
+## The organism chooser: a seven-day cache header, and SD108 has no synonyms
 
-**The server is correct.** `https://cabbi-biocyc.igb.illinois.edu/get-organisms.js` reports **7**
-organisms, SD108 among them:
+**The server is correct and so is the chooser code.** The list comes from an AJAX call to
+`/get-organisms-json`, which returns **7** organisms with SD108 among them:
 
 ```
 ECOLI           Escherichia coli K-12 substr. MG1655 reference genome
@@ -69,23 +69,36 @@ YARLIY64008     Yarrowia lipolytica
 ZYGROU1         Zygosaccharomyces rouxii
 ```
 
-A chooser showing 6 is serving a **cached copy of that file from before SD108 existed**. The page
-pulls it as plain `/get-organisms.js` with no `?v=` cache-busting string, unlike the CSS and other
-scripts, so browsers hold on to it. Closing a tab does not clear it; a hard reload does
-(**Cmd-Shift-R**), or clear the site's cached files.
+Driving the live site from a browser with no cache, `loadAllOrganisms()` returns all 7 and the
+chooser's own filter function passes them all through at the "All" setting.
 
-**Separate and worth fixing: SD108 has no synonyms.** Compare the two entries the server sends:
+**Why a hard reload does not fix it.** The server sends this with the list:
 
-| Entry | Synonyms it carries |
-|---|---|
-| `ISORI2` | Issatchenkia orientalis, Candida krusei, Saccharomyces krusei, and four more |
-| `SD108` | **none** |
+```
+CACHE-CONTROL: max-age=604800, public
+```
 
-The chooser searches synonyms. So typing "Issatchenkia orientalis" -- the name the researchers
-actually use, and the name used throughout the project -- finds the old uncurated database and
-**not** the curated one. Adding synonyms to SD108Cyc's organism frame fixes that, and it is the same
-frame the omics-link note needs, so one Lisp batch can do both. `out/probe_organism_frame.lisp`
-already reports what that frame holds.
+604,800 seconds is **seven days**. The list is fetched by AJAX, not as one of the page's own
+subresources, so Cmd-Shift-R re-fetches the page and leaves that cached response untouched. A
+browser that saw the list before SD108 existed keeps the old one for a week.
+
+What does clear it:
+
+- a private or incognito window -- the quickest confirmation
+- opening `https://cabbi-biocyc.igb.illinois.edu/get-organisms-json` directly and hard-reloading
+  **that URL**, which evicts just that entry
+- clearing the site's cached data
+
+**This affects other people, not just one browser.** Anyone who visited the site in the week before
+SD108 went live has the same stale list and will not see it. Worth saying out loud before anyone is
+told to go and look.
+
+**Separately, SD108 carries no synonyms.** It is the only one of the seven whose entry has no
+`synonyms` key at all; every other database has one. The chooser searches synonyms, so typing
+"Issatchenkia orientalis" -- the name used throughout this project and in the papers -- finds the
+old uncurated `ISORI2` and not the curated database. Both belong in the menu; the fix is to give
+SD108 its synonyms, on the same organism frame the omics-link note needs, so one Lisp batch covers
+both. `out/probe_organism_frame.lisp` reports what that frame holds now.
 
 ## Open gap: the databases do not point at the omics files
 
