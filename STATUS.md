@@ -54,6 +54,22 @@ external-format); SRI support email drafted. 85 TIP transporter proposals are le
 Old live database: `~/ifo0880cyc-live-2026-12-09` plus a tarball. Registry metadata renamed to `*.stale-2026-12-09`.
 Details and rollback: `FINAL-BUILD-IFO0880.md`. **LIVE on the public site** (IT restart 9 Dec; public-site checks passed).
 
+## Open gap: the databases do not point at the omics files
+
+Item H decided that people get the omics files **through the GitHub repository**, and the
+repository's README lists and links all of them. That half is done.
+
+**The other half is not.** Nothing inside any database points at the repository. A researcher
+looking at IFO0880Cyc in a browser has no way to discover that the omics files exist. Searched the
+edit batches: 1,321 comments were written to gene pages, and not one carries a repository or omics
+URL.
+
+Next step is `out/probe_organism_frame.lisp` -- a read-only probe that finds the frame whose
+comment shows on each database's organism page and reports whether a link is already there. The
+edit batch gets written against what it reports rather than against a guess.
+
+Three databases need it: `IFO0880Cyc` (8 files), `SD108Cyc` (5), `YARLIY64008BASE` (3).
+
 ## Action: confirm the PGDBs are in IGB CNRG's backups
 
 **Ask IGB CNRG whether their backups of `cabbi-biocyc.igb.illinois.edu` include the Pathway Tools
