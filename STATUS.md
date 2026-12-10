@@ -119,6 +119,30 @@ old uncurated `ISORI2` and not the curated database. Both belong in the menu; th
 SD108 its synonyms, on the same organism frame the omics-link note needs, so one Lisp batch covers
 both. `out/probe_organism_frame.lisp` reports what that frame holds now.
 
+## Open: SD108's synonyms are saved but the chooser does not use them
+
+**Where it stands 10 Dec.** `out/sd108_synonyms.lisp` was applied and saved, the web server was
+stopped and started, and reading the frame back confirms **SD108's organism frame now carries the
+synonyms**. But `/get-organisms-json`, which is what the chooser searches, still reports
+`SD108 synonyms: NONE` -- re-checked with a cache-busting query string and no-cache headers, so
+this is the server's own answer, not a cached one. Searching "Issatchenkia" still returns only
+`ISORI2`.
+
+**So the organism frame's `synonyms` slot is not what feeds the chooser.** The batch wrote to a
+real slot; it is just not the one that matters here.
+
+**Best current theory: the chooser takes them from the taxonomy.** ISORI2's list -- *Saccharomyces
+sp. p1*, *Saccharomyces krusei*, *Issatchenkia orientalis*, *Candida krusei*, *Candida
+glycerinogenes*, *Candida acidothermophilum* -- is exactly NCBI's synonym set for the species, not
+anything a person would type. If so, the fix is the organism's taxon assignment rather than a
+synonyms slot, and SD108 is probably attached to a strain-level or incomplete taxon that carries no
+synonyms of its own.
+
+**Next step:** compare the two frames' taxonomy slots side by side, which the read-back probe
+already prints. Nothing else is blocked by this. The database is live, listed in the chooser as
+*Pichia kudriavzevii SD108*, and findable by that name or the direct link; only the search by the
+organism's other name is affected.
+
 ## Item H is complete, both halves
 
 **Done and verified live 10 Dec.** Every database that has omics files now carries an
