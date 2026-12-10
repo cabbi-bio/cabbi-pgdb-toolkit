@@ -119,6 +119,31 @@ old uncurated `ISORI2` and not the curated database. Both belong in the menu; th
 SD108 its synonyms, on the same organism frame the omics-link note needs, so one Lisp batch covers
 both. `out/probe_organism_frame.lisp` reports what that frame holds now.
 
+**The same header is on every gene tab, which reaches much further.** Checked 10 Dec on
+`PID_8639` (ACC1):
+
+```
+/gene?orgid=IFO0880&id=PID_8639          CACHE-CONTROL: no-cache,no-store,must-revalidate
+/gene-tab?id=PID_8639&...&tab=REFS       CACHE-CONTROL: max-age=604800, public
+/get-organisms-json                      CACHE-CONTROL: max-age=604800, public
+```
+
+A gene page's shell is never cached, but the tabs it loads by AJAX -- Summary, References,
+Reactions, the rest -- are cached for seven days. That is the worst combination to diagnose,
+because the page looks current while its contents are a week old. **Anyone who opened a gene page
+in the week before an edit batch was applied sees the pre-edit version of it**, which for the
+researchers means every note added in batches v1 to v5.
+
+Unlike the organism list, a hard reload *does* clear a gene tab, because the shell is `no-cache` so
+the tab is re-fetched. Confirmed on the References tab of ACC1, which showed empty and then showed
+all three citations after Cmd-Shift-R.
+
+For a demo or a meeting: open the pages in a private window, or hard-reload each one first.
+
+This is a server setting rather than anything in the databases. Worth asking SRI whether the
+seven-day lifetime on `/gene-tab` and `/get-organisms-json` is configurable -- a site whose data
+changes gets no benefit from it, and it has now cost us time twice in one day.
+
 ## Open: SD108's synonyms are saved but the chooser does not use them
 
 **Where it stands 10 Dec.** `out/sd108_synonyms.lisp` was applied and saved, the web server was
