@@ -10,6 +10,9 @@ Convention (proposed 8 Dec 2026, to confirm at the researcher meeting):
   - limit: none | c | n | p | s     acceptor: oxygen | none
   - modifiers: key-value, sorted alphabetically by key
       medium-<base recipe>  (ypd, ynb, m9, yp ...)  -- added 9 Dec, see notes
+      conc-<compound>-<value><unit>  (conc-3hp-40gl)  -- added 17 Dec, meeting item E
+          records a dose. Without it two concentrations of the same compound collide on one
+          identifier. The unit suffix is required: "40" does not say 40 of what.
       nsrc-none, ph-1.5, stress-3hp-20gl, temp-30, time-48h, treat-antimycin
 
 usage:

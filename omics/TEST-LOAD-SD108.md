@@ -41,7 +41,7 @@ Re-run either without the flag to go back. Test one file first before regenerati
 | 2 | `io_dubinkina2024_rnaseq_log2fc_vs_ph5.5.tsv` | **log ratios** | centred on 0 |
 | 3 | `io_shen2024_proteomics_abs_batch.tsv` | absolute | mass fractions |
 | 4 | `io_dubinkina2024_rnaseq_tpm_means.tsv` | absolute | TPM |
-| — | `io_dubinkina2024_rnaseq_tpm_acids_PROVISIONAL.tsv` | **do not load** | column names are placeholders |
+| 5 | `io_dubinkina2024_rnaseq_tpm_acids.tsv` | absolute | TPM; 3-HP and citramalate at 40 and 80 g/L |
 
 **The ratio-versus-log-ratio distinction matters and is easy to get wrong.** Shen's relative values
 are linear ratios against batch growth: every batch value is exactly 1, nothing is negative, and

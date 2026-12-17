@@ -175,7 +175,7 @@ Source: Illinois Data Bank [doi:10.13012/B2IDB-7981190_V1](https://doi.org/10.13
 |---|---|
 | [`io_dubinkina2024_rnaseq_tpm_means.tsv`](omics/io_dubinkina2024_rnaseq_tpm_means.tsv) | mean TPM per condition, pH 5.5 down to pH 1.5 |
 | [`io_dubinkina2024_rnaseq_log2fc_vs_ph5.5.tsv`](omics/io_dubinkina2024_rnaseq_log2fc_vs_ph5.5.tsv) | log2 fold-change of each pH against the pH 5.5 control |
-| [`io_dubinkina2024_rnaseq_tpm_acids_PROVISIONAL.tsv`](omics/io_dubinkina2024_rnaseq_tpm_acids_PROVISIONAL.tsv) | 3-HP and citramalate at 40 and 80 g/L. **Column names are provisional**: the condition convention cannot yet record a concentration, so the two doses would collide on one identifier. See the growth-condition question in the project notes. |
+| [`io_dubinkina2024_rnaseq_tpm_acids.tsv`](omics/io_dubinkina2024_rnaseq_tpm_acids.tsv) | mean TPM under 3-HP and citramalate, each at 40 and 80 g/L, 1 h at pH 3.0 |
 
 4,220 of the paper's 5,140 genes carry through to SD108 genes. Built by
 [`scripts/dubinkina_omics.py`](scripts/dubinkina_omics.py), which maps JGI Mycocosm Pickud1 gene

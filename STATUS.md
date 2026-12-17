@@ -168,6 +168,105 @@ already prints. Nothing else is blocked by this. The database is live, listed in
 *Pichia kudriavzevii SD108*, and findable by that name or the direct link; only the search by the
 organism's other name is affected.
 
+## Item E applied: the dose modifier, and the acid file is published (17 Dec)
+
+Jessie asked to treat the item E dose question as agreed and publish what was waiting on it.
+
+**Adopted:** `conc-<compound>-<value><unit>`, e.g. `conc-3hp-40gl`. Documented in the convention
+docstring in `scripts/conditions.py`.
+
+**One judgement call to flag.** Item E proposed `conc-3hp-40`, without a unit. I used `40gl`
+instead, because `scripts/conditions.py` already carried `stress-3hp-20gl` as its worked example of
+a dose-bearing modifier, and because "40" does not say 40 of what. Say the word and the script
+renames them.
+
+**What the acid conditions actually were** (Dubinkina 2024 Materials and Methods, read from
+PMC10783018): YNB broth with amino acids and 2% glucose; *"the pH of the YNB broth containing 3-HP
+and citramalate was adjusted to pH 3 using HCl"*; 1 h at 30 C. So they carry `ph-3.0`, which the
+provisional columns did not record at all.
+
+| was | is now |
+|---|---|
+| `PROVISIONAL_1h_40_3HP` | `io-sd108_batch_cs-glucose_lim-none_tea-oxygen_conc-3hp-40gl_ph-3.0` |
+| `PROVISIONAL_1h_80_3HP` | `io-sd108_batch_cs-glucose_lim-none_tea-oxygen_conc-3hp-80gl_ph-3.0` |
+| `PROVISIONAL_1h_40_citraM` | `io-sd108_batch_cs-glucose_lim-none_tea-oxygen_conc-citramalate-40gl_ph-3.0` |
+| `PROVISIONAL_1h_80_citraM` | `io-sd108_batch_cs-glucose_lim-none_tea-oxygen_conc-citramalate-80gl_ph-3.0` |
+
+`omics/io_dubinkina2024_rnaseq_tpm_acids_PROVISIONAL.tsv` is now
+`omics/io_dubinkina2024_rnaseq_tpm_acids.tsv`, 4,220 genes, values unchanged. The four conditions
+are registered: 45 conditions, 0 invalid.
+
+**Still to run on the server.** The SD108 organism comment on the live site still ends with the
+sentence about provisional column headings, which is now false.
+`out/sd108_omics_note_fix_2026-12-17.lisp` removes just that sentence and leaves the rest of the
+comment alone. Dry run by default; set `*apply*` to t, reload, `save-kb`, restart the web server.
+
+**Open, not done: `medium-ynb` is missing from every Dubinkina condition.** All six of them are
+YNB broth and ought to say so, the way the Shen conditions do. I left them alone because renaming
+them changes the headers of two files that are already published, so it is a migration rather than
+a fix in passing. It is cheap whenever we want it -- the script regenerates the files and
+`conditions.py check` validates the registry.
+
+## Numbered column keys published (17 Dec)
+
+`scripts/omics_keys.py` writes a per-file column key into `omics/README.md` between generated
+markers. For each of the 16 omics files it gives the number to type into the upload dialog, what
+the viewer will call that column (Step n / Cn), the condition identifier, and the registry's plain
+label for it. 115 columns keyed; the only unlabelled ones are the 26 statistics columns of
+`rt_jagtap2021_rnaseq_limma_stats.tsv`, which is not a viewer file and is marked as such.
+
+Regenerate after adding or rebuilding any omics file:
+
+    python3 scripts/omics_keys.py
+
+Also corrected the loading instructions in `omics/README.md`, which told the reader to tell the
+viewer that the first row is a header. There is no such setting -- see the verification note above.
+
+## Verified: the Omics Viewer discards our condition names (17 Dec)
+
+Tested on the live server by loading `omics/io_shen2024_proteomics_relative.tsv` into SD108.
+
+**Pathway Tools has no concept of a header row.** It read our first line as data for a gene called
+`gene`, failed to match it, and warned: *"1 names or ids could not be matched to objects in the
+database: gene"*. Columns are chosen by **number** in the upload dialog ("the first column is
+numbered 0"), not by name.
+
+How the conditions are then labelled:
+
+| View | Label |
+|---|---|
+| Cellular Overview animation slider | Step 1 ... Step 6 |
+| Omics DataTable | Step 1 ... Step 6 |
+| Omics Dashboard | C1 ... C6 |
+
+Searched the whole loaded page for the string `io-sd108`: not present anywhere.
+
+Partial exception: Omics Dashboard -> Data Column Selection -> **Edit Data Column Labels or
+Colors** gives one text box per column. A full identifier does render there, but wraps to three
+lines, still truncates, and is not saved -- it must be retyped on every load.
+
+**Click path to the viewer** (it is under **Metabolism**, not Analysis):
+organism summary -> **Metabolism -> Cellular Overview** (or the grey **Metabolic Map** button; both
+go to `/overviewsWeb/celOv.shtml?orgid=SD108`) -> right-hand **OPERATIONS** panel -> *Overlay
+Experimental Data (Omics Viewer)* -> **Upload Single Omics Data from File**. Numbers rather than
+colours: **OPERATIONS -> Invoke Omics DataTable -> For all Omics data**. Clear it with
+**OPERATIONS -> Remove Omics Data**.
+
+Per-file settings verified:
+
+| File | Columns | Type | Scale |
+|---|---|---|---|
+| `io_shen2024_proteomics_relative.tsv` | `1`-`16` | Relative | 1-centered |
+| `io_dubinkina2024_rnaseq_log2fc_vs_ph5.5.tsv` | `1 2 3 4` | Relative | **0**-centered |
+| `io_dubinkina2024_rnaseq_tpm_means.tsv` | `1 2 3 4 5` | Absolute | -- |
+| `io_shen2024_proteomics_abs_batch.tsv` | `5` (mean; 1-4 are replicates) | Absolute | -- |
+
+Consequence for item E in the meeting notes (now rewritten): the naming scheme governs the files
+and the registry, not the application. Length is not a cost, since nothing displays it;
+distinguishability is, since the software gives no reminder. Added a third decision to item E --
+publish a plain numbered key (`1 = batch control, 2 = C-limited D=0.12, ...`) with every omics
+file, so a reader looking at "Step 4" can find out what it was.
+
 ## Item H is complete, both halves
 
 **Done and verified live 10 Dec.** Every database that has omics files now carries an

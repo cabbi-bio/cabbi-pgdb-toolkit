@@ -63,9 +63,21 @@ PICKUD_HEADER_PATTERNS = [
     r"^(\d+)\b",
 ]
 
-# Sample-column name -> condition. The acid treatments are deliberately left unnamed: the growth
-# condition convention has no way to record a compound's concentration yet, so 40 g/L and 80 g/L
-# of the same acid would collide on one identifier. That is open meeting item E.
+# Sample-column name -> condition.
+#
+# The acid treatments carry a dose, which the convention could not record until the
+# `conc-<compound>-<value><unit>` modifier was adopted (meeting item E, decision 2). The unit
+# suffix follows the `stress-3hp-20gl` example already documented in scripts/conditions.py --
+# without it, "40" does not say 40 of what.
+#
+# Methods, Dubinkina 2024: all cultures are YNB broth with amino acids and 2% glucose. The HCl
+# series is "YNB broth of various pHs adjusted by HCl"; for the acids, "the pH of the YNB broth
+# containing 3-HP and citramalate was adjusted to pH 3 using HCl". So the acid conditions are
+# pH 3.0, and differ from each other only in compound and dose.
+#
+# These identifiers carry no `medium-ynb`, matching their five siblings below. Every Dubinkina
+# condition is YNB and ought to say so; adding it is a separate migration, since it would rename
+# conditions already published in two omics files. See STATUS.md.
 CONDITIONS = {
     "0h_ctrl":  ("io-sd108_batch_cs-glucose_lim-none_tea-oxygen_ph-5.5", "control, pH 5.5"),
     "0h_pH3":   ("io-sd108_batch_cs-glucose_lim-none_tea-oxygen_ph-3.0", "pH 3.0, at 0 h"),
@@ -73,11 +85,17 @@ CONDITIONS = {
     "1h_pH20":  ("io-sd108_batch_cs-glucose_lim-none_tea-oxygen_ph-2.0", "pH 2.0, 1 h"),
     "1h_pH15":  ("io-sd108_batch_cs-glucose_lim-none_tea-oxygen_ph-1.5", "pH 1.5, 1 h"),
 }
-UNNAMEABLE = {
-    "1h_40_3HP": "3-hydroxypropanoic acid, 40 g/L, 1 h",
-    "1h_80_3HP": "3-hydroxypropanoic acid, 80 g/L, 1 h",
-    "1h_40_citraM": "citramalate, 40 g/L, 1 h",
-    "1h_80_citraM": "citramalate, 80 g/L, 1 h",
+# The acid treatments. Kept in their own file rather than folded into CONDITIONS: they are a
+# separate experiment with its own pH 3.0 baseline, not another point on the HCl pH series.
+ACIDS = {
+    "1h_40_3HP": ("io-sd108_batch_cs-glucose_lim-none_tea-oxygen_conc-3hp-40gl_ph-3.0",
+                  "3-hydroxypropanoic acid, 40 g/L, 1 h, pH 3.0"),
+    "1h_80_3HP": ("io-sd108_batch_cs-glucose_lim-none_tea-oxygen_conc-3hp-80gl_ph-3.0",
+                  "3-hydroxypropanoic acid, 80 g/L, 1 h, pH 3.0"),
+    "1h_40_citraM": ("io-sd108_batch_cs-glucose_lim-none_tea-oxygen_conc-citramalate-40gl_ph-3.0",
+                     "citramalate, 40 g/L, 1 h, pH 3.0"),
+    "1h_80_citraM": ("io-sd108_batch_cs-glucose_lim-none_tea-oxygen_conc-citramalate-80gl_ph-3.0",
+                     "citramalate, 80 g/L, 1 h, pH 3.0"),
 }
 
 
@@ -123,7 +141,7 @@ def extract():
     print("  conditions:")
     for k in sorted(groups):
         name = CONDITIONS.get(k, (None,))[0]
-        note = name if name else "NOT NAMEABLE YET -- %s (meeting item E)" % UNNAMEABLE.get(k, k)
+        note = name if name else ACIDS.get(k, (k,))[0]
         print("    %-14s n=%d  %s" % (k, groups[k], note))
     print("\nStage 2 needs %s" % os.path.relpath(PICKUD, HERE))
     print("See this script's docstring for where to get it.")
@@ -273,7 +291,7 @@ def build():
         written.append((path, len(rows)))
 
     named = [k for k in groups if k in CONDITIONS]
-    unnamed = [k for k in groups if k not in CONDITIONS]
+    acids = [k for k in groups if k in ACIDS]
     ctrl = "0h_ctrl"
 
     # mean TPM per named condition
@@ -308,25 +326,24 @@ def build():
         write(os.path.join(OMICS, "io_dubinkina2024_rnaseq_log2fc_vs_ph5.5.tsv"),
               ["gene"] + [CONDITIONS[k][0] for k in sorted(k for k in named if k != ctrl)], rows)
 
-    # the acid treatments, which the convention cannot name yet -- kept, clearly marked
-    if unnamed:
+    # the acid treatments, in their own file
+    if acids:
         rows = []
         for g, vals in sorted(hit.items(), key=lambda kv: pairs[kv[0]]):
             out = [pairs[g]]
-            for k in sorted(unnamed):
+            for k in sorted(acids):
                 m = mean([vals[i] for i in groups[k]])
                 out.append("" if m is None else "%.4g" % m)
             rows.append(out)
-        write(os.path.join(OMICS, "io_dubinkina2024_rnaseq_tpm_acids_PROVISIONAL.tsv"),
-              ["gene"] + ["PROVISIONAL_" + k for k in sorted(unnamed)], rows)
+        write(os.path.join(OMICS, "io_dubinkina2024_rnaseq_tpm_acids.tsv"),
+              ["gene"] + [ACIDS[k][0] for k in sorted(acids)], rows)
 
     print()
     for path, n in written:
         print("  %-62s %d genes" % (os.path.relpath(path, HERE), n))
-    if unnamed:
-        print("\n  The acid file's column names are PROVISIONAL. The condition convention has no\n"
-              "  concentration modifier, so 40 g/L and 80 g/L collide on one identifier. Rename\n"
-              "  those columns once meeting item E is settled, then this file is loadable too.")
+    if acids:
+        print("\n  The acid file uses the conc-<compound>-<value><unit> modifier adopted for\n"
+              "  meeting item E, so 40 g/L and 80 g/L no longer collide. It is loadable.")
 
 
 if __name__ == "__main__":
