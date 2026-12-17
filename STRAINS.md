@@ -144,7 +144,15 @@ open?* The answer sizes the work, and it can be revisited per strain instead of 
 
 ## Next steps
 
-1. Get the real strain list and genotypes (ask the Zhao lab; the paper does not have them)
+1. Get the real strain list and genotypes (ask the Zhao lab; the paper does not have them).
+   A draft of that request is at `../ASK-ZHAO-LAB-strains.md`, outside the repository.
+
+   To be clear about what is being asked for, because it differs from every other database here:
+   **there is no genome to download for an engineered strain, and there never will be.** IFO 0880
+   and SD108 are wild strains, sequenced and deposited, so a file exists. An engineered strain is
+   one a lab made by editing a wild one; it exists as yeast in a freezer, and nobody sequenced it
+   afterwards. Its database is built from the parent's genome plus a written list of the changes.
+   That list is the thing we do not have.
 2. Split the placeholder into one row per strain and reassign the edits
 3. Confirm the 10 `inferred` edit types
 4. Then write the generator

@@ -1,0 +1,11 @@
+locus_tag	name_before	action	value	why
+JL09_g191	JL09_g191	synonym	ATO2	name ATO2 is already on JL09_g1692; kept searchable here
+JL09_g191	JL09_g191	synonym	ADY2	second half of the model name 'ATO2,ADY2'
+JL09_g192	JL09_g192	synonym	ATO2	name ATO2 is already on JL09_g1692; kept searchable here
+JL09_g192	JL09_g192	synonym	ADY2	second half of the model name 'ATO2,ADY2'
+JL09_g420	JL09_g420	name	ALD4	gene had no name; from iPickudri866
+JL09_g946	JL09_g946	synonym	ADE3	name ADE3 is already on JL09_g1766; kept searchable here
+JL09_g2166	JL09_g2166	synonym	ORT1	name ORT1 is already on JL09_g5501; kept searchable here
+JL09_g3719	JL09_g3719	name	PPA2	gene had no name; from iPickudri866
+JL09_g3775	JL09_g3775	synonym	ATO2	name ATO2 is already on JL09_g1692; kept searchable here
+JL09_g3775	JL09_g3775	synonym	ADY2	second half of the model name 'ATO2,ADY2'

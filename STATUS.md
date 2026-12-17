@@ -168,6 +168,136 @@ already prints. Nothing else is blocked by this. The database is live, listed in
 *Pichia kudriavzevii SD108*, and findable by that name or the direct link; only the search by the
 organism's other name is affected.
 
+## Mooney 2026 (rtRBA) assessed -- and pkRBA found for SD108 (17 Dec)
+
+Followed up the note in the datasets spreadsheet pointing at "Eric's recent paper".
+
+**The paper.** Mooney EJ, Suthers PF, Schroeder WL, Dinh HV, Li X, Shen Y, Xiao T, Call CM, Baron H,
+Subramanian AM, Weilandt DR, Keber FC, Wuhr M, Rabinowitz JD, Maranas CD. "Metabolic flux and
+resource balance in the oleaginous yeast *Rhodotorula toruloides*." Metab Eng 2026;94:169-181.
+doi:10.1016/j.ymben.2025.11.012. PMID 41338332. **Not in PubMed Central** -- Elsevier, text-mining
+licence only, so assume paywalled.
+
+**We do not need the paper.** The model and every supplementary file are public at
+`github.com/maranasgroup/rtRBA` under an **MIT licence**.
+
+What it is: *rt*RBA, a genome-scale **resource balance analysis** model -- reaction stoichiometry
+plus the enzyme needed to catalyse each reaction -- parameterised with new isotope-tracing flux
+measurements and proteomics, and compared head-to-head with *S. cerevisiae*. Headline finding worth
+repeating to the researchers: *R. toruloides* grows at nearly the same rate as *S. cerevisiae* while
+consuming **one-fifth as much glucose**, routing it through the pentose phosphate pathway and TCA
+cycle rather than glycolysis. Better predicted yields, lower predicted productivity.
+
+### What is loadable, and what it is actually worth
+
+| Item | Where | Verdict |
+|---|---|---|
+| Gene annotation, 1,114 rows | `suppMat/SCvsRT.xlsx`, sheet `rt-genes` | **Joins perfectly but adds little.** Its `protein_id` column (`RT09499`) maps to our `PID_9499` keys: **1,097 of 1,097 rows hit, 0 misses.** But this is the same iRhto gene table we already consumed through Dinh 2019. Only **3 genes** still showing a `jgi.p\|...` placeholder gain a real name: PID_15038 GRX1, PID_9681 COQ4, PID_12341 LOT6. |
+| Alternative gene names | same sheet | **~99 genes** carry a different *S. cerevisiae* ortholog name from the one we used (PID_13002 ours PYK1 / theirs CDC19; PID_12154 ours GPD2 / theirs GPD1; PID_8790 ours GRX3 / theirs "GRX3,GRX4"). These are **not corrections** -- they are the same genes under another naming convention, and belong in the database as **synonyms**. Cheap, and it makes searches find things. |
+| **KOG functional category** | same sheet, `KOG` column | **969 genes in our build get a real category, and we hold no KOG data anywhere.** Genuinely new. (1,093 cells are filled, but 124 of those say "Unassigned".) |
+| **Measured metabolic flux** | `suppMat/MFA_fluxes.csv`, `SuppTable2` sheet "MFA-derived fluxes" | **The most interesting item.** 2,309 model reactions with measured flux normalised to glucose uptake, for both yeasts. Nothing else we hold carries measured flux. The Omics Viewer's upload dialog accepts **"Reaction identifiers and/or ECs"** in column 1, so this could be painted straight onto the metabolic map. The bridge is EC numbers, which the companion `sc-rxns` sheet carries alongside the shared reaction IDs. |
+| in-vivo kapp values | `SuppTable2`, sheet "$k_{app}$ Values" | 282 enzyme turnover numbers. Niche, but novel. |
+| Proteomics | `SCvsRT.xlsx`, `comparing-proteins` | **Probably nothing new for us.** The abundance table is the *S. cerevisiae*-vs-*R. toruloides* comparison, keyed on *S. cerevisiae* systematic names (593 rows), not a plain Rt table. The author list overlaps heavily with Li et al. 2026, whose Rt proteomics we already loaded. Worth one question to Patrick rather than more digging. |
+
+### The surprise: pkRBA, for SD108
+
+`github.com/maranasgroup/pkRBA` -- "Resource Balance Analysis model for *Pichia kudriavzevii*
+SD108" -- was **pushed on 8 December 2026, nine days ago**. That is our SD108.
+
+It carries `build_model/input/non-decomp/iPickudri866.json`, described in its README as "the updated
+genome-scale metabolic model". This is almost certainly the update column G of the datasets
+spreadsheet recorded the Maranas group as working on.
+
+Checked against the iIsor850 we built SD108Cyc from:
+
+- keyed on **`JL09_g####` locus tags**, exactly like our database -- no mapping needed
+- 868 genes against our 852; 843 named against our 829
+- 7 genes currently unnamed in our build are given a name by the model -- but **only 2 of them can
+  take it as their page name** (JL09_g420 ALD4, JL09_g3719 PPA2). The other 5 are members of
+  paralogue families the model does not separate: it puts `ATO2,ADY2` on four genes at once
+  (g191, g192, g1692, g3775), `ORT1` on two, `ADE3` on two. Our database already holds each of
+  those names on one gene, so the newcomers take the name as a **synonym** -- searchable, without
+  two gene pages claiming to be the same gene. See "What was actually built" below.
+- 16 of its gene IDs are not in our build at all, and they are mitochondrial (`iomATP6`, `iomATP8`,
+  `iomATP9`) or non-gene placeholders (`SPONT`). Our build is from GCA_000764455.1, which carries no
+  mitochondrial genome. Not a defect in either.
+- a formatting trap: some gene IDs drop the prefix (`g1433` for `JL09_g1433`). Normalise before
+  joining or 42 genes look missing when they are not.
+
+### Suggested order of work
+
+Items 1 to 3 are now built and waiting to run; item 4 is not started.
+
+1. **pkRBA names into SD108** -- built.
+2. **KOG categories into IFO0880** -- built.
+3. **Orthologue names as synonyms** in IFO0880, plus the 3 real names -- built.
+4. **Flux onto the metabolic map** -- the biggest and the only one needing design work, because it
+   paints reactions rather than genes, which we have never done. Not started.
+
+### What was actually built (17 Dec) -- two batches, neither run yet
+
+`scripts/mooney_kog.py` generates both. Both obey the two naming rules IFO0880Cyc and SD108Cyc
+were already cleaned to: a comma name is two names stuck together unless it ends in a bare number
+(ADE5,7), and a name may appear on only one gene page.
+
+**`out/sd108_pkrba_names_2026-12-17.lisp` -- 10 edits** (registry: `registry/sd108_pkrba_names.tsv`)
+
+| | |
+|---|---|
+| 2 names | JL09_g420 -> ALD4, JL09_g3719 -> PPA2 |
+| 8 synonyms | ATO2 and ADY2 on g191, g192 and g3775; ADE3 on g946; ORT1 on g2166 |
+
+No citation on these: pkRBA has no publication we can find.
+
+**`out/ifo0880_mooney_kog_2026-12-17.lisp` -- 1,044 edits**
+(registry: `registry/gene_edits_ifo0880_mooney.tsv`)
+
+| | |
+|---|---|
+| 3 names | PID_15038 -> GRX1, PID_9681 -> COQ4, PID_12341 -> LOT6. All three still read `jgi.p\|Rhoto_IFO0880_4\|N` today. The paper names them outright: the update exists "to include three genes omitted from iRhto1108C (LOT6, GRX1 and COQ4)". |
+| 72 synonyms | alternative orthologue names (CDC19 beside our PYK1), the plain form of the 70 model-internal `_rt` names (PFK4 beside PFK4_rt), and both halves of the 2 comma names still live (GAL2,HXT7 and SOR2,SOR1) |
+| 969 comments | one KOG functional category per gene, in words rather than a letter |
+
+A KOG comment reads:
+
+> Functional category (KOG): Amino acid transport and metabolism. Assigned in the JGI Mycocosm
+> annotation of IFO0880 and carried in the gene table of the rtRBA resource-balance model
+> (Mooney et al. 2026, supplementary file SCvsRT.xlsx), which is where this was read from.
+
+The letters are turned into words using NCBI's own published table, saved at
+`ref/mooney2026/cog_functional_categories.tab`, not from memory.
+
+This batch is deliberately **separate from the main IFO0880 gene-edit batch**, which is already
+applied. Nothing here requires re-running that one.
+
+**Checks that passed:** every gene ID resolves in the build package (0 missing), no duplicate
+rows, no two genes handed the same new name, ASCII only, balanced parentheses and closed strings
+in both Lisp files, and the edit-form count matches the registry exactly. Each edit tests the
+current value before changing it, so re-running either batch is harmless.
+
+**To run them** (server, desktop Pathway Tools closed; nothing is on disk until `save-kb` returns):
+
+```
+export LANG=en_US.UTF-8 LC_ALL=en_US.UTF-8
+pathway-tools -lisp
+(load "/home/a-m/YOUR-NETID/sd108_pkrba_names_2026-12-17.lisp")
+(cabbi-edits)                 ; dry run
+(cabbi-edits :apply t)
+(with-organism (:org-id 'SD108) (save-kb))
+```
+
+then the same for `ifo0880_mooney_kog_2026-12-17.lisp`, saving with `'IFO0880`. Restart the web
+server afterwards so the running copy picks the changes up.
+
+**Two things this turned up that are worth a decision:**
+
+- The KOG categories reach only 969 genes because that is all the rtRBA gene table covers.
+  **A JGI Mycocosm download of the IFO0880 annotation would cover all 8,490.** Same data, same
+  source, seven times the coverage. It needs a JGI account, like the Pickud1 download already in
+  `ref/dubinkina2024/`.
+- The Rt model is now **iRhto1120**, not the iRhto1108 we cite. Worth correcting the next time
+  the organism record is edited.
+
 ## Item E applied: the dose modifier, and the acid file is published (17 Dec)
 
 Jessie asked to treat the item E dose question as agreed and publish what was waiting on it.
